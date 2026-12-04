@@ -1,0 +1,4609 @@
+
+<!doctype html>
+<html lang="pl" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science/zajecia_3/">
+      
+      
+        <link rel="prev" href="../zajecia_2/">
+      
+      
+        <link rel="next" href="../../data_science_w_pythonie/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Zajęcia 3 - Jakub Zalewski - WSB Merito</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#zajecia-3" class="md-skip">
+          Przejdź do treści
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Nagłówek">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-header__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Jakub Zalewski - WSB Merito
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Zajęcia 3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Szukaj" placeholder="Szukaj" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Szukaj">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Wyczyść" aria-label="Wyczyść" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicjowanie wyszukiwania
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Zakładki" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Hello world!
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active md-tabs__item--nested">
+      <a href="../" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Semestr zimowy 2026/27
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+            
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../" class="md-tabs__dropdown-link md-tabs__dropdown-link--active">
+              Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../data_science_w_pythonie/" class="md-tabs__dropdown-link">
+              Data Science w Pythonie
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/" class="md-tabs__dropdown-link">
+              Metody analizy, przetwarzania i wizualizacji danych
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../systemy_big_data/" class="md-tabs__dropdown-link">
+              Systemy BIG DATA
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../uczenie_glebokie/" class="md-tabs__dropdown-link">
+              Uczenie głębokie
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item md-tabs__item--nested">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Archiwum
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__dropdown-link">
+              Jakość aplikacji
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-tabs__dropdown-link">
+              Programowanie stron internetowych 2
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-tabs__dropdown-link">
+              Programowanie wysokopoziomowe
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_zaawansowane/" class="md-tabs__dropdown-link">
+              Programowanie zaawansowane
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/python_w_data_science/" class="md-tabs__dropdown-link">
+              Python dla Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Nawigacja" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-nav__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    Jakub Zalewski - WSB Merito
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hello world!
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Semestr zimowy 2026/27
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Semestr zimowy 2026/27
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Spis treści">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Spis treści
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#eksploracyjna-analiza-danych-zanim-cokolwiek-policzysz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Eksploracyjna analiza danych — zanim cokolwiek policzysz
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#plan-na-dzis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plan na dziś
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#po-co-eda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Po co EDA
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Po co EDA">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dane-na-ktorych-pracujemy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dane, na których pracujemy
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#jakosc-danych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jakość danych
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Jakość danych">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pierwsze-spojrzenie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pierwsze spojrzenie
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#duplikaty" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Duplikaty
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#niespojne-zapisy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Niespójne zapisy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wartosci-niemozliwe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wartości niemożliwe
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#braki-danych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Braki danych
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Braki danych">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ile-ich-jest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ile ich jest
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gdzie-sa-braki-najwazniejsze-pytanie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gdzie są braki — najważniejsze pytanie
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#co-zrobic-z-brakami" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Co zrobić z brakami
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#przerwa-10-minut" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Przerwa — 10 minut
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aczenie-zbiorow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Łączenie zbiorów
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Łączenie zbiorów">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#krok-1-jeden-wiersz-na-klienta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Krok 1: jeden wiersz na klienta
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#krok-2-merge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Krok 2: merge
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nan-po-aczeniu-znaczy-co-innego" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NaN po łączeniu znaczy co innego
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trzecia-tabela-koszty-kanaow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trzecia tabela: koszty kanałów
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grupowanie-i-wnioski-biznesowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grupowanie i wnioski biznesowe
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Grupowanie i wnioski biznesowe">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wskazniki-zamiast-sum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wskaźniki zamiast sum
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#grupy-z-liczb-pdcut" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grupy z liczb — pd.cut
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wniosek-dla-marketingu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wniosek dla marketingu
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#od-opisu-do-prognozy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Od opisu do prognozy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sciagawka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ściągawka
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zadanie-3-ktory-sklep-zamknac-12-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zadanie 3 — Który sklep zamknąć? (12 pkt)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Zadanie 3 — Który sklep zamknąć? (12 pkt)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#czesc-1-porzadki-w-danych-ok-25-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 1 — porządki w danych (ok. 25 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#czesc-2-aczenie-grupowanie-wniosek-ok-35-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 2 — łączenie, grupowanie, wniosek (ok. 35 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wskazowki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wskazówki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#punktacja-12-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Punktacja (12 pkt)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science w Pythonie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science w Pythonie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systemy BIG DATA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Systemy BIG DATA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uczenie głębokie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Uczenie głębokie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Archiwum
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Archiwum
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jakość aplikacji
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Jakość aplikacji
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie stron internetowych 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie stron internetowych 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/projekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projekt końcowy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie wysokopoziomowe
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie wysokopoziomowe
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie zaawansowane
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie zaawansowane
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python dla Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python dla Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/projekt_zaliczeniowy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Praca projektowa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="zajecia-3">Zajęcia 3<a class="headerlink" href="#zajecia-3" title="Permanent link">#</a></h1>
+<h2 id="eksploracyjna-analiza-danych-zanim-cokolwiek-policzysz">Eksploracyjna analiza danych — zanim cokolwiek policzysz<a class="headerlink" href="#eksploracyjna-analiza-danych-zanim-cokolwiek-policzysz" title="Permanent link">#</a></h2>
+<p>Na zajęciach 1 i 2 dane były grzeczne: kompletne, bez literówek, każdy wiersz na
+swoim miejscu. To był prezent. Prawdziwe dane przychodzą z kilku systemów naraz,
+ktoś je wpisywał ręcznie, ktoś inny eksportował dwa razy, a połowa informacji
+leży w innym pliku niż ta, której potrzebujesz.</p>
+<p>Dlatego każda analiza zaczyna się od <strong>eksploracyjnej analizy danych</strong> (EDA,
+<em>Exploratory Data Analysis</em>) — rozpoznania terenu: co tu właściwie jest, czego
+brakuje, co jest podejrzane i czy w ogóle można temu ufać. Dziś cały czas
+pracujemy w Pythonie — Excel zrobił swoje, a to, co dziś robimy, w arkuszu byłoby
+drogą przez mękę.</p>
+<p>Po dzisiejszych zajęciach będziesz w stanie:</p>
+<ul>
+<li>przeprowadzić przegląd jakości danych: duplikaty, niespójne zapisy, wartości
+  niemożliwe,</li>
+<li>policzyć braki danych, sprawdzić, <strong>gdzie</strong> występują, i świadomie zdecydować,
+  co z nimi zrobić,</li>
+<li>połączyć dwie tabele (<code>merge</code>) i sprawdzić, czy połączenie niczego nie zepsuło,</li>
+<li>pogrupować dane i policzyć wskaźniki, które da się porównywać,</li>
+<li>zamienić tabelę liczb w rekomendację biznesową — razem z jej ograniczeniami.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Przykłady z zajęć w Colabie</p>
+<p>Cały materiał jest też w gotowym notatniku — z kodem do uruchomienia.
+Otwórz go i uruchamiaj komórki po kolei, czytając materiał. Żeby zachować
+swoje zmiany, zapisz kopię: <strong>Plik → Zapisz kopię na Dysku</strong>.</p>
+<p><a href="https://colab.research.google.com/github/kubzal/wsb-merito/blob/main/notebooks/semestr_zimowy_2026_27/data_science/zajecia_3.ipynb"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
+</div>
+<hr />
+<h2 id="plan-na-dzis">Plan na dziś<a class="headerlink" href="#plan-na-dzis" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Blok</th>
+<th>Czas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Po co EDA — rozpoznanie terenu</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Jakość danych: duplikaty, literówki, wartości niemożliwe</td>
+<td>25 min</td>
+</tr>
+<tr>
+<td>Braki danych — ile, gdzie i co z nimi zrobić</td>
+<td>20 min</td>
+</tr>
+<tr>
+<td>Przerwa</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Łączenie zbiorów — <code>merge</code></td>
+<td>25 min</td>
+</tr>
+<tr>
+<td>Grupowanie i wnioski biznesowe</td>
+<td>25 min</td>
+</tr>
+<tr>
+<td>Od opisu do prognozy</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td><strong>Zadanie 3</strong></td>
+<td><strong>60 min</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="po-co-eda">Po co EDA<a class="headerlink" href="#po-co-eda" title="Permanent link">#</a></h2>
+<p>W analizie danych obowiązuje stara zasada: <strong>śmieci na wejściu, śmieci na
+wyjściu</strong> (<em>garbage in, garbage out</em>). Najlepsza tabela przestawna i najładniejszy
+wykres nie pomogą, jeśli połowa klientów jest policzona dwa razy, a Warszawa
+występuje w danych jako trzy różne miasta.</p>
+<p>EDA to lista pytań, którą zadajesz każdemu nowemu zbiorowi danych, <strong>zanim</strong>
+zaczniesz odpowiadać na pytanie biznesowe:</p>
+<ol>
+<li>Ile jest wierszy i kolumn? Jakiego typu są kolumny?</li>
+<li>Czy są <strong>duplikaty</strong>?</li>
+<li>Czy kategorie są zapisane <strong>spójnie</strong>?</li>
+<li>Czy są wartości <strong>niemożliwe</strong>?</li>
+<li>Ile jest <strong>braków</strong> — i gdzie?</li>
+<li>Czy po <strong>połączeniu</strong> tabel liczba wierszy się zgadza?</li>
+<li>Dopiero teraz: <strong>grupy, wskaźniki, wnioski</strong>.</li>
+</ol>
+<p>Zwykle zajmuje to więcej czasu niż sama analiza. Tak ma być.</p>
+<h3 id="dane-na-ktorych-pracujemy">Dane, na których pracujemy<a class="headerlink" href="#dane-na-ktorych-pracujemy" title="Permanent link">#</a></h3>
+<p>Sklep internetowy z artykułami sportowymi. Dział marketingu pozyskuje klientów
+czterema kanałami i właśnie przygotowuje budżet na przyszły rok. Kierowniczka
+marketingu mówi: <strong>„Facebook daje nam najwięcej klientów i to najtaniej —
+przesuńmy tam pieniądze z pozostałych kanałów"</strong>. Sprawdzimy, czy ma rację.</p>
+<p>Dwa pliki:</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/></svg></span> <a href="../dane/klienci_2026.csv"><strong>klienci_2026.csv</strong></a> —
+  klienci zarejestrowani w 2025 roku</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/></svg></span> <a href="../dane/zamowienia_2026.csv"><strong>zamowienia_2026.csv</strong></a> —
+  ich zamówienia do końca października 2026</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Kolumna</th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>klient_id</code></td>
+<td>identyfikator klienta</td>
+</tr>
+<tr>
+<td><code>data_rejestracji</code></td>
+<td>kiedy klient założył konto</td>
+</tr>
+<tr>
+<td><code>wiek</code></td>
+<td>wiek podany przy rejestracji</td>
+</tr>
+<tr>
+<td><code>miasto</code></td>
+<td>miasto z adresu dostawy</td>
+</tr>
+<tr>
+<td><code>kanal</code></td>
+<td>skąd przyszedł: Facebook, Google, polecenie, influencer</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Kolumna</th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>zamowienie_id</code></td>
+<td>identyfikator zamówienia</td>
+</tr>
+<tr>
+<td><code>klient_id</code></td>
+<td>kto zamówił</td>
+</tr>
+<tr>
+<td><code>data</code></td>
+<td>data zamówienia</td>
+</tr>
+<tr>
+<td><code>wartosc</code></td>
+<td>wartość zamówienia (zł)</td>
+</tr>
+</tbody>
+</table>
+<p>Zwróć uwagę, że oba pliki mają kolumnę <code>klient_id</code>. To nie przypadek — po niej
+będziemy je łączyć.</p>
+<hr />
+<h2 id="jakosc-danych">Jakość danych<a class="headerlink" href="#jakosc-danych" title="Permanent link">#</a></h2>
+<h3 id="pierwsze-spojrzenie">Pierwsze spojrzenie<a class="headerlink" href="#pierwsze-spojrzenie" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science/dane/klienci_2026.csv"</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="n">klienci</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">URL</span><span class="p">,</span> <span class="n">parse_dates</span><span class="o">=</span><span class="p">[</span><span class="s2">"data_rejestracji"</span><span class="p">])</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="n">klienci</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>  klient_id data_rejestracji  wiek    miasto      kanal
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>0     K0834       2025-06-11   NaN  Warszawa     Google
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>1     K0301       2025-01-28   NaN  Warszawa   Facebook
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>2     K1039       2025-06-27  18.0    Kraków   Facebook
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>3     K0840       2025-09-29   NaN    Poznań   Facebook
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>4     K0236       2025-07-07  61.0      inne  polecenie
+</span></code></pre></div>
+<p><code>NaN</code> w kolumnie <code>wiek</code> to <strong>brak danych</strong> (<em>Not a Number</em>) — w pliku CSV ta
+komórka była po prostu pusta. Zajmiemy się nimi za chwilę.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">klienci</span><span class="o">.</span><span class="n">info</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>&lt;class 'pandas.DataFrame'&gt;
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>RangeIndex: 1212 entries, 0 to 1211
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>Data columns (total 5 columns):
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a> #   Column            Non-Null Count  Dtype
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>---  ------            --------------  -----
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a> 0   klient_id         1212 non-null   str
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a> 1   data_rejestracji  1212 non-null   datetime64[us]
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a> 2   wiek              912 non-null    float64
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a> 3   miasto            1212 non-null   str
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a> 4   kanal             1212 non-null   str
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>dtypes: datetime64[us](1), float64(1), str(3)
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>memory usage: 47.5 KB
+</span></code></pre></div>
+<p>Z <code>info()</code> od razu wiadomo trzy rzeczy:</p>
+<ul>
+<li>1212 wierszy — tyle mamy rekordów (czy tyle mamy klientów, to inna sprawa),</li>
+<li><code>wiek</code> ma tylko 912 niepustych wartości, czyli <strong>300 braków</strong>,</li>
+<li><code>wiek</code> jest typu <code>float64</code>, a nie <code>int64</code> — choć wiek to liczby całkowite.
+  Kolumna liczb całkowitych z brakami zawsze zamienia się na zmiennoprzecinkową,
+  bo <code>NaN</code> jest technicznie liczbą zmiennoprzecinkową. Stąd <code>38.0</code> zamiast <code>38</code>.</li>
+</ul>
+<h3 id="duplikaty">Duplikaty<a class="headerlink" href="#duplikaty" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">klienci</span><span class="o">.</span><span class="n">duplicated</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>12
+</span></code></pre></div>
+<p><code>duplicated()</code> zaznacza każdy wiersz, który jest <strong>identyczną kopią</strong> jakiegoś
+wcześniejszego, a <code>sum()</code> je liczy (<code>True</code> liczy się jako 1). Zobaczmy kilka —
+<code>keep=False</code> zaznacza obie kopie, a sortowanie stawia je obok siebie:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">klienci</span><span class="p">[</span><span class="n">klienci</span><span class="o">.</span><span class="n">duplicated</span><span class="p">(</span><span class="n">keep</span><span class="o">=</span><span class="kc">False</span><span class="p">)]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"klient_id"</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>     klient_id data_rejestracji  wiek    miasto       kanal
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>106      K0270       2025-04-03   NaN      inne    Facebook
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>109      K0270       2025-04-03   NaN      inne    Facebook
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>1064     K0291       2025-10-25  38.0    Kraków      Google
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>454      K0291       2025-10-25  38.0    Kraków      Google
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>56       K0344       2025-06-21  28.0  Warszawa  influencer
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>504      K0344       2025-06-21  28.0  Warszawa  influencer
+</span></code></pre></div>
+<p>Ten sam klient, ta sama data, to samo wszystko — najpewniej import z dwóch
+systemów. Usuwamy:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">klienci</span> <span class="o">=</span> <span class="n">klienci</span><span class="o">.</span><span class="n">drop_duplicates</span><span class="p">()</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="n">klienci</span><span class="o">.</span><span class="n">shape</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>(1200, 5)
+</span></code></pre></div>
+<p>1200 klientów. Gdybyśmy tego nie zrobili, 12 osób liczyłoby się podwójnie —
+a po połączeniu z zamówieniami podwoiłyby się także ich zakupy.</p>
+<div class="admonition note">
+<p class="admonition-title">Duplikat to nie zawsze identyczny wiersz</p>
+<p><code>duplicated()</code> szuka kopii <strong>całego wiersza</strong>. Czasem ten sam klient trafia do
+danych dwa razy z innym adresem albo inną datą — wtedy całe wiersze się
+różnią, ale identyfikator się powtarza. Dlatego sprawdź też sam klucz:
+<code>klienci["klient_id"].duplicated().sum()</code>. U nas po usunięciu kopii wychodzi
+<strong>0</strong> — każdy klient jest raz.</p>
+</div>
+<h3 id="niespojne-zapisy">Niespójne zapisy<a class="headerlink" href="#niespojne-zapisy" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="n">klienci</span><span class="p">[</span><span class="s2">"miasto"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>miasto
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>inne         383
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>Warszawa     258
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>Kraków       152
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a>Wrocław      114
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>Poznań       105
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a>Gdańsk        80
+</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a>Łódź          78
+</span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a>Krakow         9
+</span><span id="__span-11-10"><a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a>warszawa       9
+</span><span id="__span-11-11"><a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a>Warszawa       8
+</span><span id="__span-11-12"><a id="__codelineno-11-12" name="__codelineno-11-12" href="#__codelineno-11-12"></a>WARSZAWA       4
+</span><span id="__span-11-13"><a id="__codelineno-11-13" name="__codelineno-11-13" href="#__codelineno-11-13"></a>Name: count, dtype: int64
+</span></code></pre></div>
+<p>Policz Warszawy. <code>Warszawa</code>, <code>warszawa</code>, <code>WARSZAWA</code> — a do tego <strong>dwie</strong> pozycje
+<code>Warszawa</code>, które wyglądają identycznie. Jedna z nich ma na końcu spację:
+<code>"Warszawa "</code>. Dla człowieka to to samo miasto, dla komputera — cztery różne
+napisy. Plus <code>Krakow</code> bez ogonka.</p>
+<p>Gdybyśmy teraz policzyli klientów według miast, Warszawa straciłaby 21 osób,
+a Kraków 9. Naprawiamy:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="n">klienci</span><span class="p">[</span><span class="s2">"miasto"</span><span class="p">]</span> <span class="o">=</span> <span class="n">klienci</span><span class="p">[</span><span class="s2">"miasto"</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">title</span><span class="p">()</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="n">klienci</span><span class="p">[</span><span class="s2">"miasto"</span><span class="p">]</span> <span class="o">=</span> <span class="n">klienci</span><span class="p">[</span><span class="s2">"miasto"</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">({</span><span class="s2">"Krakow"</span><span class="p">:</span> <span class="s2">"Kraków"</span><span class="p">})</span>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="n">klienci</span><span class="p">[</span><span class="s2">"miasto"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>miasto
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>Inne        383
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>Warszawa    279
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>Kraków      161
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>Wrocław     114
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>Poznań      105
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>Gdańsk       80
+</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a>Łódź         78
+</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a>Name: count, dtype: int64
+</span></code></pre></div>
+<ul>
+<li><code>.str</code> daje dostęp do operacji na tekście — tak jak <code>.dt</code> dawało dostęp do
+  części daty,</li>
+<li><code>.str.strip()</code> obcina spacje z początku i końca,</li>
+<li><code>.str.title()</code> zamienia na „Wielka Litera Na Początku Słowa" — dlatego <code>inne</code>
+  zmieniło się w <code>Inne</code>,</li>
+<li><code>.replace({...})</code> zamienia konkretne wartości na inne — na literówki, których
+  nie da się poprawić automatycznie.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">To samo w Excelu</p>
+<p><code>=USUŃ.ZBĘDNE.ODSTĘPY(D2)</code> obcina spacje, <code>=Z.WIELKIEJ.LITERY(D2)</code> robi to
+samo co <code>title()</code>, a <em>Narzędzia główne → Znajdź i zamień</em> to <code>replace</code>.
+Tylko że w Pythonie zostaje ślad, co dokładnie poprawiłeś.</p>
+</div>
+<h3 id="wartosci-niemozliwe">Wartości niemożliwe<a class="headerlink" href="#wartosci-niemozliwe" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="n">klienci</span><span class="p">[</span><span class="s2">"wiek"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>count    901.000000
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>mean      34.896781
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>std       10.980761
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>min        0.000000
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a>25%       28.000000
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>50%       34.000000
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a>75%       41.000000
+</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a>max      150.000000
+</span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a>Name: wiek, dtype: float64
+</span></code></pre></div>
+<p>Najmłodszy klient ma <strong>0 lat</strong>, najstarszy <strong>150</strong>. Żadne z nich nie kupuje
+butów do biegania. Kto jeszcze odstaje?</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="n">niemozliwy</span> <span class="o">=</span> <span class="p">(</span><span class="n">klienci</span><span class="p">[</span><span class="s2">"wiek"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">18</span><span class="p">)</span> <span class="o">|</span> <span class="p">(</span><span class="n">klienci</span><span class="p">[</span><span class="s2">"wiek"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">100</span><span class="p">)</span>
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a><span class="n">klienci</span><span class="p">[</span><span class="n">niemozliwy</span><span class="p">]</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>    klient_id data_rejestracji   wiek  miasto      kanal
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>13      K0525       2025-12-12    0.0    Inne     Google
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>150     K0353       2025-12-22  150.0  Kraków     Google
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>175     K0617       2025-03-19    0.0  Poznań     Google
+</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a>299     K0345       2025-03-08    3.0    Inne  polecenie
+</span></code></pre></div>
+<p>Cztery osoby: dwa zera, trzylatek i stupięćdziesięciolatek. To typowe literówki
+w formularzu (albo żarty). Prawdziwego wieku tych osób nie znamy — więc uczciwie
+będzie zapisać go jako <strong>brak</strong>, a nie zgadywać:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="n">klienci</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">niemozliwy</span><span class="p">,</span> <span class="s2">"wiek"</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="n">klienci</span><span class="p">[</span><span class="s2">"wiek"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>count    897.000000
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>mean      34.881828
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>std       10.122987
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>min       18.000000
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>25%       28.000000
+</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>50%       34.000000
+</span><span id="__span-19-7"><a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a>75%       41.000000
+</span><span id="__span-19-8"><a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>max       69.000000
+</span><span id="__span-19-9"><a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a>Name: wiek, dtype: float64
+</span></code></pre></div>
+<p><code>klienci.loc[wiersze, kolumna] = wartość</code> czytaj jak zdanie: <em>w tych wierszach,
+w tej kolumnie, wpisz to</em>. <code>None</code> w kolumnie liczbowej zamienia się w <code>NaN</code>.
+Teraz wiek mieści się między 18 a 69 lat. Średnia prawie się nie zmieniła (zera
+i 150 akurat się zniosły), ale odchylenie standardowe spadło z 11 do 10 lat —
+cztery błędne wartości sztucznie rozciągały rozkład w obie strony.</p>
+<div class="admonition warning">
+<p class="admonition-title">Niemożliwe to nie to samo co odstające</p>
+<p>Na zajęciach 2 gospodarstwo z dochodem 68 000 zł było <strong>odstające, ale
+prawdziwe</strong> — zostawiliśmy je. Wiek 150 lat jest <strong>niemożliwy</strong> — to błąd.
+Granicę wyznacza wiedza o świecie, nie statystyka: musisz wiedzieć, jakie
+wartości są w ogóle możliwe dla danej kolumny.</p>
+</div>
+<hr />
+<h2 id="braki-danych">Braki danych<a class="headerlink" href="#braki-danych" title="Permanent link">#</a></h2>
+<h3 id="ile-ich-jest">Ile ich jest<a class="headerlink" href="#ile-ich-jest" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="n">klienci</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>klient_id             0
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>data_rejestracji      0
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>wiek                303
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>miasto                0
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a>kanal                 0
+</span><span id="__span-21-6"><a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a>dtype: int64
+</span></code></pre></div>
+<p><code>isna()</code> zamienia każdą komórkę na <code>True</code> (brak) albo <code>False</code> (jest wartość),
+a <code>sum()</code> liczy braki w każdej kolumnie. Brakuje wieku u 303 klientów — to
+puste komórki z pliku plus 4 niemożliwe wartości, które sami przed chwilą
+wyczyściliśmy. Procentowo:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="p">(</span><span class="n">klienci</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">*</span> <span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>klient_id            0.0
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>data_rejestracji     0.0
+</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>wiek                25.2
+</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>miasto               0.0
+</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>kanal                0.0
+</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a>dtype: float64
+</span></code></pre></div>
+<p>Średnia z <code>True</code>/<code>False</code> to <strong>odsetek</strong> wartości <code>True</code> — tu: odsetek braków.
+Ten trik przyda się jeszcze nie raz.</p>
+<h3 id="gdzie-sa-braki-najwazniejsze-pytanie">Gdzie są braki — najważniejsze pytanie<a class="headerlink" href="#gdzie-sa-braki-najwazniejsze-pytanie" title="Permanent link">#</a></h3>
+<p>Ćwierć klientów bez wieku to dużo. Ale ważniejsze od tego, <strong>ile</strong> jest braków,
+jest to, <strong>gdzie</strong> są. Sprawdźmy, czy braki rozkładają się równo między kanały:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="n">klienci</span><span class="p">[</span><span class="s2">"brak_wieku"</span><span class="p">]</span> <span class="o">=</span> <span class="n">klienci</span><span class="p">[</span><span class="s2">"wiek"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span>
+</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>
+</span><span id="__span-24-3"><a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a><span class="n">klienci</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"kanal"</span><span class="p">)[</span><span class="s2">"brak_wieku"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>kanal
+</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>Facebook      0.55
+</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>Google        0.03
+</span><span id="__span-25-4"><a id="__codelineno-25-4" name="__codelineno-25-4" href="#__codelineno-25-4"></a>influencer    0.05
+</span><span id="__span-25-5"><a id="__codelineno-25-5" name="__codelineno-25-5" href="#__codelineno-25-5"></a>polecenie     0.05
+</span><span id="__span-25-6"><a id="__codelineno-25-6" name="__codelineno-25-6" href="#__codelineno-25-6"></a>Name: brak_wieku, dtype: float64
+</span></code></pre></div>
+<p>Wcale nie równo. U klientów z Google, poleceń i influencerów brakuje wieku
+u 2–5%. U klientów z <strong>Facebooka — u ponad połowy</strong>. Wyjaśnienie jest proste:
+kto zakłada konto przez „Zaloguj się z Facebookiem", nie wypełnia formularza,
+a Facebook nie przekazuje sklepowi wieku.</p>
+<p>To znaczy, że braki <strong>nie są przypadkowe</strong> — wiążą się z kanałem, który właśnie
+chcemy oceniać. I tu czai się pułapka.</p>
+<h3 id="co-zrobic-z-brakami">Co zrobić z brakami<a class="headerlink" href="#co-zrobic-z-brakami" title="Permanent link">#</a></h3>
+<p>Najprostsza metoda, polecana w co drugim poradniku — wyrzucić wiersze z brakami:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="nb">print</span><span class="p">(</span><span class="n">klienci</span><span class="p">[</span><span class="s2">"kanal"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">())</span>
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">klienci</span><span class="o">.</span><span class="n">dropna</span><span class="p">()[</span><span class="s2">"kanal"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">())</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>kanal
+</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>Facebook      499
+</span><span id="__span-27-3"><a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a>Google        383
+</span><span id="__span-27-4"><a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a>influencer    170
+</span><span id="__span-27-5"><a id="__codelineno-27-5" name="__codelineno-27-5" href="#__codelineno-27-5"></a>polecenie     148
+</span><span id="__span-27-6"><a id="__codelineno-27-6" name="__codelineno-27-6" href="#__codelineno-27-6"></a>Name: count, dtype: int64
+</span><span id="__span-27-7"><a id="__codelineno-27-7" name="__codelineno-27-7" href="#__codelineno-27-7"></a>kanal
+</span><span id="__span-27-8"><a id="__codelineno-27-8" name="__codelineno-27-8" href="#__codelineno-27-8"></a>Google        371
+</span><span id="__span-27-9"><a id="__codelineno-27-9" name="__codelineno-27-9" href="#__codelineno-27-9"></a>Facebook      224
+</span><span id="__span-27-10"><a id="__codelineno-27-10" name="__codelineno-27-10" href="#__codelineno-27-10"></a>influencer    162
+</span><span id="__span-27-11"><a id="__codelineno-27-11" name="__codelineno-27-11" href="#__codelineno-27-11"></a>polecenie     140
+</span><span id="__span-27-12"><a id="__codelineno-27-12" name="__codelineno-27-12" href="#__codelineno-27-12"></a>Name: count, dtype: int64
+</span></code></pre></div>
+<p><code>dropna()</code> usuwa każdy wiersz, w którym brakuje czegokolwiek. Z 1200 klientów
+zostaje 897 — ale nie po równo: Facebook traci <strong>ponad połowę</strong> klientów, a inne
+kanały prawie nic. Każde porównanie kanałów na takich danych byłoby fałszywe,
+zanim w ogóle zaczęlibyśmy liczyć. A przecież tym klientom nie brakuje niczego,
+co jest potrzebne do oceny kanału — nie znamy tylko ich wieku.</p>
+<p>Masz trzy możliwości:</p>
+<table>
+<thead>
+<tr>
+<th>Co robimy</th>
+<th>Jak</th>
+<th>Kiedy ma sens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>usuwamy wiersze</strong></td>
+<td><code>df.dropna(subset=["wiek"])</code></td>
+<td>braków jest mało i są przypadkowe</td>
+</tr>
+<tr>
+<td><strong>uzupełniamy</strong></td>
+<td><code>df["wiek"].fillna(df["wiek"].median())</code></td>
+<td>brakuje niewiele, a dalsza metoda nie znosi braków (np. niektóre modele ML)</td>
+</tr>
+<tr>
+<td><strong>zostawiamy</strong></td>
+<td>nic nie robimy</td>
+<td>gdy brakująca kolumna nie jest potrzebna albo pandas sam sobie z nią radzi</td>
+</tr>
+</tbody>
+</table>
+<p>My <strong>zostawiamy</strong>. Wiek nie jest potrzebny do oceny kanałów, a tam, gdzie będzie
+potrzebny, pandas sam pominie braki — <code>mean()</code>, <code>median()</code> czy <code>describe()</code>
+liczą tylko z dostępnych wartości.</p>
+<div class="admonition warning">
+<p class="admonition-title">Uzupełnianie też zniekształca</p>
+<p>Gdybyśmy uzupełnili braki medianą, 303 klientów miałoby nagle dokładnie
+34 lata. Histogram wieku dostałby gigantyczny słupek przy 34, a różnice
+między kanałami by się rozmyły. Uzupełniona wartość to <strong>zgadywanie</strong> —
+zawsze napisz, że to zrobiłeś.</p>
+</div>
+<div class="admonition quote">
+<p class="admonition-title">Brak danych to też informacja</p>
+<p>Zanim cokolwiek zrobisz z brakami, zapytaj: <strong>dlaczego ich brakuje?</strong> Tu
+odpowiedź („logowanie przez Facebook") powiedziała nam więcej o kanałach niż
+sam wiek. Jeśli usuwasz albo uzupełniasz braki — napisz <strong>co</strong>, <strong>ile</strong>
+i <strong>dlaczego</strong>, tak samo jak przy wartościach odstających.</p>
+</div>
+<hr />
+<h2 id="przerwa-10-minut">Przerwa — 10 minut<a class="headerlink" href="#przerwa-10-minut" title="Permanent link">#</a></h2>
+<hr />
+<h2 id="aczenie-zbiorow">Łączenie zbiorów<a class="headerlink" href="#aczenie-zbiorow" title="Permanent link">#</a></h2>
+<p>Mamy klientów, ale nie wiemy, ile kupili — to jest w drugim pliku:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science/dane/zamowienia_2026.csv"</span>
+</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a><span class="n">zamowienia</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">URL</span><span class="p">,</span> <span class="n">parse_dates</span><span class="o">=</span><span class="p">[</span><span class="s2">"data"</span><span class="p">])</span>
+</span><span id="__span-28-3"><a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a>
+</span><span id="__span-28-4"><a id="__codelineno-28-4" name="__codelineno-28-4" href="#__codelineno-28-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">zamowienia</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+</span><span id="__span-28-5"><a id="__codelineno-28-5" name="__codelineno-28-5" href="#__codelineno-28-5"></a><span class="n">zamowienia</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>(2339, 4)
+</span><span id="__span-29-2"><a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a>  zamowienie_id klient_id       data  wartosc
+</span><span id="__span-29-3"><a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a>0        Z00001     K0942 2025-01-09   105.35
+</span><span id="__span-29-4"><a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a>1        Z00002     K1174 2025-01-11   290.77
+</span><span id="__span-29-5"><a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a>2        Z00003     K1036 2025-01-13   159.64
+</span><span id="__span-29-6"><a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a>3        Z00004     K0170 2025-01-17   182.81
+</span><span id="__span-29-7"><a id="__codelineno-29-7" name="__codelineno-29-7" href="#__codelineno-29-7"></a>4        Z00005     K0745 2025-01-21   254.84
+</span></code></pre></div>
+<p>2339 zamówień. Każde ma <code>klient_id</code> — jeden klient może mieć wiele zamówień,
+a może nie mieć żadnego.</p>
+<h3 id="krok-1-jeden-wiersz-na-klienta">Krok 1: jeden wiersz na klienta<a class="headerlink" href="#krok-1-jeden-wiersz-na-klienta" title="Permanent link">#</a></h3>
+<p>Chcemy dopisać każdemu klientowi, ile razy kupił i za ile. Najpierw streszczamy
+zamówienia do <strong>jednego wiersza na klienta</strong>:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="n">na_klienta</span> <span class="o">=</span> <span class="n">zamowienia</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"klient_id"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
+</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>    <span class="n">liczba_zamowien</span><span class="o">=</span><span class="p">(</span><span class="s2">"zamowienie_id"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">),</span>
+</span><span id="__span-30-3"><a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a>    <span class="n">przychod</span><span class="o">=</span><span class="p">(</span><span class="s2">"wartosc"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">),</span>
+</span><span id="__span-30-4"><a id="__codelineno-30-4" name="__codelineno-30-4" href="#__codelineno-30-4"></a><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+</span><span id="__span-30-5"><a id="__codelineno-30-5" name="__codelineno-30-5" href="#__codelineno-30-5"></a>
+</span><span id="__span-30-6"><a id="__codelineno-30-6" name="__codelineno-30-6" href="#__codelineno-30-6"></a><span class="n">na_klienta</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>  klient_id  liczba_zamowien  przychod
+</span><span id="__span-31-2"><a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a>0     K0001                6   1251.71
+</span><span id="__span-31-3"><a id="__codelineno-31-3" name="__codelineno-31-3" href="#__codelineno-31-3"></a>1     K0002                6    796.14
+</span><span id="__span-31-4"><a id="__codelineno-31-4" name="__codelineno-31-4" href="#__codelineno-31-4"></a>2     K0003                4    544.88
+</span><span id="__span-31-5"><a id="__codelineno-31-5" name="__codelineno-31-5" href="#__codelineno-31-5"></a>3     K0004                2    197.85
+</span><span id="__span-31-6"><a id="__codelineno-31-6" name="__codelineno-31-6" href="#__codelineno-31-6"></a>4     K0005                4    647.08
+</span></code></pre></div>
+<p>Dwie nowe rzeczy:</p>
+<ul>
+<li><code>agg(nowa_nazwa=("kolumna", "funkcja"))</code> — <code>agg</code> z <strong>nazwami</strong>. Każda linijka to
+  jedna kolumna wyniku: jak ma się nazywać, z której kolumny ją policzyć i jaką
+  funkcją. Czytelniej niż <code>agg(["count", "sum"])</code> i można liczyć różne rzeczy
+  z różnych kolumn.</li>
+<li><code>reset_index()</code> — po <code>groupby</code> identyfikator klienta ląduje w indeksie;
+  <code>reset_index()</code> robi z niego z powrotem zwykłą kolumnę, po której da się łączyć.</li>
+</ul>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="nb">len</span><span class="p">(</span><span class="n">na_klienta</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>918
+</span></code></pre></div>
+<p>Zamówienia złożyło 918 klientów z 1200. Pozostałych 282 założyło konto i nigdy
+nic nie kupiło — w tabeli <code>na_klienta</code> ich nie ma.</p>
+<h3 id="krok-2-merge">Krok 2: <code>merge</code><a class="headerlink" href="#krok-2-merge" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="n">df</span> <span class="o">=</span> <span class="n">klienci</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">na_klienta</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s2">"klient_id"</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"left"</span><span class="p">)</span>
+</span><span id="__span-34-2"><a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a>
+</span><span id="__span-34-3"><a id="__codelineno-34-3" name="__codelineno-34-3" href="#__codelineno-34-3"></a><span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+</span><span id="__span-34-4"><a id="__codelineno-34-4" name="__codelineno-34-4" href="#__codelineno-34-4"></a><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-35-1"><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>(1200, 8)
+</span><span id="__span-35-2"><a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>  klient_id data_rejestracji  wiek    miasto      kanal  brak_wieku  \
+</span><span id="__span-35-3"><a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a>0     K0834       2025-06-11   NaN  Warszawa     Google        True
+</span><span id="__span-35-4"><a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a>1     K0301       2025-01-28   NaN  Warszawa   Facebook        True
+</span><span id="__span-35-5"><a id="__codelineno-35-5" name="__codelineno-35-5" href="#__codelineno-35-5"></a>2     K1039       2025-06-27  18.0    Kraków   Facebook       False
+</span><span id="__span-35-6"><a id="__codelineno-35-6" name="__codelineno-35-6" href="#__codelineno-35-6"></a>3     K0840       2025-09-29   NaN    Poznań   Facebook        True
+</span><span id="__span-35-7"><a id="__codelineno-35-7" name="__codelineno-35-7" href="#__codelineno-35-7"></a>4     K0236       2025-07-07  61.0      Inne  polecenie       False
+</span><span id="__span-35-8"><a id="__codelineno-35-8" name="__codelineno-35-8" href="#__codelineno-35-8"></a>
+</span><span id="__span-35-9"><a id="__codelineno-35-9" name="__codelineno-35-9" href="#__codelineno-35-9"></a>   liczba_zamowien  przychod
+</span><span id="__span-35-10"><a id="__codelineno-35-10" name="__codelineno-35-10" href="#__codelineno-35-10"></a>0              2.0    695.63
+</span><span id="__span-35-11"><a id="__codelineno-35-11" name="__codelineno-35-11" href="#__codelineno-35-11"></a>1              NaN       NaN
+</span><span id="__span-35-12"><a id="__codelineno-35-12" name="__codelineno-35-12" href="#__codelineno-35-12"></a>2              NaN       NaN
+</span><span id="__span-35-13"><a id="__codelineno-35-13" name="__codelineno-35-13" href="#__codelineno-35-13"></a>3              1.0    214.78
+</span><span id="__span-35-14"><a id="__codelineno-35-14" name="__codelineno-35-14" href="#__codelineno-35-14"></a>4              5.0   1049.42
+</span></code></pre></div>
+<p><code>merge</code> to odpowiednik <code>WYSZUKAJ.PIONOWO</code> (albo <code>X.WYSZUKAJ</code>) z Excela: do każdego
+klienta z lewej tabeli dociąga pasujący wiersz z prawej, po wspólnej kolumnie
+<code>on="klient_id"</code>. Tylko że robi to dla wszystkich kolumn naraz i bez przeciągania
+formuły.</p>
+<p><strong>Sprawdzenie numer jeden po każdym łączeniu: liczba wierszy.</strong> Było 1200
+klientów, jest 1200 wierszy — dobrze. Gdyby wyszło więcej, znaczyłoby to, że
+jakiś klient pasuje do kilku wierszy z prawej tabeli (np. przez duplikaty)
+i jego dane się powieliły.</p>
+<p>Argument <code>how</code> decyduje, co z wierszami bez pary:</p>
+<table>
+<thead>
+<tr>
+<th><code>how=</code></th>
+<th>Co zostaje</th>
+<th>U nas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"left"</code></td>
+<td><strong>wszystkie</strong> wiersze z lewej tabeli, brakujące dane z prawej jako <code>NaN</code></td>
+<td>1200 klientów, w tym 282 bez zamówień</td>
+</tr>
+<tr>
+<td><code>"inner"</code> (domyślnie)</td>
+<td>tylko wiersze, które mają parę w obu tabelach</td>
+<td>918 — znikają klienci, którzy nic nie kupili</td>
+</tr>
+</tbody>
+</table>
+<p>Gdybyśmy zapomnieli o <code>how="left"</code>, zgubilibyśmy 282 klientów, którzy nic nie
+kupili — a to akurat <strong>najważniejsza</strong> informacja o jakości kanału.</p>
+<h3 id="nan-po-aczeniu-znaczy-co-innego"><code>NaN</code> po łączeniu znaczy co innego<a class="headerlink" href="#nan-po-aczeniu-znaczy-co-innego" title="Permanent link">#</a></h3>
+<p>Klienci bez zamówień mają teraz <code>NaN</code> w <code>liczba_zamowien</code> i <code>przychod</code>. Ale to
+nie jest „nie wiemy" jak przy wieku — <strong>wiemy</strong> dokładnie: nie kupili nic. Tu
+brak oznacza zero:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a><span class="n">df</span><span class="p">[[</span><span class="s2">"liczba_zamowien"</span><span class="p">,</span> <span class="s2">"przychod"</span><span class="p">]]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[[</span><span class="s2">"liczba_zamowien"</span><span class="p">,</span> <span class="s2">"przychod"</span><span class="p">]]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+</span><span id="__span-36-2"><a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>
+</span><span id="__span-36-3"><a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a><span class="n">df</span><span class="p">[[</span><span class="s2">"liczba_zamowien"</span><span class="p">,</span> <span class="s2">"przychod"</span><span class="p">]]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-37-1"><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>       liczba_zamowien  przychod
+</span><span id="__span-37-2"><a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a>count          1200.00   1200.00
+</span><span id="__span-37-3"><a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a>mean              1.95    340.02
+</span><span id="__span-37-4"><a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a>std               1.83    342.99
+</span><span id="__span-37-5"><a id="__codelineno-37-5" name="__codelineno-37-5" href="#__codelineno-37-5"></a>min               0.00      0.00
+</span><span id="__span-37-6"><a id="__codelineno-37-6" name="__codelineno-37-6" href="#__codelineno-37-6"></a>25%               1.00     61.06
+</span><span id="__span-37-7"><a id="__codelineno-37-7" name="__codelineno-37-7" href="#__codelineno-37-7"></a>50%               2.00    253.80
+</span><span id="__span-37-8"><a id="__codelineno-37-8" name="__codelineno-37-8" href="#__codelineno-37-8"></a>75%               3.00    523.64
+</span><span id="__span-37-9"><a id="__codelineno-37-9" name="__codelineno-37-9" href="#__codelineno-37-9"></a>max              11.00   2276.72
+</span></code></pre></div>
+<div class="admonition danger">
+<p class="admonition-title">Zanim uzupełnisz zerem, zapytaj, co znaczy brak</p>
+<p>Brak wieku = <strong>nie wiemy</strong>, ile klient ma lat → zostawiamy <code>NaN</code>.
+Brak zamówień po łączeniu = <strong>wiemy</strong>, że klient nic nie kupił → wpisujemy 0.
+Brak przychodu, bo kasa się zepsuła = <strong>nie wiemy</strong>, ile sklep sprzedał →
+zero byłoby kłamstwem. Ta sama komórka <code>NaN</code>, trzy różne historie.</p>
+</div>
+<h3 id="trzecia-tabela-koszty-kanaow">Trzecia tabela: koszty kanałów<a class="headerlink" href="#trzecia-tabela-koszty-kanaow" title="Permanent link">#</a></h3>
+<p>Od działu marketingu dostajemy jeszcze średni koszt pozyskania jednego klienta
+w każdym kanale (reklamy, prowizje dla influencerów, bon dla polecającego).
+To tylko cztery liczby — wpisujemy je ręcznie, jak fundusze na zajęciach 2:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a><span class="n">koszty</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+</span><span id="__span-38-2"><a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a>    <span class="s2">"kanal"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Facebook"</span><span class="p">,</span> <span class="s2">"Google"</span><span class="p">,</span> <span class="s2">"polecenie"</span><span class="p">,</span> <span class="s2">"influencer"</span><span class="p">],</span>
+</span><span id="__span-38-3"><a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a>    <span class="s2">"koszt_pozyskania"</span><span class="p">:</span> <span class="p">[</span><span class="mi">30</span><span class="p">,</span> <span class="mi">65</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">90</span><span class="p">],</span>
+</span><span id="__span-38-4"><a id="__codelineno-38-4" name="__codelineno-38-4" href="#__codelineno-38-4"></a><span class="p">})</span>
+</span><span id="__span-38-5"><a id="__codelineno-38-5" name="__codelineno-38-5" href="#__codelineno-38-5"></a>
+</span><span id="__span-38-6"><a id="__codelineno-38-6" name="__codelineno-38-6" href="#__codelineno-38-6"></a><span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">koszty</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s2">"kanal"</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"left"</span><span class="p">)</span>
+</span><span id="__span-38-7"><a id="__codelineno-38-7" name="__codelineno-38-7" href="#__codelineno-38-7"></a><span class="n">df</span><span class="o">.</span><span class="n">shape</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-39-1"><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a>(1200, 9)
+</span></code></pre></div>
+<p>Nadal 1200 wierszy. Każdy klient ma teraz dopisany koszt swojego kanału.</p>
+<hr />
+<h2 id="grupowanie-i-wnioski-biznesowe">Grupowanie i wnioski biznesowe<a class="headerlink" href="#grupowanie-i-wnioski-biznesowe" title="Permanent link">#</a></h2>
+<h3 id="wskazniki-zamiast-sum">Wskaźniki zamiast sum<a class="headerlink" href="#wskazniki-zamiast-sum" title="Permanent link">#</a></h3>
+<p>Wracamy do pytania kierowniczki marketingu. Dla każdego kanału liczymy, ilu
+przyniósł klientów, jaki odsetek z nich cokolwiek kupił i ile średnio wydali:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-40-1"><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a><span class="n">df</span><span class="p">[</span><span class="s2">"kupil"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"liczba_zamowien"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span>
+</span><span id="__span-40-2"><a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a>
+</span><span id="__span-40-3"><a id="__codelineno-40-3" name="__codelineno-40-3" href="#__codelineno-40-3"></a><span class="n">kanaly</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"kanal"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
+</span><span id="__span-40-4"><a id="__codelineno-40-4" name="__codelineno-40-4" href="#__codelineno-40-4"></a>    <span class="n">klienci</span><span class="o">=</span><span class="p">(</span><span class="s2">"klient_id"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">),</span>
+</span><span id="__span-40-5"><a id="__codelineno-40-5" name="__codelineno-40-5" href="#__codelineno-40-5"></a>    <span class="n">odsetek_kupujacych</span><span class="o">=</span><span class="p">(</span><span class="s2">"kupil"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">),</span>
+</span><span id="__span-40-6"><a id="__codelineno-40-6" name="__codelineno-40-6" href="#__codelineno-40-6"></a>    <span class="n">przychod_na_klienta</span><span class="o">=</span><span class="p">(</span><span class="s2">"przychod"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">),</span>
+</span><span id="__span-40-7"><a id="__codelineno-40-7" name="__codelineno-40-7" href="#__codelineno-40-7"></a>    <span class="n">koszt_pozyskania</span><span class="o">=</span><span class="p">(</span><span class="s2">"koszt_pozyskania"</span><span class="p">,</span> <span class="s2">"first"</span><span class="p">),</span>
+</span><span id="__span-40-8"><a id="__codelineno-40-8" name="__codelineno-40-8" href="#__codelineno-40-8"></a><span class="p">)</span>
+</span><span id="__span-40-9"><a id="__codelineno-40-9" name="__codelineno-40-9" href="#__codelineno-40-9"></a><span class="n">kanaly</span><span class="p">[</span><span class="s2">"przychod_na_1_zl"</span><span class="p">]</span> <span class="o">=</span> <span class="n">kanaly</span><span class="p">[</span><span class="s2">"przychod_na_klienta"</span><span class="p">]</span> <span class="o">/</span> <span class="n">kanaly</span><span class="p">[</span><span class="s2">"koszt_pozyskania"</span><span class="p">]</span>
+</span><span id="__span-40-10"><a id="__codelineno-40-10" name="__codelineno-40-10" href="#__codelineno-40-10"></a>
+</span><span id="__span-40-11"><a id="__codelineno-40-11" name="__codelineno-40-11" href="#__codelineno-40-11"></a><span class="n">kanaly</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"przychod_na_1_zl"</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-41-1"><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>            klienci  odsetek_kupujacych  przychod_na_klienta  \
+</span><span id="__span-41-2"><a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a>kanal
+</span><span id="__span-41-3"><a id="__codelineno-41-3" name="__codelineno-41-3" href="#__codelineno-41-3"></a>polecenie       148                0.99               728.30
+</span><span id="__span-41-4"><a id="__codelineno-41-4" name="__codelineno-41-4" href="#__codelineno-41-4"></a>Google          383                0.94               464.09
+</span><span id="__span-41-5"><a id="__codelineno-41-5" name="__codelineno-41-5" href="#__codelineno-41-5"></a>Facebook        499                0.57               154.87
+</span><span id="__span-41-6"><a id="__codelineno-41-6" name="__codelineno-41-6" href="#__codelineno-41-6"></a>influencer      170                0.77               265.94
+</span><span id="__span-41-7"><a id="__codelineno-41-7" name="__codelineno-41-7" href="#__codelineno-41-7"></a>
+</span><span id="__span-41-8"><a id="__codelineno-41-8" name="__codelineno-41-8" href="#__codelineno-41-8"></a>            koszt_pozyskania  przychod_na_1_zl
+</span><span id="__span-41-9"><a id="__codelineno-41-9" name="__codelineno-41-9" href="#__codelineno-41-9"></a>kanal
+</span><span id="__span-41-10"><a id="__codelineno-41-10" name="__codelineno-41-10" href="#__codelineno-41-10"></a>polecenie                 40             18.21
+</span><span id="__span-41-11"><a id="__codelineno-41-11" name="__codelineno-41-11" href="#__codelineno-41-11"></a>Google                    65              7.14
+</span><span id="__span-41-12"><a id="__codelineno-41-12" name="__codelineno-41-12" href="#__codelineno-41-12"></a>Facebook                  30              5.16
+</span><span id="__span-41-13"><a id="__codelineno-41-13" name="__codelineno-41-13" href="#__codelineno-41-13"></a>influencer                90              2.95
+</span></code></pre></div>
+<ul>
+<li><code>("kupil", "mean")</code> — znowu średnia z <code>True</code>/<code>False</code>, czyli <strong>odsetek</strong>
+  klientów, którzy coś kupili,</li>
+<li><code>("koszt_pozyskania", "first")</code> — koszt jest taki sam dla całego kanału,
+  więc bierzemy pierwszą wartość z grupy,</li>
+<li><code>przychod_na_1_zl</code> — ile złotych przychodu przyniósł każdy złoty wydany na
+  pozyskanie klienta.</li>
+</ul>
+<p>Czytamy wiersz po wierszu:</p>
+<ul>
+<li><strong>Facebook</strong> rzeczywiście daje najwięcej klientów (499) i najtaniej (30 zł). Ale
+  <strong>43% z nich nie kupiło nic</strong>, a przeciętny klient wydał niecałe 155 zł.
+  Każda złotówka wydana na Facebooka wraca jako ok. 5 zł przychodu.</li>
+<li><strong>Polecenia</strong> dają najmniej klientów, ale prawie każdy kupuje i wydaje średnio
+  ponad 700 zł. Złotówka wraca jako <strong>18 zł</strong> — ponad trzy razy lepiej niż
+  Facebook.</li>
+<li><strong>Influencerzy</strong> są najdrożsi, a ich klienci kupują przeciętnie — najgorszy
+  zwrot ze wszystkich.</li>
+</ul>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-42-1"><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a><span class="n">kanaly</span><span class="p">[</span><span class="s2">"przychod_na_1_zl"</span><span class="p">]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">()</span><span class="o">.</span><span class="n">plot</span><span class="o">.</span><span class="n">barh</span><span class="p">(</span>
+</span><span id="__span-42-2"><a id="__codelineno-42-2" name="__codelineno-42-2" href="#__codelineno-42-2"></a>    <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="n">title</span><span class="o">=</span><span class="s2">"Polecenia zarabiają najwięcej na każdej złotówce kosztu"</span>
+</span><span id="__span-42-3"><a id="__codelineno-42-3" name="__codelineno-42-3" href="#__codelineno-42-3"></a><span class="p">)</span>
+</span><span id="__span-42-4"><a id="__codelineno-42-4" name="__codelineno-42-4" href="#__codelineno-42-4"></a><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"przychód na 1 zł kosztu pozyskania [zł]"</span><span class="p">)</span>
+</span><span id="__span-42-5"><a id="__codelineno-42-5" name="__codelineno-42-5" href="#__codelineno-42-5"></a><span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">""</span><span class="p">)</span>
+</span></code></pre></div>
+<p><img alt="Przychód na 1 zł kosztu pozyskania w czterech kanałach" src="../obrazki/zajecia_3_kanaly.png" /></p>
+<p><code>barh</code> to wykres słupkowy poziomy — wygodny, gdy etykiety są dłuższe niż jedno
+słowo. Zwróć uwagę na tytuł: mówi wniosek, a nie „Wykres 1".</p>
+<div class="admonition warning">
+<p class="admonition-title">Porównuj wskaźniki, nie sumy</p>
+<p>Kierowniczka marketingu patrzyła na <strong>liczbę</strong> klientów — i według tej miary
+Facebook wygrywa. Ale sumy (klientów, przychodu, czegokolwiek) rosną po
+prostu z wielkością grupy: wygrałby każdy kanał, do którego wrzucono
+najwięcej pieniędzy. Przy grupach różnej wielkości porównuj <strong>średnie,
+odsetki i wskaźniki na jednostkę</strong>: na klienta, na złotówkę, na metr
+kwadratowy.</p>
+</div>
+<h3 id="grupy-z-liczb-pdcut">Grupy z liczb — <code>pd.cut</code><a class="headerlink" href="#grupy-z-liczb-pdcut" title="Permanent link">#</a></h3>
+<p>A kim są ci klienci? Wiek to liczba, ale do porównań wygodniej mieć <strong>grupy
+wiekowe</strong>:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-43-1"><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a><span class="n">df</span><span class="p">[</span><span class="s2">"grupa_wiekowa"</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">cut</span><span class="p">(</span>
+</span><span id="__span-43-2"><a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a>    <span class="n">df</span><span class="p">[</span><span class="s2">"wiek"</span><span class="p">],</span>
+</span><span id="__span-43-3"><a id="__codelineno-43-3" name="__codelineno-43-3" href="#__codelineno-43-3"></a>    <span class="n">bins</span><span class="o">=</span><span class="p">[</span><span class="mi">17</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">35</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">100</span><span class="p">],</span>
+</span><span id="__span-43-4"><a id="__codelineno-43-4" name="__codelineno-43-4" href="#__codelineno-43-4"></a>    <span class="n">labels</span><span class="o">=</span><span class="p">[</span><span class="s2">"18–25"</span><span class="p">,</span> <span class="s2">"26–35"</span><span class="p">,</span> <span class="s2">"36–50"</span><span class="p">,</span> <span class="s2">"51+"</span><span class="p">],</span>
+</span><span id="__span-43-5"><a id="__codelineno-43-5" name="__codelineno-43-5" href="#__codelineno-43-5"></a><span class="p">)</span>
+</span><span id="__span-43-6"><a id="__codelineno-43-6" name="__codelineno-43-6" href="#__codelineno-43-6"></a>
+</span><span id="__span-43-7"><a id="__codelineno-43-7" name="__codelineno-43-7" href="#__codelineno-43-7"></a><span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"kanal"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"grupa_wiekowa"</span><span class="p">],</span> <span class="n">normalize</span><span class="o">=</span><span class="s2">"index"</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-44-1"><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>grupa_wiekowa  18–25  26–35  36–50   51+
+</span><span id="__span-44-2"><a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a>kanal
+</span><span id="__span-44-3"><a id="__codelineno-44-3" name="__codelineno-44-3" href="#__codelineno-44-3"></a>Facebook        0.19   0.30   0.42  0.09
+</span><span id="__span-44-4"><a id="__codelineno-44-4" name="__codelineno-44-4" href="#__codelineno-44-4"></a>Google          0.14   0.33   0.46  0.08
+</span><span id="__span-44-5"><a id="__codelineno-44-5" name="__codelineno-44-5" href="#__codelineno-44-5"></a>influencer      0.29   0.64   0.07  0.00
+</span><span id="__span-44-6"><a id="__codelineno-44-6" name="__codelineno-44-6" href="#__codelineno-44-6"></a>polecenie       0.15   0.29   0.43  0.13
+</span></code></pre></div>
+<ul>
+<li><code>pd.cut</code> tnie liczby na przedziały: <code>bins=[17, 25, …]</code> znaczy „od 18 do 25",
+  „od 26 do 35" itd. (lewy koniec nie wchodzi, prawy wchodzi).</li>
+<li><code>pd.crosstab</code> to tabela przestawna, która <strong>liczy wystąpienia</strong> — kanał
+  w wierszach, grupa wiekowa w kolumnach. <code>normalize="index"</code> zamienia liczby na
+  udziały w wierszu, żeby kanały różnej wielkości dało się porównać.</li>
+</ul>
+<p>Od razu widać, że influencerzy docierają do najmłodszych — ponad 90% ich
+klientów ma najwyżej 35 lat, podczas gdy w pozostałych kanałach mniej niż
+połowa. Jeśli sklep chce dotrzeć do tej grupy, influencerzy mogą
+mieć sens mimo słabego zwrotu. To już decyzja biznesowa, nie statystyczna.</p>
+<div class="admonition note">
+<p class="admonition-title">Wiersz Facebooka opiera się na połowie klientów</p>
+<p><code>pd.cut</code> zostawia <code>NaN</code> tam, gdzie brakowało wieku, a <code>crosstab</code> je pomija.
+Struktura wieku Facebooka jest więc policzona na niecałej połowie jego
+klientów — tych, którzy podali wiek przy rejestracji. Przy raportowaniu
+trzeba to zaznaczyć.</p>
+</div>
+<h3 id="wniosek-dla-marketingu">Wniosek dla marketingu<a class="headerlink" href="#wniosek-dla-marketingu" title="Permanent link">#</a></h3>
+<div class="admonition success">
+<p class="admonition-title">Rekomendacja</p>
+<p>Facebook rzeczywiście daje najwięcej klientów najniższym kosztem — ale
+43% z nich nigdy nic nie kupuje, a każda złotówka wydana na ten kanał wraca
+jako ok. 5 zł przychodu. Polecenia dają ponad trzy razy więcej (18 zł na
+złotówkę), bo polecony klient prawie zawsze kupuje i robi to regularnie.
+<strong>Nie przesuwamy budżetu na Facebooka</strong> — warto raczej rozbudować program
+poleceń. Kampanie z influencerami mają najgorszy zwrot i ograniczylibyśmy je
+do działań skierowanych do najmłodszych klientów.</p>
+</div>
+<p>Dobra rekomendacja mówi też, <strong>czego nie wiemy</strong>:</p>
+<ul>
+<li>liczyliśmy <strong>przychód</strong>, a nie zysk — jeśli klienci z różnych kanałów kupują
+  produkty o różnej marży, ranking może się zmienić,</li>
+<li>koszt pozyskania to średnia od działu marketingu — nie sprawdzaliśmy, jak go
+  policzono,</li>
+<li>dane obejmują klientów z jednego roku; nie wiemy, czy w kolejnym roku polecenia
+  dałyby się „skalować" bez utraty jakości klientów.</li>
+</ul>
+<hr />
+<h2 id="od-opisu-do-prognozy">Od opisu do prognozy<a class="headerlink" href="#od-opisu-do-prognozy" title="Permanent link">#</a></h2>
+<p>Wszystko, co robiliśmy przez trzy zajęcia, odpowiada na pytanie <strong>„co się
+wydarzyło?"</strong>. Ten rodzaj analizy nazywa się <strong>analityką opisową</strong> (<em>descriptive
+analytics</em>). Ale biznes zwykle chce wiedzieć coś innego:</p>
+<table>
+<thead>
+<tr>
+<th>Analityka opisowa</th>
+<th>Analityka predykcyjna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Co się wydarzyło?</td>
+<td>Co się prawdopodobnie wydarzy?</td>
+</tr>
+<tr>
+<td>Który kanał przyniósł najlepszych klientów?</td>
+<td>Czy <strong>ten nowy</strong> klient coś kupi?</td>
+</tr>
+<tr>
+<td>Ilu klientów przestało kupować?</td>
+<td><strong>Który</strong> klient przestanie kupować w przyszłym miesiącu?</td>
+</tr>
+<tr>
+<td>średnie, grupy, wykresy</td>
+<td>modele uczenia maszynowego</td>
+</tr>
+</tbody>
+</table>
+<p>Żeby przewidywać, potrzebujemy dokładnie tego, co dziś zbudowaliśmy: czystej
+tabeli, w której jeden wiersz to jeden klient, a w kolumnach są informacje o nim
+i to, co chcemy przewidzieć. Tym zajmiemy się na ostatnich zajęciach.</p>
+<hr />
+<h2 id="sciagawka">Ściągawka<a class="headerlink" href="#sciagawka" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Chcę…</th>
+<th>Python (pandas)</th>
+<th>Excel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ile duplikatów</td>
+<td><code>df.duplicated().sum()</code></td>
+<td><em>Formatowanie warunkowe → Duplikaty</em></td>
+</tr>
+<tr>
+<td>usunąć duplikaty</td>
+<td><code>df = df.drop_duplicates()</code></td>
+<td><em>Dane → Usuń duplikaty</em></td>
+</tr>
+<tr>
+<td>czy klucz się powtarza</td>
+<td><code>df["id"].duplicated().sum()</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>obciąć spacje</td>
+<td><code>df["k"].str.strip()</code></td>
+<td><code>=USUŃ.ZBĘDNE.ODSTĘPY(A2)</code></td>
+</tr>
+<tr>
+<td>ujednolicić wielkość liter</td>
+<td><code>.str.title()</code>, <code>.str.upper()</code>, <code>.str.lower()</code></td>
+<td><code>=Z.WIELKIEJ.LITERY(A2)</code>, <code>=LITERY.WIELKIE(A2)</code></td>
+</tr>
+<tr>
+<td>zamienić wartości</td>
+<td><code>df["k"].replace({"stara": "nowa"})</code></td>
+<td><em>Znajdź i zamień</em></td>
+</tr>
+<tr>
+<td>wpisać wartość w wybrane wiersze</td>
+<td><code>df.loc[maska, "k"] = wartosc</code></td>
+<td>filtr + wpisanie</td>
+</tr>
+<tr>
+<td>ile braków w kolumnach</td>
+<td><code>df.isna().sum()</code></td>
+<td><code>=LICZ.PUSTE(A2:A1201)</code></td>
+</tr>
+<tr>
+<td>odsetek braków</td>
+<td><code>df.isna().mean() * 100</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>odsetek <code>True</code> w grupach</td>
+<td><code>df.groupby("g")["czy_x"].mean()</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>usunąć wiersze z brakami</td>
+<td><code>df.dropna(subset=["k"])</code></td>
+<td>filtr „(Puste)" + usunięcie</td>
+</tr>
+<tr>
+<td>uzupełnić braki</td>
+<td><code>df["k"].fillna(0)</code></td>
+<td><em>Znajdź i zamień</em></td>
+</tr>
+<tr>
+<td><code>groupby</code> z nazwanymi kolumnami</td>
+<td><code>df.groupby("g").agg(nowa=("k", "sum"))</code></td>
+<td>tabela przestawna</td>
+</tr>
+<tr>
+<td>indeks z powrotem jako kolumna</td>
+<td><code>.reset_index()</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>połączyć dwie tabele</td>
+<td><code>a.merge(b, on="id", how="left")</code></td>
+<td><code>=X.WYSZUKAJ(…)</code>, <code>=WYSZUKAJ.PIONOWO(…)</code></td>
+</tr>
+<tr>
+<td>liczby na przedziały</td>
+<td><code>pd.cut(df["k"], bins=[…], labels=[…])</code></td>
+<td><code>=JEŻELI(…)</code> zagnieżdżone</td>
+</tr>
+<tr>
+<td>tabela krzyżowa z udziałami</td>
+<td><code>pd.crosstab(df["a"], df["b"], normalize="index")</code></td>
+<td>tabela przestawna → <em>% sumy wiersza</em></td>
+</tr>
+<tr>
+<td>wykres słupkowy poziomy</td>
+<td><code>s.plot.barh()</code></td>
+<td><em>Wstawianie → Słupkowy</em></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Lista kontrolna EDA</p>
+<p>Za każdym razem, gdy dostajesz nowe dane:
+<code>info()</code> → <code>duplicated()</code> → <code>value_counts()</code> na kolumnach tekstowych →
+<code>describe()</code> na liczbowych → <code>isna().sum()</code> i <strong>gdzie</strong> są braki →
+po <code>merge</code> sprawdź <code>shape</code> → dopiero wtedy grupy i wnioski.</p>
+</div>
+<hr />
+<h2 id="zadanie-3-ktory-sklep-zamknac-12-pkt">Zadanie 3 — Który sklep zamknąć? (12 pkt)<a class="headerlink" href="#zadanie-3-ktory-sklep-zamknac-12-pkt" title="Permanent link">#</a></h2>
+<p><strong>Czas:</strong> ok. 60 minut (25 min porządki + 35 min analiza)
+<strong>Oddanie:</strong> notatnik <code>.ipynb</code> na Moodle</p>
+<p>Właściciel sieci sześciu sklepów osiedlowych w Warszawie chce zamknąć jeden
+z nich, żeby obniżyć koszty. Z raportu z systemu kasowego — suma przychodu za
+pierwsze półrocze 2026 — wynika, że najsłabszy jest sklep na <strong>Woli</strong>. Zanim
+właściciel wypowie umowę najmu, prosi Cię o sprawdzenie, czy to dobra decyzja.</p>
+<p>Dane:</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/></svg></span> <a href="../dane/sprzedaz_sklepy_2026.csv"><strong>sprzedaz_sklepy_2026.csv</strong></a> —
+  dzienna sprzedaż każdego sklepu (styczeń–czerwiec 2026, bez niedziel i świąt)</li>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/></svg></span> <a href="../dane/sklepy_2026.csv"><strong>sklepy_2026.csv</strong></a> —
+  informacje o sklepach</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Kolumna</th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data</code></td>
+<td>dzień sprzedaży</td>
+</tr>
+<tr>
+<td><code>sklep_id</code></td>
+<td>identyfikator sklepu (S1–S6)</td>
+</tr>
+<tr>
+<td><code>przychod</code></td>
+<td>przychód sklepu w danym dniu (zł)</td>
+</tr>
+<tr>
+<td><code>liczba_paragonow</code></td>
+<td>ile paragonów wystawiono w danym dniu</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Kolumna</th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sklep_id</code></td>
+<td>identyfikator sklepu</td>
+</tr>
+<tr>
+<td><code>osiedle</code></td>
+<td>gdzie jest sklep</td>
+</tr>
+<tr>
+<td><code>powierzchnia_m2</code></td>
+<td>powierzchnia sali sprzedaży (m²)</td>
+</tr>
+<tr>
+<td><code>czynsz</code></td>
+<td>miesięczny czynsz za lokal (zł)</td>
+</tr>
+</tbody>
+</table>
+<p>Rób części po kolei i <strong>pokaż mi wynik każdej z nich, gdy będzie gotowa</strong>.</p>
+<h3 id="czesc-1-porzadki-w-danych-ok-25-min">Część 1 — porządki w danych (ok. 25 min)<a class="headerlink" href="#czesc-1-porzadki-w-danych-ok-25-min" title="Permanent link">#</a></h3>
+<p>Nowy notatnik w Colabie:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-45-1"><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span id="__span-45-2"><a id="__codelineno-45-2" name="__codelineno-45-2" href="#__codelineno-45-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+</span><span id="__span-45-3"><a id="__codelineno-45-3" name="__codelineno-45-3" href="#__codelineno-45-3"></a>
+</span><span id="__span-45-4"><a id="__codelineno-45-4" name="__codelineno-45-4" href="#__codelineno-45-4"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science/dane/sprzedaz_sklepy_2026.csv"</span>
+</span><span id="__span-45-5"><a id="__codelineno-45-5" name="__codelineno-45-5" href="#__codelineno-45-5"></a><span class="n">sprzedaz</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">URL</span><span class="p">,</span> <span class="n">parse_dates</span><span class="o">=</span><span class="p">[</span><span class="s2">"data"</span><span class="p">])</span>
+</span></code></pre></div>
+<ol>
+<li><strong>Odtwórz raport właściciela:</strong> suma przychodu w podziale na <code>sklep_id</code>,
+   posortowana rosnąco — na surowych, jeszcze niepoprawionych danych.</li>
+<li><strong>Przegląd jakości:</strong> sprawdź <code>info()</code>, liczbę braków w każdej kolumnie,
+   liczbę zdublowanych wierszy i <code>value_counts()</code> kolumny <code>sklep_id</code>. Usuń
+   duplikaty i popraw to, co jest nie tak z identyfikatorami sklepów. Ile
+   wierszy zostało?</li>
+<li><strong>Gdzie są braki?</strong> Sprawdź, w którym sklepie brakuje przychodu i w jakim
+   okresie (pierwsza i ostatnia data z brakiem). W komórce tekstowej napisz
+   2–3 zdania: czy suma przychodu to uczciwa miara do porównania sklepów —
+   i dlaczego?</li>
+</ol>
+<h3 id="czesc-2-aczenie-grupowanie-wniosek-ok-35-min">Część 2 — łączenie, grupowanie, wniosek (ok. 35 min)<a class="headerlink" href="#czesc-2-aczenie-grupowanie-wniosek-ok-35-min" title="Permanent link">#</a></h3>
+<ol>
+<li>Na poprawionych danych policz dla każdego sklepu (<code>groupby</code> + <code>agg</code>
+   z nazwami): <strong>średni dzienny przychód</strong>, <strong>liczbę dni z danymi</strong>, <strong>sumę
+   przychodu</strong> i <strong>sumę paragonów</strong>. Dopisz kolumnę <strong>średnia wartość paragonu</strong>
+   (suma przychodu ÷ suma paragonów).</li>
+<li>Wczytaj <code>sklepy_2026.csv</code> i dołącz do wyniku (<code>merge</code>). Policz <strong>przychód
+   z m² dziennie</strong> (średni dzienny przychód ÷ powierzchnia) oraz <strong>czynsz jako %
+   przychodu</strong> — przyjmij 25 dni handlowych w miesiącu:
+   <code>czynsz / (średni dzienny przychód × 25) × 100</code>.</li>
+<li>Zbuduj tabelę przestawną: miesiąc w wierszach, sklep w kolumnach, <strong>średni</strong>
+   dzienny przychód w wartościach — i narysuj z niej <strong>wykres liniowy</strong> z tytułem
+   i podpisanymi osiami.</li>
+<li>Na koniec dodaj <strong>komórkę tekstową</strong> z notatką dla właściciela (4–5 zdań):
+   czy zamknąć sklep na Woli, który sklep naprawdę ma problem i od kiedy, po
+   czym to widać — i czego dane nie mówią.</li>
+</ol>
+<h3 id="wskazowki">Wskazówki<a class="headerlink" href="#wskazowki" title="Permanent link">#</a></h3>
+<ul>
+<li>Lista kontrolna EDA i ściągawka są kilka sekcji wyżej — korzystaj z nich.</li>
+<li>Część 1, punkt 2: jeśli <code>value_counts()</code> pokazuje siedem sklepów zamiast sześciu,
+  coś jest zapisane na dwa sposoby. <code>.str.upper()</code> pomoże.</li>
+<li>Część 1, punkt 3: najpierw zostaw tylko wiersze z brakiem —
+  <code>sprzedaz[sprzedaz["przychod"].isna()]</code> — a potem pogrupuj je po <code>sklep_id</code>
+  i policz <code>agg(["min", "max", "count"])</code> na kolumnie <code>data</code>.</li>
+<li><strong>Nie uzupełniaj braków przychodu zerami.</strong> Sklep był otwarty — nie wiemy tylko,
+  ile sprzedał. <code>mean()</code> pomija braki, dlatego średnia dzienna jest tu uczciwsza
+  niż suma.</li>
+<li>Po <code>groupby(...).agg(...)</code> dopisz <code>.reset_index()</code>, inaczej <code>merge</code> nie znajdzie
+  kolumny <code>sklep_id</code>. Po <code>merge</code> sprawdź, czy nadal masz 6 wierszy.</li>
+<li>Miesiąc: <code>sprzedaz["miesiac"] = sprzedaz["data"].dt.month</code>. W tabeli
+  przestawnej <code>aggfunc="mean"</code>. Przerwa w jednej z linii na wykresie to nie
+  błąd — to braki.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Na co patrzę przy ocenie</p>
+<p>Czy <strong>wyczyściłeś dane, zanim zacząłeś liczyć</strong>, i czy wniosek wynika z tego,
+co policzyłeś. Odpowiedź „zamknąć Wolę, bo ma najniższą sumę" jest zła —
+to dokładnie ten błąd, przed którym masz uchronić właściciela. Dobra notatka
+wskazuje, który sklep naprawdę słabnie, pokazuje to liczbami i uczciwie mówi,
+czego z tych danych nie da się ustalić.</p>
+</div>
+<h3 id="punktacja-12-pkt">Punktacja (12 pkt)<a class="headerlink" href="#punktacja-12-pkt" title="Permanent link">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Punkty</th>
+<th>Za co</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>12 pkt</strong></td>
+<td>obie części zrobione <strong>na zajęciach</strong> i pokazane prowadzącemu</td>
+</tr>
+<tr>
+<td><strong>8 pkt</strong></td>
+<td>jedna z dwóch części zrobiona <strong>na zajęciach</strong> i pokazana prowadzącemu</td>
+</tr>
+<tr>
+<td><strong>4 pkt</strong></td>
+<td>zadanie dokończone po zajęciach i wysłane na Moodle <strong>w terminie</strong></td>
+</tr>
+<tr>
+<td><strong>0 pkt</strong></td>
+<td>brak rozwiązania albo wysłane po terminie</td>
+</tr>
+</tbody>
+</table>
+<p>Termin przesłania na Moodle: <strong>2027-01-02</strong> (dzień przed kolejnymi zajęciami).</p>
+<div class="admonition danger">
+<p class="admonition-title">Serio, róbcie to na zajęciach</p>
+<p>Ta sama godzina pracy jest warta 12 pkt tu i teraz albo 4 pkt w domu. Mamy
+tylko cztery zadania w całym semestrze, więc każde z nich to 12% oceny
+końcowej. Jestem na sali po to, żeby Wam pomagać — korzystajcie z tego,
+zamiast walczyć z tym samym problemem wieczorem w domu.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "toc.integrate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Skopiowano do schowka", "clipboard.copy": "Kopiuj do schowka", "search.result.more.one": "1 wi\u0119cej na tej stronie", "search.result.more.other": "# wi\u0119cej na tej stronie", "search.result.none": "Brak wynik\u00f3w wyszukiwania", "search.result.one": "Wyniki wyszukiwania: 1", "search.result.other": "Wyniki wyszukiwania: #", "search.result.placeholder": "Zacznij pisa\u0107, aby szuka\u0107", "search.result.term.missing": "Brak", "select.version": "Wybierz wersj\u0119"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

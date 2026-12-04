@@ -1,0 +1,4602 @@
+
+<!doctype html>
+<html lang="pl" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/zarzadzanie_big_data/zajecia_3/">
+      
+      
+        <link rel="prev" href="../zajecia_2/">
+      
+      
+        <link rel="next" href="../../../archiwum/jakosc_aplikacji/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Zajęcia 3 - Jakub Zalewski - WSB Merito</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#zajecia-3" class="md-skip">
+          Przejdź do treści
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Nagłówek">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-header__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Jakub Zalewski - WSB Merito
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Zajęcia 3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Szukaj" placeholder="Szukaj" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Szukaj">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Wyczyść" aria-label="Wyczyść" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicjowanie wyszukiwania
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Zakładki" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Hello world!
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active md-tabs__item--nested">
+      <a href="../../data_science/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Semestr zimowy 2026/27
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../data_science/" class="md-tabs__dropdown-link">
+              Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../data_science_w_pythonie/" class="md-tabs__dropdown-link">
+              Data Science w Pythonie
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/" class="md-tabs__dropdown-link">
+              Metody analizy, przetwarzania i wizualizacji danych
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../systemy_big_data/" class="md-tabs__dropdown-link">
+              Systemy BIG DATA
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../uczenie_glebokie/" class="md-tabs__dropdown-link">
+              Uczenie głębokie
+            </a>
+          </li>
+        
+          
+          
+            
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../" class="md-tabs__dropdown-link md-tabs__dropdown-link--active">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item md-tabs__item--nested">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Archiwum
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__dropdown-link">
+              Jakość aplikacji
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-tabs__dropdown-link">
+              Programowanie stron internetowych 2
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-tabs__dropdown-link">
+              Programowanie wysokopoziomowe
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_zaawansowane/" class="md-tabs__dropdown-link">
+              Programowanie zaawansowane
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/python_w_data_science/" class="md-tabs__dropdown-link">
+              Python dla Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Nawigacja" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-nav__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    Jakub Zalewski - WSB Merito
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hello world!
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Semestr zimowy 2026/27
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Semestr zimowy 2026/27
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science w Pythonie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science w Pythonie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systemy BIG DATA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Systemy BIG DATA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uczenie głębokie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Uczenie głębokie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Spis treści">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Spis treści
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#jakosc-danych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jakość danych
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#plan-na-dzis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plan na dziś
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#co-juz-wiemy-o-freshboxie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Co już wiemy o FreshBoxie
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wymiary-jakosci-danych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wymiary jakości danych
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wymiary jakości danych">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dobre-dane-czyli-jakie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dobre dane, czyli jakie?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#garbage-in-garbage-out-na-poziomie-decyzji" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Garbage in, garbage out — na poziomie decyzji
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#koszt-zej-jakosci" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Koszt złej jakości
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Koszt złej jakości">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#regua-110100" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reguła 1–10–100
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kilka-prawdziwych-historii" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kilka prawdziwych historii
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kto-paci-kto-naprawia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kto płaci, kto naprawia
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zarzadzanie-jakoscia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zarządzanie jakością
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Zarządzanie jakością">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cykl-jakosci" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cykl jakości
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reguy-jako-kod" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reguły jako kod
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#progi-sla-i-scorecard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Progi, SLA i scorecard
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#co-zrobic-ze-zym-rekordem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Co zrobić ze złym rekordem
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#analiza-przyczyn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Analiza przyczyn
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#kontrakt-danych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kontrakt danych
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#demo-jakosc-excela-z-reklamacjami" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Demo: jakość Excela z reklamacjami
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Demo: jakość Excela z reklamacjami">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dane" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dane
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reguy-jako-kod_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reguły jako kod
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scorecard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scorecard
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ile-kosztuje-za-jakosc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ile kosztuje zła jakość
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#czyste-dane-i-kwarantanna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Czyste dane i kwarantanna
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sciagawka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ściągawka
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zadanie-3-czy-mozemy-ufac-przychodom-9-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zadanie 3 — Czy możemy ufać przychodom? (9 pkt)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Zadanie 3 — Czy możemy ufać przychodom? (9 pkt)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#twoje-miasto-i-dane" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Twoje miasto i dane
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#czesc-1-scorecard-eksportu-ok-25-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 1 — scorecard eksportu (ok. 25 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#czesc-2-skutki-i-zapobieganie-ok-35-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 2 — skutki i zapobieganie (ok. 35 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wskazowki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wskazówki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#punktacja-9-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Punktacja (9 pkt)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#na-koniec-konto-w-databricks-free-edition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Na koniec: konto w Databricks Free Edition
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Archiwum
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Archiwum
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jakość aplikacji
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Jakość aplikacji
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie stron internetowych 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie stron internetowych 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/projekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projekt końcowy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie wysokopoziomowe
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie wysokopoziomowe
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie zaawansowane
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie zaawansowane
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python dla Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python dla Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/projekt_zaliczeniowy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Praca projektowa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="zajecia-3">Zajęcia 3<a class="headerlink" href="#zajecia-3" title="Permanent link">#</a></h1>
+<h2 id="jakosc-danych">Jakość danych<a class="headerlink" href="#jakosc-danych" title="Permanent link">#</a></h2>
+<p>Kolejne zebranie zarządu FreshBoxa, tym razem wyjątkowo nerwowe. Dyrektor
+finansowa pokazuje przychód za ostatnie 12 miesięcy: <strong>76,9 mln zł</strong>. Dyrektor
+sprzedaży ma w swoim raporcie <strong>73,5 mln zł</strong>. Różnica to prawie 3,5 mln zł,
+czyli blisko 5%, a od tej liczby zależą premie, plan na przyszły rok i rozmowa
+z bankiem o kredycie. Obie strony są pewne swoich danych. Prezes zadaje pytanie,
+które w każdej firmie pada prędzej czy później: <strong>„Czy my w ogóle możemy ufać
+tym liczbom?”</strong></p>
+<p>Na zajęciach 1 pytaliśmy, <strong>co</strong> FreshBox ma, a na zajęciach 2 — <strong>ile</strong> to
+kosztuje. Dziś pytamy, czy to, co mamy, jest <strong>dobre</strong>. Zobaczysz, że jakość
+danych da się zmierzyć jak każdy inny wskaźnik w firmie. Trzeba ją opisać
+regułami, ustalić progi i przypisać komuś odpowiedzialność, a koszt złej jakości
+da się policzyć w złotówkach.</p>
+<p>Po dzisiejszych zajęciach będziesz w stanie:</p>
+<ul>
+<li>wymienić sześć wymiarów jakości danych i podać przykład naruszenia każdego
+  z nich,</li>
+<li>zapisać reguły jakości jako zapytania SQL i zmierzyć, ile rekordów je łamie,</li>
+<li>zbudować <strong>scorecard</strong> jakości z progami i statusem OK / ALARM,</li>
+<li>zdecydować, co zrobić z rekordem, który łamie regułę: poprawić, odłożyć do
+  kwarantanny, czy tylko ostrzec,</li>
+<li>oszacować, ile kosztuje zła jakość danych, i wyjaśnić regułę 1–10–100,</li>
+<li>opisać <strong>kontrakt danych</strong> między producentem a konsumentem danych.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Przykłady z zajęć w Colabie</p>
+<p>Demo z dzisiejszych zajęć jest też w gotowym notatniku. Otwórz go
+i uruchamiaj komórki po kolei, czytając materiał. Żeby zachować swoje zmiany,
+zapisz kopię: <strong>Plik → Zapisz kopię na Dysku</strong>.</p>
+<p><a href="https://colab.research.google.com/github/kubzal/wsb-merito/blob/main/notebooks/semestr_zimowy_2026_27/zarzadzanie_big_data/zajecia_3.ipynb"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
+</div>
+<hr />
+<h2 id="plan-na-dzis">Plan na dziś<a class="headerlink" href="#plan-na-dzis" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Blok</th>
+<th>Czas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Co już wiemy o FreshBoxie</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Wymiary jakości danych</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>Koszt złej jakości</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Zarządzanie jakością: reguły, progi, reakcje</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Kontrakt danych</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Demo: jakość Excela z reklamacjami</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>Przerwa</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td><strong>Zadanie 3</strong></td>
+<td><strong>60 min</strong></td>
+</tr>
+<tr>
+<td>Konto w Databricks Free Edition (na zajęcia 4)</td>
+<td>5 min</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="co-juz-wiemy-o-freshboxie">Co już wiemy o FreshBoxie<a class="headerlink" href="#co-juz-wiemy-o-freshboxie" title="Permanent link">#</a></h2>
+<p>Po zajęciach 1 wiemy, że każdy dział liczy „klientów” po swojemu i że za część
+danych nikt formalnie nie odpowiada — np. za Excel z reklamacjami, który
+prowadzi Ania K. Po zajęciach 2 wiemy, ile kosztuje dashboard kierowników miast
+i dlaczego.</p>
+<p>Dziś dochodzi nowy gracz: <strong>system finansowo-księgowy</strong>. Dział finansów nie
+czyta danych z hurtowni. Co noc dostaje od zespołu integracji <strong>eksport
+zamówień</strong> — plik CSV, z którego liczy przychód do raportów dla zarządu i banku.
+Sprzedaż liczy przychód wprost z systemu sprzedażowego. Teoretycznie to te same
+zamówienia. Praktycznie — różnica 3,5 mln zł.</p>
+<hr />
+<h2 id="wymiary-jakosci-danych">Wymiary jakości danych<a class="headerlink" href="#wymiary-jakosci-danych" title="Permanent link">#</a></h2>
+<h3 id="dobre-dane-czyli-jakie">Dobre dane, czyli jakie?<a class="headerlink" href="#dobre-dane-czyli-jakie" title="Permanent link">#</a></h3>
+<p>Nie ma danych „dobrych w ogóle”. Dane są dobrej jakości, gdy <strong>nadają się do
+celu</strong>, do którego chcemy ich użyć (<em>fitness for purpose</em>). Godzina zamówienia
+zaokrąglona do pełnego dnia wystarczy do raportu miesięcznego, ale nie do
+sprawdzania, czy kurier dowiózł zakupy w ciągu dwóch godzin. Ten sam zbiór może
+być świetny dla finansów i bezużyteczny dla logistyki.</p>
+<p>Żeby o jakości dało się rozmawiać konkretnie, a nie na zasadzie „coś mi tu nie
+pasuje”, dzieli się ją na <strong>wymiary</strong>. Różne źródła (DAMA-DMBOK, norma ISO 8000,
+ISO/IEC 25012) wymieniają ich od kilku do kilkunastu. Prawie wszystkie zgadzają
+się co do sześciu podstawowych:</p>
+<table>
+<thead>
+<tr>
+<th>Wymiar</th>
+<th>Pytanie</th>
+<th>Przykład naruszenia we FreshBoxie</th>
+<th>Jak mierzyć</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kompletność</strong> (<em>completeness</em>)</td>
+<td>Czy są wszystkie wymagane wartości i rekordy?</td>
+<td>klient bez e-maila, brak zamówień z jednego dnia</td>
+<td>% pustych pól, liczba rekordów kontra oczekiwana</td>
+</tr>
+<tr>
+<td><strong>Unikalność</strong> (<em>uniqueness</em>)</td>
+<td>Czy każdy obiekt występuje tylko raz?</td>
+<td>ten sam klient z dwoma kontami, zamówienie zapisane dwa razy</td>
+<td>liczba nadmiarowych kopii klucza</td>
+</tr>
+<tr>
+<td><strong>Ważność</strong> (<em>validity</em>)</td>
+<td>Czy wartość ma dozwolony format, typ, zakres albo pochodzi ze słownika?</td>
+<td>kod pocztowy <code>00000</code>, e-mail bez <code>@</code>, data zamówienia z przyszłości</td>
+<td>reguła formatu, zakresu, słownika</td>
+</tr>
+<tr>
+<td><strong>Poprawność</strong> (<em>accuracy</em>)</td>
+<td>Czy wartość zgadza się z rzeczywistością?</td>
+<td>adres dostawy w poprawnym formacie, ale to nie ten dom</td>
+<td>porównanie z wiarygodnym źródłem</td>
+</tr>
+<tr>
+<td><strong>Spójność</strong> (<em>consistency</em>)</td>
+<td>Czy ta sama informacja jest zapisana tak samo w różnych miejscach?</td>
+<td>status <code>anulowane</code> / <code>cancelled</code> / <code>ANUL</code>; inne miasto klienta w CRM i w aplikacji</td>
+<td>porównanie między systemami i rekordami</td>
+</tr>
+<tr>
+<td><strong>Aktualność</strong> (<em>timeliness</em>)</td>
+<td>Czy dane są dostępne na czas i wystarczająco świeże?</td>
+<td>o 8:00 dashboard pokazuje dane sprzed dwóch dni</td>
+<td>opóźnienie od zdarzenia do pojawienia się w danych</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Ważność to nie poprawność</p>
+<p>Te dwa wymiary najłatwiej pomylić. <strong>Ważność</strong> sprawdzisz, patrząc na sam
+rekord: czy data jest datą, czy kod pocztowy ma format <code>00-000</code>, czy status
+jest ze słownika. <strong>Poprawności</strong> z samego rekordu nie sprawdzisz — potrzebujesz
+wiarygodnego wzorca, z którym porównasz dane. Data urodzenia <code>1990-01-01</code>
+jest w pełni ważna. Czy jest poprawna? Jeśli połowa klientów urodziła się
+1 stycznia 1990 roku, to raczej domyślna wartość formularza niż prawda.</p>
+</div>
+<h3 id="garbage-in-garbage-out-na-poziomie-decyzji">Garbage in, garbage out — na poziomie decyzji<a class="headerlink" href="#garbage-in-garbage-out-na-poziomie-decyzji" title="Permanent link">#</a></h3>
+<p>Informatycy znają zasadę <em>garbage in, garbage out</em>: śmieci na wejściu, śmieci na
+wyjściu. W zarządzaniu skutek jest poważniejszy, bo na końcu łańcucha nie stoi
+program, tylko <strong>decyzja</strong>:</p>
+<pre class="mermaid"><code>flowchart LR
+    D["Dane&lt;br/&gt;zdublowane zamówienia"] --&gt; R["Raport&lt;br/&gt;przychód +2%"]
+    R --&gt; DEC["Decyzja&lt;br/&gt;premia dla kierownika,&lt;br/&gt;większy plan zakupów"]
+    DEC --&gt; S["Skutek&lt;br/&gt;przepłacone premie,&lt;br/&gt;zmarnowany towar"]</code></pre>
+<p>Zła jakość rzadko widać w danych. Widać ją dopiero w skutkach, często po
+miesiącach i w zupełnie innym dziale niż ten, który dane wyprodukował.</p>
+<hr />
+<h2 id="koszt-zej-jakosci">Koszt złej jakości<a class="headerlink" href="#koszt-zej-jakosci" title="Permanent link">#</a></h2>
+<h3 id="regua-110100">Reguła 1–10–100<a class="headerlink" href="#regua-110100" title="Permanent link">#</a></h3>
+<p>Najczęściej cytowana zasada w tym temacie (Labovitz i Chang, 1992) mówi, że koszt
+błędu rośnie o rząd wielkości na każdym etapie:</p>
+<table>
+<thead>
+<tr>
+<th>Kiedy łapiesz błąd</th>
+<th>Koszt</th>
+<th>Przykład</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>zapobiegasz</strong> przy wprowadzaniu</td>
+<td><strong>1 zł</strong></td>
+<td>formularz nie przyjmie kodu pocztowego bez myślnika</td>
+</tr>
+<tr>
+<td><strong>poprawiasz</strong> później</td>
+<td><strong>10 zł</strong></td>
+<td>analityk co miesiąc czyści dane przed raportem</td>
+</tr>
+<tr>
+<td><strong>nic nie robisz</strong> — błąd dociera do decyzji</td>
+<td><strong>100 zł</strong></td>
+<td>kurier jedzie pod zły adres, klient odchodzi, zarząd planuje na złych liczbach</td>
+</tr>
+</tbody>
+</table>
+<p>Liczby są umowne, ale proporcja się sprawdza. Najtańsza jakość to ta wbudowana
+<strong>u źródła</strong>.</p>
+<h3 id="kilka-prawdziwych-historii">Kilka prawdziwych historii<a class="headerlink" href="#kilka-prawdziwych-historii" title="Permanent link">#</a></h3>
+<ul>
+<li><strong>Mars Climate Orbiter (1999).</strong> Jeden zespół podawał siłę ciągu w jednostkach
+  imperialnych, drugi oczekiwał jednostek metrycznych. Sonda za ok. 125 mln
+  dolarów spłonęła w atmosferze Marsa. Klasyczny problem <strong>spójności</strong> między
+  dwoma systemami — i brak umowy, w jakich jednostkach są dane.</li>
+<li><strong>Public Health England (2020).</strong> Wyniki testów na COVID-19 przesyłano
+  w starym formacie Excela, który mieści ok. 65 tysięcy wierszy. Nadmiarowe
+  wiersze po prostu ucinało. Prawie 16 tysięcy pozytywnych wyników nie trafiło
+  do raportów, a kontakty zakażonych nie zostały na czas powiadomione. Problem
+  <strong>kompletności</strong> — nikt nie sprawdzał, czy liczba rekordów się zgadza.</li>
+<li><strong>Gartner</strong> szacuje, że zła jakość danych kosztuje przeciętną organizację
+  ok. <strong>12,9 mln dolarów rocznie</strong> — w złych decyzjach, ręcznych poprawkach
+  i utraconych klientach.</li>
+</ul>
+<h3 id="kto-paci-kto-naprawia">Kto płaci, kto naprawia<a class="headerlink" href="#kto-paci-kto-naprawia" title="Permanent link">#</a></h3>
+<p>Najtrudniejsze w jakości danych nie jest SQL, tylko to, że <strong>koszt i przyczyna
+leżą w różnych działach</strong>. Błąd powstaje u <strong>producenta</strong> danych (zespół
+integracji, infolinia, Ania K. z Excelem), a płaci za niego <strong>konsument</strong> (finanse,
+marketing, zarząd). Producent nie widzi skutków, więc nie ma powodu niczego
+zmieniać. Dlatego jakość danych to temat zarządczy, a nie techniczny. Ktoś musi
+być <strong>właścicielem</strong> zbioru i odpowiadać za jego jakość, a umowa między
+producentem i konsumentem musi być spisana. O właścicielach i rolach więcej
+na zajęciach 4, a o umowie — za chwilę, przy kontrakcie danych.</p>
+<hr />
+<h2 id="zarzadzanie-jakoscia">Zarządzanie jakością<a class="headerlink" href="#zarzadzanie-jakoscia" title="Permanent link">#</a></h2>
+<h3 id="cykl-jakosci">Cykl jakości<a class="headerlink" href="#cykl-jakosci" title="Permanent link">#</a></h3>
+<p>Jakości nie „robi się” raz. To proces, który kręci się w kółko:</p>
+<pre class="mermaid"><code>flowchart LR
+    A["&lt;b&gt;Zdefiniuj&lt;/b&gt;&lt;br/&gt;reguły i progi"] --&gt; B["&lt;b&gt;Zmierz&lt;/b&gt;&lt;br/&gt;scorecard"]
+    B --&gt; C["&lt;b&gt;Monitoruj&lt;/b&gt;&lt;br/&gt;trend, alerty"]
+    C --&gt; D["&lt;b&gt;Reaguj&lt;/b&gt;&lt;br/&gt;popraw, kwarantanna"]
+    D --&gt; E["&lt;b&gt;Usuń przyczynę&lt;/b&gt;&lt;br/&gt;u źródła"]
+    E --&gt; A</code></pre>
+<h3 id="reguy-jako-kod">Reguły jako kod<a class="headerlink" href="#reguy-jako-kod" title="Permanent link">#</a></h3>
+<p><strong>Reguła jakości</strong> to warunek, który powinien spełniać każdy poprawny rekord,
+zapisany tak, żeby komputer mógł go sprawdzić. Najprościej — jako zapytanie
+SQL, które liczy rekordy łamiące regułę:</p>
+<div class="language-sql highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">-- kompletność: zamówienie musi mieć wartość</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="k">SELECT</span><span class="w"> </span><span class="k">COUNT</span><span class="p">(</span><span class="o">*</span><span class="p">)</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">zamowienia</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="n">wartosc_brutto</span><span class="w"> </span><span class="k">IS</span><span class="w"> </span><span class="k">NULL</span><span class="p">;</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="c1">-- ważność: data zamówienia nie może być z przyszłości</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="k">SELECT</span><span class="w"> </span><span class="k">COUNT</span><span class="p">(</span><span class="o">*</span><span class="p">)</span><span class="w"> </span><span class="k">FROM</span><span class="w"> </span><span class="n">zamowienia</span><span class="w"> </span><span class="k">WHERE</span><span class="w"> </span><span class="k">CAST</span><span class="p">(</span><span class="n">ts_zamowienia</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="nb">DATE</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="s1">'2026-10-31'</span><span class="p">;</span>
+</span></code></pre></div>
+<p>Reguły zapisane jako kod mają trzy zalety nad regułami zapisanymi w Wordzie:
+<strong>sprawdzają się same</strong> (przy każdym ładowaniu danych, a nie raz na kwartał),
+<strong>są jednoznaczne</strong> (nie ma dyskusji, co znaczy „poprawna data”) i można je
+<strong>wersjonować</strong> razem z resztą kodu. W firmach używa się do tego gotowych
+narzędzi, np. testów w dbt, Great Expectations albo Soda. Wszystkie robią w gruncie
+rzeczy to samo co nasze zapytania SQL.</p>
+<h3 id="progi-sla-i-scorecard">Progi, SLA i scorecard<a class="headerlink" href="#progi-sla-i-scorecard" title="Permanent link">#</a></h3>
+<p>Nie każde naruszenie jest alarmem. Zero pustych e-maili w 50 tysiącach klientów
+to marzenie, a nie realny cel. Dlatego każda reguła dostaje <strong>próg</strong> — odsetek
+naruszeń, który jeszcze akceptujemy. Próg to <strong>decyzja biznesowa</strong>, nie
+techniczna: ustala go właściciel danych razem z ich konsumentami. Dla kwoty
+w raporcie finansowym próg wynosi zwykle 0%, dla numeru telefonu w CRM może
+wynosić 5%.</p>
+<p>Obietnice dotyczące danych zapisuje się jako <strong>SLA</strong> (<em>Service Level
+Agreement</em>), np. „dane z poprzedniego dnia są dostępne do 6:00”, „najwyżej 0,5%
+zamówień bez wartości”.</p>
+<p>Wyniki zbiera <strong>scorecard</strong> jakości — jedna tabela, w której widać wszystko:</p>
+<table>
+<thead>
+<tr>
+<th>Wymiar</th>
+<th>Reguła</th>
+<th>Naruszenia</th>
+<th>% rekordów</th>
+<th>Próg</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>kompletność</td>
+<td>e-mail wypełniony</td>
+<td>412</td>
+<td>0,82%</td>
+<td>2%</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>ważność</td>
+<td>kod pocztowy w formacie <code>00-000</code></td>
+<td>37</td>
+<td>0,07%</td>
+<td>0%</td>
+<td>ALARM</td>
+</tr>
+<tr>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+</tr>
+</tbody>
+</table>
+<p>Scorecard liczony codziennie i pokazany jako <strong>trend</strong> mówi więcej niż pojedynczy
+pomiar. 0,8% pustych e-maili od roku to stan normalny. 0,8% dziś, gdy wczoraj
+było 0,1%, to znak, że coś się zepsuło.</p>
+<h3 id="co-zrobic-ze-zym-rekordem">Co zrobić ze złym rekordem<a class="headerlink" href="#co-zrobic-ze-zym-rekordem" title="Permanent link">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Reakcja</th>
+<th>Kiedy</th>
+<th>Przykład</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>popraw automatycznie</strong> (standaryzacja)</td>
+<td>wiadomo, jaka powinna być wartość</td>
+<td><code>cancelled</code> → <code>anulowane</code>, <code>Wwa</code> → <code>Warszawa</code></td>
+</tr>
+<tr>
+<td><strong>odrzuć duplikat</strong></td>
+<td>rekord jest kopią innego</td>
+<td>zostaw jedną kopię zamówienia</td>
+</tr>
+<tr>
+<td><strong>kwarantanna</strong></td>
+<td>wartość jest zła i nie wiadomo, jaka powinna być</td>
+<td>brak kwoty, data z przyszłości — do wyjaśnienia ze źródłem</td>
+</tr>
+<tr>
+<td><strong>ostrzeż</strong></td>
+<td>rekord jest poprawny, ale coś jest nie tak z procesem</td>
+<td>dane przyszły z opóźnieniem — są dobre, tylko późno</td>
+</tr>
+<tr>
+<td><strong>zatrzymaj ładowanie</strong></td>
+<td>błąd jest masowy</td>
+<td>połowa zamówień bez kwoty — lepiej nie mieć raportu niż mieć zły</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Kwarantanna</strong> to osobna tabela na rekordy, które nie trafiają do raportów, ale
+też nie znikają. Ktoś je przegląda, wyjaśnia ze źródłem i po poprawce wpuszcza
+z powrotem. Ważna kontrola po każdym ładowaniu:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>liczba unikalnych rekordów na wejściu  =  czyste  +  kwarantanna
+</span></code></pre></div>
+<p>Jeśli się nie zgadza, rekordy giną po drodze — a to też problem jakości.</p>
+<h3 id="analiza-przyczyn">Analiza przyczyn<a class="headerlink" href="#analiza-przyczyn" title="Permanent link">#</a></h3>
+<p>Poprawianie danych w raporcie leczy objawy. Żeby błąd nie wrócił jutro, trzeba
+znaleźć <strong>przyczynę źródłową</strong> (<em>root cause</em>). Prosta technika to <strong>pięć razy
+„dlaczego”</strong>:</p>
+<ol>
+<li>Dlaczego raport zwrotów dla Warszawy jest za niski? — Bo większość reklamacji
+   z Warszawy nie ma w Excelu wpisanego miasta „Warszawa”.</li>
+<li>Dlaczego? — Bo miasto wpisuje się ręcznie i każdy pisze po swojemu: <code>WAW</code>,
+   <code>Wwa</code>, <code>warszawa</code>.</li>
+<li>Dlaczego ręcznie? — Bo w Excelu nie ma listy rozwijanej.</li>
+<li>Dlaczego w Excelu? — Bo obsługa klienta nie ma systemu do reklamacji.</li>
+<li>Dlaczego? — Bo nikt nie jest właścicielem procesu reklamacji po stronie IT.</li>
+</ol>
+<p>Poprawka w raporcie kosztuje 10 zł co miesiąc. Lista rozwijana w Excelu kosztuje
+1 zł raz. Prawdziwa przyczyna (brak właściciela) to temat zajęć 4.</p>
+<hr />
+<h2 id="kontrakt-danych">Kontrakt danych<a class="headerlink" href="#kontrakt-danych" title="Permanent link">#</a></h2>
+<p>Między dwoma firmami nikt nie wymienia towaru bez umowy. Między dwoma działami
+jednej firmy dane płyną zwykle „na gębę”: zespół integracji kiedyś coś
+skonfigurował, finanse z tego korzystają, a gdy integracja zmieni format,
+finanse dowiedzą się o tym z błędnego raportu.</p>
+<p><strong>Kontrakt danych</strong> (<em>data contract</em>) to spisana umowa między <strong>producentem</strong>
+a <strong>konsumentami</strong> zbioru danych. Mówi, co producent obiecuje dostarczać, w jakiej
+postaci i jakości, i co się dzieje, gdy obietnicy nie dotrzyma. Typowe elementy:</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Co zawiera</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Właściciel</strong></td>
+<td>kto odpowiada za zbiór i jego jakość (osoba lub dział, nie „IT”)</td>
+</tr>
+<tr>
+<td><strong>Konsumenci</strong></td>
+<td>kto z danych korzysta i do czego</td>
+</tr>
+<tr>
+<td><strong>Schemat</strong></td>
+<td>kolumny, typy, które są wymagane, co znaczą</td>
+</tr>
+<tr>
+<td><strong>Reguły jakości</strong></td>
+<td>warunki z progami — te same, które sprawdza scorecard</td>
+</tr>
+<tr>
+<td><strong>SLA</strong></td>
+<td>kiedy dane są dostępne, jak bardzo mogą być spóźnione</td>
+</tr>
+<tr>
+<td><strong>Naruszenie</strong></td>
+<td>co się dzieje, gdy reguła albo SLA nie są spełnione: kto dostaje alert, kto naprawia, w jakim czasie</td>
+</tr>
+<tr>
+<td><strong>Zmiany</strong></td>
+<td>jak i z jakim wyprzedzeniem producent ogłasza zmianę schematu</td>
+</tr>
+</tbody>
+</table>
+<p>Kontrakty zapisuje się coraz częściej w pliku tekstowym (np. YAML) obok kodu,
+żeby dało się je sprawdzać automatycznie. Jest nawet otwarty standard takiego
+pliku (<em>Open Data Contract Standard</em>). Tak mógłby wyglądać kontrakt dla
+reklamacji, gdy już trafią z Excela do porządnego systemu:</p>
+<div class="language-yaml highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">kontrakt</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">reklamacje</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nt">wersja</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1.0</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nt">wlasciciel: Dział Obsługi Klienta (kierownik</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Anna K.)</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nt">konsumenci</span><span class="p">:</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Finanse — koszty zwrotów w raporcie miesięcznym</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Logistyka — analiza przyczyn reklamacji per kurier</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="nt">schemat</span><span class="p">:</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">kolumna</span><span class="p">:</span><span class="w"> </span><span class="nv">nr_zamowienia</span><span class="p p-Indicator">,</span><span class="nt"> typ</span><span class="p">:</span><span class="w"> </span><span class="nv">BIGINT</span><span class="p p-Indicator">,</span><span class="nt">  wymagana</span><span class="p">:</span><span class="w"> </span><span class="nv">tak</span><span class="p p-Indicator">,</span><span class="nt"> opis</span><span class="p">:</span><span class="w"> </span><span class="s">"numer</span><span class="nv"> </span><span class="s">z</span><span class="nv"> </span><span class="s">systemu</span><span class="nv"> </span><span class="s">sprzedażowego"</span><span class="p p-Indicator">}</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">kolumna</span><span class="p">:</span><span class="w"> </span><span class="nv">data_zgloszenia</span><span class="p p-Indicator">,</span><span class="nt"> typ</span><span class="p">:</span><span class="w"> </span><span class="nv">DATE</span><span class="p p-Indicator">,</span><span class="nt">  wymagana</span><span class="p">:</span><span class="w"> </span><span class="nv">tak</span><span class="p p-Indicator">}</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">kolumna</span><span class="p">:</span><span class="w"> </span><span class="nv">miasto</span><span class="p p-Indicator">,</span><span class="nt">        typ</span><span class="p">:</span><span class="w"> </span><span class="nv">VARCHAR</span><span class="p p-Indicator">,</span><span class="nt"> wymagana</span><span class="p">:</span><span class="w"> </span><span class="nv">tak</span><span class="p p-Indicator">,</span><span class="nt"> opis</span><span class="p">:</span><span class="w"> </span><span class="s">"wartość</span><span class="nv"> </span><span class="s">ze</span><span class="nv"> </span><span class="s">słownika</span><span class="nv"> </span><span class="s">miasta.csv"</span><span class="p p-Indicator">}</span>
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">kolumna</span><span class="p">:</span><span class="w"> </span><span class="nv">kwota_zwrotu</span><span class="p p-Indicator">,</span><span class="nt">  typ</span><span class="p">:</span><span class="w"> </span><span class="nv">DECIMAL(10</span><span class="p p-Indicator">,</span><span class="nv">2)</span><span class="p p-Indicator">,</span><span class="nt"> wymagana</span><span class="p">:</span><span class="w"> </span><span class="nv">tak</span><span class="p p-Indicator">}</span>
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="nt">reguly</span><span class="p">:</span>
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">wymiar</span><span class="p">:</span><span class="w"> </span><span class="nv">unikalność</span><span class="p p-Indicator">,</span><span class="nt"> regula</span><span class="p">:</span><span class="w"> </span><span class="s">"jedna</span><span class="nv"> </span><span class="s">reklamacja</span><span class="nv"> </span><span class="s">na</span><span class="nv"> </span><span class="s">zamówienie"</span><span class="p p-Indicator">,</span><span class="nt">        prog</span><span class="p">:</span><span class="w"> </span><span class="s">"0%"</span><span class="p p-Indicator">}</span>
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">wymiar</span><span class="p">:</span><span class="w"> </span><span class="nv">ważność</span><span class="p p-Indicator">,</span><span class="nt">    regula</span><span class="p">:</span><span class="w"> </span><span class="s">"miasto</span><span class="nv"> </span><span class="s">ze</span><span class="nv"> </span><span class="s">słownika"</span><span class="p p-Indicator">,</span><span class="nt">                    prog</span><span class="p">:</span><span class="w"> </span><span class="s">"0%"</span><span class="p p-Indicator">}</span>
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">wymiar</span><span class="p">:</span><span class="w"> </span><span class="nv">poprawność</span><span class="p p-Indicator">,</span><span class="nt"> regula</span><span class="p">:</span><span class="w"> </span><span class="s">"zwrot</span><span class="nv"> </span><span class="s">nie</span><span class="nv"> </span><span class="s">większy</span><span class="nv"> </span><span class="s">niż</span><span class="nv"> </span><span class="s">wartość</span><span class="nv"> </span><span class="s">zamówienia"</span><span class="p p-Indicator">,</span><span class="nt"> prog</span><span class="p">:</span><span class="w"> </span><span class="s">"0%"</span><span class="p p-Indicator">}</span>
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="nt">sla</span><span class="p">:</span>
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="w">  </span><span class="nt">dostepnosc</span><span class="p">:</span><span class="w"> </span><span class="s">"dane</span><span class="nv"> </span><span class="s">z</span><span class="nv"> </span><span class="s">poprzedniego</span><span class="nv"> </span><span class="s">dnia</span><span class="nv"> </span><span class="s">do</span><span class="nv"> </span><span class="s">7:00"</span>
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="nt">naruszenie</span><span class="p">:</span><span class="w"> </span><span class="s">"alert</span><span class="nv"> </span><span class="s">do</span><span class="nv"> </span><span class="s">właściciela;</span><span class="nv"> </span><span class="s">poprawka</span><span class="nv"> </span><span class="s">do</span><span class="nv"> </span><span class="s">końca</span><span class="nv"> </span><span class="s">następnego</span><span class="nv"> </span><span class="s">dnia</span><span class="nv"> </span><span class="s">roboczego"</span>
+</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="nt">zmiany</span><span class="p">:</span><span class="w"> </span><span class="s">"nowa</span><span class="nv"> </span><span class="s">kolumna</span><span class="nv"> </span><span class="s">—</span><span class="nv"> </span><span class="s">2</span><span class="nv"> </span><span class="s">tygodnie</span><span class="nv"> </span><span class="s">wcześniej;</span><span class="nv"> </span><span class="s">zmiana</span><span class="nv"> </span><span class="s">typu</span><span class="nv"> </span><span class="s">lub</span><span class="nv"> </span><span class="s">usunięcie</span><span class="nv"> </span><span class="s">—</span><span class="nv"> </span><span class="s">nowa</span><span class="nv"> </span><span class="s">wersja</span><span class="nv"> </span><span class="s">kontraktu"</span>
+</span></code></pre></div>
+<p>Najważniejsza zmiana, jaką przynosi kontrakt, nie jest techniczna. Producent
+<strong>wie</strong>, że ktoś z jego danych korzysta i czego potrzebuje. Konsument wie, czego
+może się spodziewać i do kogo zadzwonić.</p>
+<hr />
+<h2 id="demo-jakosc-excela-z-reklamacjami">Demo: jakość Excela z reklamacjami<a class="headerlink" href="#demo-jakosc-excela-z-reklamacjami" title="Permanent link">#</a></h2>
+<p>Na zajęciach 1 Excel z reklamacjami trafił na listę najbardziej ryzykownych
+zbiorów. Dziś zmierzymy jego jakość: zapiszemy reguły, zbudujemy scorecard,
+policzymy, ile kosztuje zła jakość, i rozdzielimy dane na czyste i kwarantannę.</p>
+<h3 id="dane">Dane<a class="headerlink" href="#dane" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">q</span> <span class="o">-</span><span class="n">U</span> <span class="n">duckdb</span>
+</span></code></pre></div>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">urllib.request</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">duckdb</span>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/zarzadzanie_big_data/dane/"</span>
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="s2">"freshbox"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="k">for</span> <span class="n">plik</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"reklamacje.xlsx"</span><span class="p">,</span> <span class="s2">"zamowienia.parquet"</span><span class="p">,</span> <span class="s2">"miasta.csv"</span><span class="p">]:</span>
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>    <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">URL</span> <span class="o">+</span> <span class="n">plik</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"freshbox/</span><span class="si">{</span><span class="n">plik</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="n">DZIS</span> <span class="o">=</span> <span class="s2">"2026-10-31"</span>                      <span class="c1"># „dziś” w danych FreshBoxa</span>
+</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="n">reklamacje</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_excel</span><span class="p">(</span><span class="s2">"freshbox/reklamacje.xlsx"</span><span class="p">,</span> <span class="n">skiprows</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="n">reklamacje</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>  Data zgłoszenia  Nr zamówienia   Miasto                                               Opis  Kwota zwrotu     Status Przyjął
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>0      2026-01-04        5056391   Krakow                           brak produktu w dostawie         10.25  zamknięta      PW
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>1      2026-01-02        5056735     Lodz  rozmrożone mrożonki, proszę o kontakt 722 773 289         15.23  zamknięta      JS
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>2      2026-01-01        5056845  Wroclaw        brak paragonu, proszę o kontakt 734 152 179         26.82  zamknięta      JS
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>3      2026-01-02        5056912      KTW                            przeterminowany produkt         26.17  zamknięta      AK
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>4      2026-01-05        5057063      WAW                            przeterminowany produkt         68.30     w toku      MN
+</span></code></pre></div>
+<p>Część reguł potrzebuje danych spoza Excela: słownika miast (ważność) i wartości
+zamówienia z systemu sprzedażowego (poprawność). Doklejamy je raz, w jednej
+tabeli roboczej. Przy okazji numerujemy kopie tego samego zamówienia
+(<code>ROW_NUMBER</code>): pierwsza kopia dostaje 1, każda następna 2, 3… — to przyda się
+do reguły unikalności:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="s2">CREATE OR REPLACE TABLE rekl AS</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="s2">SELECT r.*,</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="s2">       m.miasto         AS miasto_ze_slownika,</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="s2">       z.wartosc_brutto AS wartosc_zamowienia,</span>
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="s2">       ROW_NUMBER() OVER (PARTITION BY r."Nr zamówienia" ORDER BY r."Data zgłoszenia") AS nr_kopii</span>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="s2">FROM reklamacje AS r</span>
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="s2">LEFT JOIN 'freshbox/miasta.csv'        AS m ON m.miasto = r."Miasto"</span>
+</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="s2">LEFT JOIN 'freshbox/zamowienia.parquet' AS z ON z.id_zamowienia = r."Nr zamówienia"</span>
+</span><span id="__span-6-10"><a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="s2">"""</span><span class="p">)</span>
+</span><span id="__span-6-11"><a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a>
+</span><span id="__span-6-12"><a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
+</span><span id="__span-6-13"><a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a><span class="s2">SELECT "Nr zamówienia", "Miasto", miasto_ze_slownika, "Kwota zwrotu", wartosc_zamowienia, nr_kopii</span>
+</span><span id="__span-6-14"><a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a><span class="s2">FROM rekl</span>
+</span><span id="__span-6-15"><a id="__codelineno-6-15" name="__codelineno-6-15" href="#__codelineno-6-15"></a><span class="s2">LIMIT 5</span>
+</span><span id="__span-6-16"><a id="__codelineno-6-16" name="__codelineno-6-16" href="#__codelineno-6-16"></a><span class="s2">"""</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>┌───────────────┬───────────┬────────────────────┬──────────────┬────────────────────┬──────────┐
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>│ Nr zamówienia │  Miasto   │ miasto_ze_slownika │ Kwota zwrotu │ wartosc_zamowienia │ nr_kopii │
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>│     int64     │  varchar  │      varchar       │    double    │       double       │  int64   │
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>├───────────────┼───────────┼────────────────────┼──────────────┼────────────────────┼──────────┤
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>│       5056391 │ Krakow    │ NULL               │        10.25 │             102.48 │        1 │
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>│       5057746 │ Warszawa  │ Warszawa           │          0.0 │             214.84 │        1 │
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>│       5058170 │ Poznan    │ NULL               │        29.86 │             298.55 │        1 │
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>│       5060831 │ Warszawa  │ NULL               │          0.0 │             246.88 │        1 │
+</span><span id="__span-7-9"><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>│       5061996 │ Warszawa  │ Warszawa           │        15.08 │             150.77 │        1 │
+</span><span id="__span-7-10"><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a>└───────────────┴───────────┴────────────────────┴──────────────┴────────────────────┴──────────┘
+</span></code></pre></div>
+<p>Przyjrzyj się czwartemu wierszowi. Warszawa, a słownik jej nie zna? To nie błąd
+w złączeniu: w Excelu jest tam <code>"Warszawa "</code> — ze spacją na końcu. Na ekranie
+tego nie widać, a dla komputera to inne słowo.</p>
+<h3 id="reguy-jako-kod_1">Reguły jako kod<a class="headerlink" href="#reguy-jako-kod_1" title="Permanent link">#</a></h3>
+<p>Każda reguła to jedna linijka: wymiar, opis zrozumiały dla biznesu, <strong>warunek
+naruszenia</strong> w SQL i próg. Lista reguł to zwykła lista w Pythonie — można ją
+przejrzeć, zmienić i wersjonować:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">REGULY</span> <span class="o">=</span> <span class="p">[</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>    <span class="c1"># (wymiar,       reguła,                                     warunek NARUSZENIA,                    próg w %)</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>    <span class="p">(</span><span class="s2">"kompletność"</span><span class="p">,</span> <span class="s2">"opis, kwota zwrotu i status wypełnione"</span><span class="p">,</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>        <span class="s1">'"Opis" IS NULL OR "Kwota zwrotu" IS NULL OR "Status" IS NULL'</span><span class="p">,</span>                                  <span class="mf">1.0</span><span class="p">),</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>    <span class="p">(</span><span class="s2">"unikalność"</span><span class="p">,</span>  <span class="s2">"jedna reklamacja na zamówienie"</span><span class="p">,</span>            <span class="s2">"nr_kopii &gt; 1"</span><span class="p">,</span>                        <span class="mf">0.0</span><span class="p">),</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>    <span class="p">(</span><span class="s2">"ważność"</span><span class="p">,</span>     <span class="s2">"data zgłoszenia nie z przyszłości"</span><span class="p">,</span>         <span class="sa">f</span><span class="s2">"</span><span class="se">\"</span><span class="s2">Data zgłoszenia</span><span class="se">\"</span><span class="s2"> &gt; '</span><span class="si">{</span><span class="n">DZIS</span><span class="si">}</span><span class="s2">'"</span><span class="p">,</span>     <span class="mf">0.0</span><span class="p">),</span>
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>    <span class="p">(</span><span class="s2">"ważność"</span><span class="p">,</span>     <span class="s2">"miasto ze słownika miast"</span><span class="p">,</span>                  <span class="s2">"miasto_ze_slownika IS NULL"</span><span class="p">,</span>          <span class="mf">0.0</span><span class="p">),</span>
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>    <span class="p">(</span><span class="s2">"poprawność"</span><span class="p">,</span>  <span class="s2">"zwrot nie większy niż wartość zamówienia"</span><span class="p">,</span>  <span class="s1">'"Kwota zwrotu" &gt; wartosc_zamowienia'</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">),</span>
+</span><span id="__span-8-9"><a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>    <span class="p">(</span><span class="s2">"spójność"</span><span class="p">,</span>    <span class="s2">"pracownik zapisany zawsze tak samo"</span><span class="p">,</span>        <span class="s1">'"Przyjął" &lt;&gt; UPPER("Przyjął")'</span><span class="p">,</span>       <span class="mf">0.0</span><span class="p">),</span>
+</span><span id="__span-8-10"><a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="p">]</span>
+</span></code></pre></div>
+<h3 id="scorecard">Scorecard<a class="headerlink" href="#scorecard" title="Permanent link">#</a></h3>
+<p>Pętla przechodzi po regułach, dla każdej liczy naruszenia i porównuje odsetek
+z progiem:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="n">WIERSZE</span> <span class="o">=</span> <span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"SELECT COUNT(*) FROM rekl"</span><span class="p">)</span><span class="o">.</span><span class="n">fetchall</span><span class="p">()[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="n">wyniki</span> <span class="o">=</span> <span class="p">[]</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="k">for</span> <span class="n">wymiar</span><span class="p">,</span> <span class="n">regula</span><span class="p">,</span> <span class="n">naruszenie</span><span class="p">,</span> <span class="n">prog</span> <span class="ow">in</span> <span class="n">REGULY</span><span class="p">:</span>
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>    <span class="n">n</span> <span class="o">=</span> <span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="sa">f</span><span class="s2">"SELECT COUNT(*) FROM rekl WHERE </span><span class="si">{</span><span class="n">naruszenie</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span><span class="o">.</span><span class="n">fetchall</span><span class="p">()[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>    <span class="n">procent</span> <span class="o">=</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">n</span> <span class="o">/</span> <span class="n">WIERSZE</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a>    <span class="n">wyniki</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"wymiar"</span><span class="p">:</span> <span class="n">wymiar</span><span class="p">,</span> <span class="s2">"reguła"</span><span class="p">:</span> <span class="n">regula</span><span class="p">,</span> <span class="s2">"naruszenia"</span><span class="p">:</span> <span class="n">n</span><span class="p">,</span> <span class="s2">"procent"</span><span class="p">:</span> <span class="n">procent</span><span class="p">,</span>
+</span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a>                   <span class="s2">"próg"</span><span class="p">:</span> <span class="n">prog</span><span class="p">,</span> <span class="s2">"status"</span><span class="p">:</span> <span class="s2">"OK"</span> <span class="k">if</span> <span class="n">procent</span> <span class="o">&lt;=</span> <span class="n">prog</span> <span class="k">else</span> <span class="s2">"ALARM"</span><span class="p">})</span>
+</span><span id="__span-9-9"><a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a>
+</span><span id="__span-9-10"><a id="__codelineno-9-10" name="__codelineno-9-10" href="#__codelineno-9-10"></a><span class="n">scorecard</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">wyniki</span><span class="p">)</span>
+</span><span id="__span-9-11"><a id="__codelineno-9-11" name="__codelineno-9-11" href="#__codelineno-9-11"></a><span class="n">scorecard</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>        wymiar                                    reguła  naruszenia  procent  próg status
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>0  kompletność    opis, kwota zwrotu i status wypełnione           0     0.00   1.0     OK
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>1   unikalność            jedna reklamacja na zamówienie           0     0.00   0.0     OK
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>2      ważność         data zgłoszenia nie z przyszłości          11     0.42   0.0  ALARM
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>3      ważność                  miasto ze słownika miast        1877    72.19   0.0  ALARM
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>4   poprawność  zwrot nie większy niż wartość zamówienia           0     0.00   0.0     OK
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>5     spójność        pracownik zapisany zawsze tak samo         524    20.15   0.0  ALARM
+</span></code></pre></div>
+<p>Excel „którego nie wolno ruszać” wypada lepiej, niż można się było spodziewać.
+Nic nie brakuje, nie ma duplikatów, a kwoty zwrotów są wiarygodne. Za to ¾ miast
+jest zapisanych spoza słownika, co piąta reklamacja ma pracownika zapisanego
+małymi literami (<code>ak</code> zamiast <code>AK</code>), a 11 zgłoszeń pochodzi z przyszłości.
+Zajrzyjmy do nich:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="sa">f</span><span class="s2">"""</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="s2">SELECT "Nr zamówienia", "Data zgłoszenia", "Miasto", "Opis"</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="s2">FROM rekl</span>
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="s2">WHERE "Data zgłoszenia" &gt; '</span><span class="si">{</span><span class="n">DZIS</span><span class="si">}</span><span class="s2">'</span>
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="s2">ORDER BY "Data zgłoszenia", "Nr zamówienia"</span>
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="s2">LIMIT 5</span>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="s2">"""</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>┌───────────────┬─────────────────────┬─────────┬────────────────────────────────────────────────────────┐
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>│ Nr zamówienia │   Data zgłoszenia   │ Miasto  │                          Opis                          │
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>│     int64     │      timestamp      │ varchar │                        varchar                         │
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>├───────────────┼─────────────────────┼─────────┼────────────────────────────────────────────────────────┤
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a>│       5403922 │ 2026-11-01 00:00:00 │ kraków  │ brak produktu w dostawie                               │
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a>│       5404407 │ 2026-11-01 00:00:00 │ KRK     │ przeterminowany produkt                                │
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a>│       5404932 │ 2026-11-01 00:00:00 │ Gdansk  │ zgnieciony chleb                                       │
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a>│       5405215 │ 2026-11-01 00:00:00 │ Krakow  │ brak produktu w dostawie, proszę o kontakt 654 228 894 │
+</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a>│       5405311 │ 2026-11-01 00:00:00 │ Wrocław │ brak produktu w dostawie                               │
+</span><span id="__span-12-10"><a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a>└───────────────┴─────────────────────┴─────────┴────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<p>Daty z początku listopada w danych, które kończą się 31 października. Może ktoś
+wpisał datę planowanego kontaktu zamiast daty zgłoszenia, a może Excel był
+uzupełniany już po wyciągnięciu danych. Z samego pliku tego nie rozstrzygniemy —
+to kandydaci do kwarantanny i pytanie do Ani K.</p>
+<div class="admonition warning">
+<p class="admonition-title">Scorecard nie widzi wszystkiego</p>
+<p>W kolumnie <code>Opis</code> są <strong>numery telefonów</strong> klientów („proszę o kontakt 722 773
+289”). Żadna z naszych reguł tego nie złapie, bo to nie jest problem jakości,
+tylko ochrony danych osobowych. Wrócimy do tego na zajęciach 5, przy RODO.
+W Excelu nie zmierzymy też <strong>aktualności</strong> — nie ma kolumny z datą wpisu.
+Brak metadanych to też informacja o jakości.</p>
+</div>
+<h3 id="ile-kosztuje-za-jakosc">Ile kosztuje zła jakość<a class="headerlink" href="#ile-kosztuje-za-jakosc" title="Permanent link">#</a></h3>
+<p>72% naruszeń reguły „miasto ze słownika” brzmi abstrakcyjnie. Przełóżmy to na
+pytanie biznesowe: kierownik Warszawy chce wiedzieć, ile w tym roku oddaliśmy
+klientom w zwrotach. Ktoś filtruje Excel po <code>Miasto = 'Warszawa'</code> i podaje wynik.</p>
+<p>Żeby policzyć, ile powinno wyjść, potrzebujemy <strong>tabeli standaryzacji</strong> — każdy
+znany wariant zapisu (po zamianie na małe litery i obcięciu spacji) przypisujemy
+do miasta ze słownika:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="n">WARIANTY</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>    <span class="p">(</span><span class="s2">"warszawa"</span><span class="p">,</span> <span class="s2">"Warszawa"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"wwa"</span><span class="p">,</span> <span class="s2">"Warszawa"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"waw"</span><span class="p">,</span> <span class="s2">"Warszawa"</span><span class="p">),</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>    <span class="p">(</span><span class="s2">"kraków"</span><span class="p">,</span> <span class="s2">"Kraków"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"krakow"</span><span class="p">,</span> <span class="s2">"Kraków"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"krk"</span><span class="p">,</span> <span class="s2">"Kraków"</span><span class="p">),</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>    <span class="p">(</span><span class="s2">"wrocław"</span><span class="p">,</span> <span class="s2">"Wrocław"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"wroclaw"</span><span class="p">,</span> <span class="s2">"Wrocław"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"wro"</span><span class="p">,</span> <span class="s2">"Wrocław"</span><span class="p">),</span>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>    <span class="p">(</span><span class="s2">"poznań"</span><span class="p">,</span> <span class="s2">"Poznań"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"poznan"</span><span class="p">,</span> <span class="s2">"Poznań"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"poz"</span><span class="p">,</span> <span class="s2">"Poznań"</span><span class="p">),</span>
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>    <span class="p">(</span><span class="s2">"gdańsk"</span><span class="p">,</span> <span class="s2">"Gdańsk"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"gdansk"</span><span class="p">,</span> <span class="s2">"Gdańsk"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"gda"</span><span class="p">,</span> <span class="s2">"Gdańsk"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"trójmiasto"</span><span class="p">,</span> <span class="s2">"Gdańsk"</span><span class="p">),</span>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>    <span class="p">(</span><span class="s2">"łódź"</span><span class="p">,</span> <span class="s2">"Łódź"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"lodz"</span><span class="p">,</span> <span class="s2">"Łódź"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"ldz"</span><span class="p">,</span> <span class="s2">"Łódź"</span><span class="p">),</span>
+</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a>    <span class="p">(</span><span class="s2">"katowice"</span><span class="p">,</span> <span class="s2">"Katowice"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"ktw"</span><span class="p">,</span> <span class="s2">"Katowice"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"kato"</span><span class="p">,</span> <span class="s2">"Katowice"</span><span class="p">),</span>
+</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a>    <span class="p">(</span><span class="s2">"lublin"</span><span class="p">,</span> <span class="s2">"Lublin"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"lub"</span><span class="p">,</span> <span class="s2">"Lublin"</span><span class="p">),</span>
+</span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"wariant"</span><span class="p">,</span> <span class="s2">"miasto"</span><span class="p">])</span>
+</span><span id="__span-13-11"><a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a>
+</span><span id="__span-13-12"><a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
+</span><span id="__span-13-13"><a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a><span class="s2">SELECT w.miasto,</span>
+</span><span id="__span-13-14"><a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a><span class="s2">       ROUND(SUM("Kwota zwrotu") FILTER (WHERE r."Miasto" = w.miasto)) AS zwroty_z_excela,</span>
+</span><span id="__span-13-15"><a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a><span class="s2">       ROUND(SUM("Kwota zwrotu"))                                     AS zwroty_naprawde,</span>
+</span><span id="__span-13-16"><a id="__codelineno-13-16" name="__codelineno-13-16" href="#__codelineno-13-16"></a><span class="s2">       ROUND(100 * (1 - zwroty_z_excela / zwroty_naprawde), 1)       AS brakuje_proc</span>
+</span><span id="__span-13-17"><a id="__codelineno-13-17" name="__codelineno-13-17" href="#__codelineno-13-17"></a><span class="s2">FROM rekl AS r</span>
+</span><span id="__span-13-18"><a id="__codelineno-13-18" name="__codelineno-13-18" href="#__codelineno-13-18"></a><span class="s2">JOIN WARIANTY AS w ON w.wariant = LOWER(TRIM(r."Miasto"))</span>
+</span><span id="__span-13-19"><a id="__codelineno-13-19" name="__codelineno-13-19" href="#__codelineno-13-19"></a><span class="s2">GROUP BY w.miasto</span>
+</span><span id="__span-13-20"><a id="__codelineno-13-20" name="__codelineno-13-20" href="#__codelineno-13-20"></a><span class="s2">ORDER BY zwroty_naprawde DESC</span>
+</span><span id="__span-13-21"><a id="__codelineno-13-21" name="__codelineno-13-21" href="#__codelineno-13-21"></a><span class="s2">"""</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>┌──────────┬─────────────────┬─────────────────┬──────────────┐
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>│  miasto  │ zwroty_z_excela │ zwroty_naprawde │ brakuje_proc │
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>│ varchar  │     double      │     double      │    double    │
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>├──────────┼─────────────────┼─────────────────┼──────────────┤
+</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>│ Warszawa │          6742.0 │         22034.0 │         69.4 │
+</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>│ Kraków   │          2570.0 │         15907.0 │         83.8 │
+</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a>│ Wrocław  │          5260.0 │         14286.0 │         63.2 │
+</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a>│ Gdańsk   │          2554.0 │         12083.0 │         78.9 │
+</span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a>│ Poznań   │          3091.0 │          8664.0 │         64.3 │
+</span><span id="__span-14-10"><a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a>│ Katowice │          2270.0 │          8622.0 │         73.7 │
+</span><span id="__span-14-11"><a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a>│ Łódź     │          3071.0 │          7557.0 │         59.4 │
+</span><span id="__span-14-12"><a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a>│ Lublin   │          1976.0 │          5015.0 │         60.6 │
+</span><span id="__span-14-13"><a id="__codelineno-14-13" name="__codelineno-14-13" href="#__codelineno-14-13"></a>└──────────┴─────────────────┴─────────────────┴──────────────┘
+</span></code></pre></div>
+<p>Kierownik Warszawy dostałby 6,7 tys. zł zamiast 22 tys. zł — wynik zaniżony
+o prawie 70%. Każdy, kto planuje budżet na zwroty z takiego raportu, planuje
+go źle. Tak wygląda reguła 1–10–100 w praktyce: lista rozwijana w Excelu
+kosztowałaby kilka minut pracy.</p>
+<p><code>FILTER (WHERE …)</code> przy <code>SUM</code> działa jak <code>WHERE</code>, ale tylko dla jednej kolumny
+wyniku — w jednym zapytaniu liczymy sumę „naiwną” i prawdziwą.</p>
+<h3 id="czyste-dane-i-kwarantanna">Czyste dane i kwarantanna<a class="headerlink" href="#czyste-dane-i-kwarantanna" title="Permanent link">#</a></h3>
+<p>Teraz rozdzielamy reklamacje. Nie każde naruszenie kończy się tak samo:</p>
+<ul>
+<li><strong>miasto i pracownik</strong> — wiadomo, jaka powinna być wartość, więc
+  <strong>poprawiamy automatycznie</strong> (tabela wariantów, <code>UPPER</code>),</li>
+<li><strong>duplikaty</strong> — zostawiamy pierwszą kopię (<code>nr_kopii = 1</code>),</li>
+<li><strong>data z przyszłości, braki, zwrot większy niż zamówienie</strong> — nie wiadomo,
+  jaka powinna być wartość, więc <strong>kwarantanna</strong> z podaniem powodu.</li>
+</ul>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="sa">f</span><span class="s2">"""</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="s2">CREATE OR REPLACE TABLE rekl_ocenione AS</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="s2">SELECT r.* EXCLUDE ("Miasto", "Przyjął"),</span>
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="s2">       w.miasto         AS "Miasto",</span>
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="s2">       UPPER("Przyjął") AS "Przyjął",</span>
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="s2">       CASE WHEN "Opis" IS NULL OR "Kwota zwrotu" IS NULL OR "Status" IS NULL THEN 'kompletność'</span>
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="s2">            WHEN "Data zgłoszenia" &gt; '</span><span class="si">{</span><span class="n">DZIS</span><span class="si">}</span><span class="s2">'                                  THEN 'data z przyszłości'</span>
+</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="s2">            WHEN "Kwota zwrotu" &gt; wartosc_zamowienia                           THEN 'zwrot większy niż zamówienie'</span>
+</span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a><span class="s2">       END AS powod</span>
+</span><span id="__span-15-10"><a id="__codelineno-15-10" name="__codelineno-15-10" href="#__codelineno-15-10"></a><span class="s2">FROM rekl AS r</span>
+</span><span id="__span-15-11"><a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a><span class="s2">LEFT JOIN WARIANTY AS w ON w.wariant = LOWER(TRIM(r."Miasto"))</span>
+</span><span id="__span-15-12"><a id="__codelineno-15-12" name="__codelineno-15-12" href="#__codelineno-15-12"></a><span class="s2">WHERE nr_kopii = 1</span>
+</span><span id="__span-15-13"><a id="__codelineno-15-13" name="__codelineno-15-13" href="#__codelineno-15-13"></a><span class="s2">"""</span><span class="p">)</span>
+</span><span id="__span-15-14"><a id="__codelineno-15-14" name="__codelineno-15-14" href="#__codelineno-15-14"></a>
+</span><span id="__span-15-15"><a id="__codelineno-15-15" name="__codelineno-15-15" href="#__codelineno-15-15"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"CREATE OR REPLACE TABLE rekl_czyste AS SELECT * EXCLUDE (powod) FROM rekl_ocenione WHERE powod IS NULL"</span><span class="p">)</span>
+</span><span id="__span-15-16"><a id="__codelineno-15-16" name="__codelineno-15-16" href="#__codelineno-15-16"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"CREATE OR REPLACE TABLE rekl_kwarantanna AS SELECT * FROM rekl_ocenione WHERE powod IS NOT NULL"</span><span class="p">)</span>
+</span><span id="__span-15-17"><a id="__codelineno-15-17" name="__codelineno-15-17" href="#__codelineno-15-17"></a>
+</span><span id="__span-15-18"><a id="__codelineno-15-18" name="__codelineno-15-18" href="#__codelineno-15-18"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
+</span><span id="__span-15-19"><a id="__codelineno-15-19" name="__codelineno-15-19" href="#__codelineno-15-19"></a><span class="s2">SELECT (SELECT COUNT(DISTINCT "Nr zamówienia") FROM rekl) AS unikalne,</span>
+</span><span id="__span-15-20"><a id="__codelineno-15-20" name="__codelineno-15-20" href="#__codelineno-15-20"></a><span class="s2">       (SELECT COUNT(*) FROM rekl_czyste)                AS czyste,</span>
+</span><span id="__span-15-21"><a id="__codelineno-15-21" name="__codelineno-15-21" href="#__codelineno-15-21"></a><span class="s2">       (SELECT COUNT(*) FROM rekl_kwarantanna)           AS kwarantanna</span>
+</span><span id="__span-15-22"><a id="__codelineno-15-22" name="__codelineno-15-22" href="#__codelineno-15-22"></a><span class="s2">"""</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>┌──────────┬────────┬─────────────┐
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>│ unikalne │ czyste │ kwarantanna │
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>│  int64   │ int64  │    int64    │
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>├──────────┼────────┼─────────────┤
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>│     2600 │   2589 │          11 │
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>└──────────┴────────┴─────────────┘
+</span></code></pre></div>
+<p>2600 = 2589 + 11 — nic nie zginęło. <code>CASE WHEN</code> zwraca nazwę <strong>pierwszej</strong>
+złamanej reguły albo <code>NULL</code>, gdy rekord jest w porządku. <code>EXCLUDE</code> usuwa
+z <code>SELECT *</code> wymienione kolumny, żeby można je było dodać z powrotem już
+poprawione. Sprawdźmy, czy standaryzacja zadziałała:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"""</span>
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="s2">SELECT "Miasto", COUNT(*) AS reklamacje</span>
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a><span class="s2">FROM rekl_czyste</span>
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a><span class="s2">GROUP BY "Miasto"</span>
+</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a><span class="s2">ORDER BY reklamacje DESC</span>
+</span><span id="__span-17-6"><a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a><span class="s2">"""</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>┌──────────┬────────────┐
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>│  Miasto  │ reklamacje │
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>│ varchar  │   int64    │
+</span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a>├──────────┼────────────┤
+</span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a>│ Warszawa │        683 │
+</span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a>│ Wrocław  │        385 │
+</span><span id="__span-18-7"><a id="__codelineno-18-7" name="__codelineno-18-7" href="#__codelineno-18-7"></a>│ Kraków   │        370 │
+</span><span id="__span-18-8"><a id="__codelineno-18-8" name="__codelineno-18-8" href="#__codelineno-18-8"></a>│ Gdańsk   │        290 │
+</span><span id="__span-18-9"><a id="__codelineno-18-9" name="__codelineno-18-9" href="#__codelineno-18-9"></a>│ Poznań   │        260 │
+</span><span id="__span-18-10"><a id="__codelineno-18-10" name="__codelineno-18-10" href="#__codelineno-18-10"></a>│ Katowice │        248 │
+</span><span id="__span-18-11"><a id="__codelineno-18-11" name="__codelineno-18-11" href="#__codelineno-18-11"></a>│ Łódź     │        222 │
+</span><span id="__span-18-12"><a id="__codelineno-18-12" name="__codelineno-18-12" href="#__codelineno-18-12"></a>│ Lublin   │        131 │
+</span><span id="__span-18-13"><a id="__codelineno-18-13" name="__codelineno-18-13" href="#__codelineno-18-13"></a>└──────────┴────────────┘
+</span></code></pre></div>
+<p>Osiem miast zamiast 28 wariantów. Gdyby dział danych puszczał scorecard co noc,
+a nie raz w semestrze, problem z miastami zostałby zauważony po pierwszym dniu,
+a nie po roku.</p>
+<hr />
+<h2 id="sciagawka">Ściągawka<a class="headerlink" href="#sciagawka" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Chcę…</th>
+<th>Kod</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>jedna liczba z zapytania</td>
+<td><code>duckdb.sql("SELECT COUNT(*) FROM t WHERE ...").fetchall()[0][0]</code></td>
+</tr>
+<tr>
+<td>wynik jako DataFrame</td>
+<td><code>duckdb.sql("...").df()</code></td>
+</tr>
+<tr>
+<td>tabela z wyniku zapytania</td>
+<td><code>CREATE OR REPLACE TABLE t AS SELECT ...</code></td>
+</tr>
+<tr>
+<td>tabela z pliku, tylko moje miasto</td>
+<td><code>CREATE OR REPLACE TABLE t AS SELECT * FROM 'plik.csv.gz' WHERE miasto = '{MIASTO}'</code></td>
+</tr>
+<tr>
+<td>dokleić dane z drugiej tabeli</td>
+<td><code>FROM a LEFT JOIN b ON b.klucz = a.klucz</code></td>
+</tr>
+<tr>
+<td>numer kopii tego samego klucza</td>
+<td><code>ROW_NUMBER() OVER (PARTITION BY klucz ORDER BY kol) AS nr_kopii</code></td>
+</tr>
+<tr>
+<td>liczba nadmiarowych kopii</td>
+<td><code>COUNT(*) - COUNT(DISTINCT klucz)</code></td>
+</tr>
+<tr>
+<td>puste pole</td>
+<td><code>kol IS NULL</code> (nie <code>kol = NULL</code>!)</td>
+</tr>
+<tr>
+<td>wartość spoza słownika</td>
+<td><code>kol NOT IN ('a', 'b', 'c')</code></td>
+</tr>
+<tr>
+<td>dzień z daty i godziny</td>
+<td><code>CAST(ts AS DATE)</code></td>
+</tr>
+<tr>
+<td>dzień później</td>
+<td><code>CAST(ts AS DATE) + 1</code></td>
+</tr>
+<tr>
+<td>miesiąc jako tekst, np. <code>2026-03</code></td>
+<td><code>strftime(ts, '%Y-%m')</code></td>
+</tr>
+<tr>
+<td>suma tylko części wierszy</td>
+<td><code>SUM(kol) FILTER (WHERE warunek)</code></td>
+</tr>
+<tr>
+<td>zamiana wariantów na jedną wartość</td>
+<td><code>CASE WHEN status IN ('cancelled', 'ANUL') THEN 'anulowane' ELSE status END</code></td>
+</tr>
+<tr>
+<td>pierwsza złamana reguła</td>
+<td><code>CASE WHEN war1 THEN 'regula1' WHEN war2 THEN 'regula2' END</code></td>
+</tr>
+<tr>
+<td>wszystkie kolumny poza wybranymi</td>
+<td><code>SELECT * EXCLUDE (kol1, kol2) FROM t</code></td>
+</tr>
+<tr>
+<td>małe i wielkie litery, spacje</td>
+<td><code>UPPER(x)</code>, <code>LOWER(x)</code>, <code>TRIM(x)</code></td>
+</tr>
+<tr>
+<td>zmienna Pythona w SQL</td>
+<td><code>f"... WHERE miasto = '{MIASTO}'"</code></td>
+</tr>
+<tr>
+<td>DataFrame z listy słowników</td>
+<td><code>pd.DataFrame([{"a": 1, "b": 2}, {"a": 3, "b": 4}])</code></td>
+</tr>
+<tr>
+<td>złączyć dwa DataFrame'y</td>
+<td><code>pd.merge(df1, df2, on="miesiac")</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="zadanie-3-czy-mozemy-ufac-przychodom-9-pkt">Zadanie 3 — Czy możemy ufać przychodom? (9 pkt)<a class="headerlink" href="#zadanie-3-czy-mozemy-ufac-przychodom-9-pkt" title="Permanent link">#</a></h2>
+<p><strong>Czas:</strong> ok. 60 minut
+<strong>Środowisko:</strong> Google Colab (DuckDB)
+<strong>Oddanie:</strong> notatnik <code>.ipynb</code> na Moodle (<em>Plik → Pobierz → Pobierz plik .ipynb</em>)</p>
+<p>Zadanie ma dwie części. Rób je po kolei i <strong>pokaż mi wynik każdej części, gdy
+będzie gotowa</strong> — punktacja zależy od tego, ile zrobisz na zajęciach.</p>
+<p>Prezes zlecił działowi danych sprawdzenie <strong>eksportu zamówień</strong>, z którego
+finanse liczą przychód. Każdy sprawdza eksport dla jednego miasta i porównuje go
+z systemem sprzedażowym.</p>
+<h3 id="twoje-miasto-i-dane">Twoje miasto i dane<a class="headerlink" href="#twoje-miasto-i-dane" title="Permanent link">#</a></h3>
+<p>Pierwsze komórki notatnika:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="o">-</span><span class="n">q</span> <span class="o">-</span><span class="n">U</span> <span class="n">duckdb</span>
+</span></code></pre></div>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">urllib.request</span>
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a><span class="kn">import</span><span class="w"> </span><span class="nn">duckdb</span>
+</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>
+</span><span id="__span-20-7"><a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a><span class="n">NR_ALBUMU</span> <span class="o">=</span> <span class="mi">123456</span>                 <span class="c1"># ← wpisz swój numer albumu</span>
+</span><span id="__span-20-8"><a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a>
+</span><span id="__span-20-9"><a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a><span class="n">MIASTA</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Warszawa"</span><span class="p">,</span> <span class="s2">"Kraków"</span><span class="p">,</span> <span class="s2">"Wrocław"</span><span class="p">,</span> <span class="s2">"Poznań"</span><span class="p">,</span> <span class="s2">"Gdańsk"</span><span class="p">,</span> <span class="s2">"Łódź"</span><span class="p">,</span> <span class="s2">"Katowice"</span><span class="p">,</span> <span class="s2">"Lublin"</span><span class="p">]</span>
+</span><span id="__span-20-10"><a id="__codelineno-20-10" name="__codelineno-20-10" href="#__codelineno-20-10"></a><span class="n">MIASTO</span> <span class="o">=</span> <span class="n">MIASTA</span><span class="p">[</span><span class="n">NR_ALBUMU</span> <span class="o">%</span> <span class="mi">8</span><span class="p">]</span>
+</span><span id="__span-20-11"><a id="__codelineno-20-11" name="__codelineno-20-11" href="#__codelineno-20-11"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Moje miasto: </span><span class="si">{</span><span class="n">MIASTO</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-20-12"><a id="__codelineno-20-12" name="__codelineno-20-12" href="#__codelineno-20-12"></a>
+</span><span id="__span-20-13"><a id="__codelineno-20-13" name="__codelineno-20-13" href="#__codelineno-20-13"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/zarzadzanie_big_data/dane/"</span>
+</span><span id="__span-20-14"><a id="__codelineno-20-14" name="__codelineno-20-14" href="#__codelineno-20-14"></a><span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="s2">"freshbox"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span><span id="__span-20-15"><a id="__codelineno-20-15" name="__codelineno-20-15" href="#__codelineno-20-15"></a><span class="k">for</span> <span class="n">plik</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"eksport_finanse.csv.gz"</span><span class="p">,</span> <span class="s2">"zamowienia.parquet"</span><span class="p">]:</span>
+</span><span id="__span-20-16"><a id="__codelineno-20-16" name="__codelineno-20-16" href="#__codelineno-20-16"></a>    <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlretrieve</span><span class="p">(</span><span class="n">URL</span> <span class="o">+</span> <span class="n">plik</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"freshbox/</span><span class="si">{</span><span class="n">plik</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-20-17"><a id="__codelineno-20-17" name="__codelineno-20-17" href="#__codelineno-20-17"></a>
+</span><span id="__span-20-18"><a id="__codelineno-20-18" name="__codelineno-20-18" href="#__codelineno-20-18"></a><span class="n">DZIS</span> <span class="o">=</span> <span class="s2">"2026-10-31"</span>
+</span><span id="__span-20-19"><a id="__codelineno-20-19" name="__codelineno-20-19" href="#__codelineno-20-19"></a><span class="n">STATUSY</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"dostarczone"</span><span class="p">,</span> <span class="s2">"anulowane"</span><span class="p">,</span> <span class="s2">"zwrot"</span><span class="p">,</span> <span class="s2">"w_realizacji"</span><span class="p">]</span>    <span class="c1"># słownik statusów</span>
+</span><span id="__span-20-20"><a id="__codelineno-20-20" name="__codelineno-20-20" href="#__codelineno-20-20"></a>
+</span><span id="__span-20-21"><a id="__codelineno-20-21" name="__codelineno-20-21" href="#__codelineno-20-21"></a><span class="c1"># eksport do finansów i system sprzedażowy — tylko Twoje miasto</span>
+</span><span id="__span-20-22"><a id="__codelineno-20-22" name="__codelineno-20-22" href="#__codelineno-20-22"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="sa">f</span><span class="s2">"""CREATE OR REPLACE TABLE eksport AS</span>
+</span><span id="__span-20-23"><a id="__codelineno-20-23" name="__codelineno-20-23" href="#__codelineno-20-23"></a><span class="s2">               SELECT * FROM 'freshbox/eksport_finanse.csv.gz' WHERE miasto = '</span><span class="si">{</span><span class="n">MIASTO</span><span class="si">}</span><span class="s2">'"""</span><span class="p">)</span>
+</span><span id="__span-20-24"><a id="__codelineno-20-24" name="__codelineno-20-24" href="#__codelineno-20-24"></a><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="sa">f</span><span class="s2">"""CREATE OR REPLACE TABLE sprzedaz AS</span>
+</span><span id="__span-20-25"><a id="__codelineno-20-25" name="__codelineno-20-25" href="#__codelineno-20-25"></a><span class="s2">               SELECT * FROM 'freshbox/zamowienia.parquet' WHERE miasto = '</span><span class="si">{</span><span class="n">MIASTO</span><span class="si">}</span><span class="s2">'"""</span><span class="p">)</span>
+</span><span id="__span-20-26"><a id="__codelineno-20-26" name="__codelineno-20-26" href="#__codelineno-20-26"></a><span class="nb">print</span><span class="p">(</span><span class="n">duckdb</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"SELECT COUNT(*) AS wiersze_eksportu FROM eksport"</span><span class="p">))</span>
+</span></code></pre></div>
+<p>Tabela <code>eksport</code> to zamówienia Twojego miasta w eksporcie do finansów. Każdej
+nocy integracja dopisuje do niego zamówienia z poprzedniego dnia, a kolumna
+<code>data_eksportu</code> mówi, kiedy wiersz trafił do pliku. Tabela <code>sprzedaz</code> to te same
+zamówienia w systemie sprzedażowym — traktujemy go jako <strong>wiarygodne źródło</strong>.</p>
+<p>Rozwiązania z cudzym miastem nie zaliczam.</p>
+<h3 id="czesc-1-scorecard-eksportu-ok-25-min">Część 1 — scorecard eksportu (ok. 25 min)<a class="headerlink" href="#czesc-1-scorecard-eksportu-ok-25-min" title="Permanent link">#</a></h3>
+<p>Dyrektor finansowa i właściciel eksportu uzgodnili takie reguły i progi:</p>
+<table>
+<thead>
+<tr>
+<th>Wymiar</th>
+<th>Poprawny wiersz eksportu…</th>
+<th>Próg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>kompletność</td>
+<td>ma wypełnioną <code>wartosc_brutto</code></td>
+<td>0,5%</td>
+</tr>
+<tr>
+<td>unikalność</td>
+<td>nie jest kolejną kopią zamówienia, które już jest w eksporcie</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>ważność</td>
+<td>ma datę zamówienia (<code>ts_zamowienia</code>) nie późniejszą niż <code>DZIS</code></td>
+<td>0%</td>
+</tr>
+<tr>
+<td>poprawność</td>
+<td>ma <code>wartosc_brutto</code> równą wartości tego zamówienia w systemie sprzedażowym</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>spójność</td>
+<td>ma <code>status</code> ze słownika <code>STATUSY</code></td>
+<td>1%</td>
+</tr>
+<tr>
+<td>aktualność</td>
+<td>trafił do eksportu najpóźniej dzień po dniu zamówienia</td>
+<td>1%</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Zapisz sześć reguł jako warunki <strong>naruszenia</strong> w SQL, jak w demo (lista
+   <code>REGULY</code>). Najpierw zbuduj tabelę roboczą z eksportu z doklejoną wartością
+   z systemu sprzedażowego i numerem kopii zamówienia.</li>
+<li>Zbuduj scorecard: wymiar, reguła, liczba naruszeń, procent wierszy eksportu,
+   próg, status (OK / ALARM). Dodaj kolumnę <code>kwota</code>: suma <code>wartosc_brutto</code>
+   wierszy naruszających regułę (dla reguły kompletności wyjdzie pusta — i dobrze).</li>
+<li>W komórce Markdown odpowiedz w 3–4 zdaniach: które naruszenie jest
+   <strong>najgroźniejsze dla raportu przychodu</strong> i dlaczego? Czy to to samo, które ma
+   najwięcej naruszeń? Czy status OK oznacza, że reguła nie wpływa na przychód?</li>
+</ol>
+<h3 id="czesc-2-skutki-i-zapobieganie-ok-35-min">Część 2 — skutki i zapobieganie (ok. 35 min)<a class="headerlink" href="#czesc-2-skutki-i-zapobieganie-ok-35-min" title="Permanent link">#</a></h3>
+<ol>
+<li><strong>Czyste dane i kwarantanna.</strong> Zbuduj tabele <code>czyste</code> i <code>kwarantanna</code>:
+   zostaw jedną kopię każdego zamówienia, ujednolić statusy (<code>cancelled</code> i <code>ANUL</code>
+   → <code>anulowane</code>), a do kwarantanny odłóż wiersze łamiące reguły kompletności,
+   ważności i poprawności, z kolumną <code>powod</code>. Spóźnionych wierszy <strong>nie</strong> odkładaj
+   — są poprawne, tylko przyszły późno. Sprawdź w kodzie, że liczba różnych
+   zamówień w eksporcie = czyste + kwarantanna.</li>
+<li>
+<p><strong>Ile to kosztuje.</strong> Zbuduj tabelę przychodu miesięcznego od 2025-11 do
+   2026-10 z trzema kolumnami:</p>
+<ul>
+<li><code>finanse</code> — tak, jak liczą finanse: z surowego <code>eksport</code>, wszystkie wiersze
+  ze statusem różnym od <code>anulowane</code>,</li>
+<li><code>czyste</code> — z tabeli <code>czyste</code>, statusy różne od <code>anulowane</code>,</li>
+<li><code>sprzedaz</code> — z tabeli <code>sprzedaz</code>, statusy różne od <code>anulowane</code>, <code>cancelled</code>
+  i <code>ANUL</code>.</li>
+</ul>
+<p>Dodaj różnice procentowe <code>finanse</code> i <code>czyste</code> względem <code>sprzedaz</code> oraz wiersz
+z sumą za cały rok. W komórce Markdown (2–3 zdania): który miesiąc odbiega
+najbardziej i dlaczego? Dlaczego <code>czyste</code> wciąż nie zgadza się co do złotówki
+ze sprzedażą?</p>
+</li>
+<li>
+<p><strong>Kontrakt danych.</strong> W komórce Markdown napisz kontrakt danych dla eksportu
+   zamówień do finansów według szablonu niżej. Reguły i progi weź z części 1,
+   a zapisy o naruszeniu i zmianach ułóż tak, żeby błędy, które dziś znalazłeś,
+   nie mogły się powtórzyć po cichu.</p>
+</li>
+</ol>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>Kontrakt danych: eksport zamówień do systemu finansowego
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>- Wersja:
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>- Właściciel (producent):
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>- Konsumenci i cel:
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a>- Schemat (min. 4 kolumny: nazwa, typ, wymagana, opis):
+</span><span id="__span-21-6"><a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a>- Reguły jakości (min. 4, z wymiarem i progiem):
+</span><span id="__span-21-7"><a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a>- SLA (kiedy dane są dostępne, maksymalne opóźnienie):
+</span><span id="__span-21-8"><a id="__codelineno-21-8" name="__codelineno-21-8" href="#__codelineno-21-8"></a>- Co się dzieje przy naruszeniu (kto dostaje alert, kto naprawia, w jakim czasie,
+</span><span id="__span-21-9"><a id="__codelineno-21-9" name="__codelineno-21-9" href="#__codelineno-21-9"></a>  co z raportem):
+</span><span id="__span-21-10"><a id="__codelineno-21-10" name="__codelineno-21-10" href="#__codelineno-21-10"></a>- Zmiany (jak i z jakim wyprzedzeniem są ogłaszane):
+</span><span id="__span-21-11"><a id="__codelineno-21-11" name="__codelineno-21-11" href="#__codelineno-21-11"></a>- Kontakt:
+</span></code></pre></div>
+<h3 id="wskazowki">Wskazówki<a class="headerlink" href="#wskazowki" title="Permanent link">#</a></h3>
+<ul>
+<li>Demo jest kilka sekcji wyżej — budowa tabeli roboczej, lista reguł, pętla
+  scorecardu i podział na czyste i kwarantannę są tam w całości. Zmieniają się
+  tabele, kolumny i warunki.</li>
+<li>Część 1, punkt 1: wartość z systemu sprzedażowego doklejasz <code>LEFT JOIN sprzedaz
+  AS s ON s.id_zamowienia = e.id_zamowienia</code>, numer kopii — <code>ROW_NUMBER() OVER
+  (PARTITION BY e.id_zamowienia ORDER BY e.data_eksportu)</code>.</li>
+<li>Część 1, punkt 1: <code>ts_zamowienia</code> to data <strong>z godziną</strong>. Warunek
+  <code>ts_zamowienia &gt; '2026-10-31'</code> złapie też zamówienia z 31 października po
+  północy. Porównuj dni: <code>CAST(ts_zamowienia AS DATE) &gt; '{DZIS}'</code>.</li>
+<li>Część 1, punkt 1: status spoza słownika sprawdzisz przez <code>status NOT IN
+  ('dostarczone', ...)</code>. Listę zrobisz z <code>STATUSY</code>, np.
+  <code>", ".join(f"'{s}'" for s in STATUSY)</code>.</li>
+<li>Część 1, punkt 2: kwotę naruszeń policzysz w tej samej pętli:
+  <code>SELECT COUNT(*), SUM(wartosc_brutto) FROM robocza WHERE {naruszenie}</code> —
+  <code>fetchall()[0]</code> zwróci wtedy obie liczby naraz.</li>
+<li>Część 1, punkt 3: porównaj liczbę naruszeń z kolumną <code>kwota</code>. Pomyśl też, co
+  jest w kwocie poprawności: wartość z eksportu czy prawdziwa wartość zamówienia?</li>
+<li>Część 2, punkt 1: duplikaty w eksporcie są identycznymi kopiami, więc wystarczy
+  zostawić wiersze z <code>nr_kopii = 1</code>. Każdy zły wiersz łamie tylko jedną z trzech
+  reguł, więc kolejność <code>WHEN</code> w <code>CASE</code> nie zmienia wyniku.</li>
+<li>Część 2, punkt 2: trzy zapytania z kolumną <code>strftime(ts_zamowienia, '%Y-%m') AS
+  miesiac</code>, <code>GROUP BY miesiac</code> i filtrem <code>ts_zamowienia &lt; '2026-11-01'</code> (<code>.df()</code>),
+  potem <code>pd.merge</code> po miesiącu. Najwygodniej napisać jedną funkcję z nazwą tabeli
+  i warunkiem na status jako parametrami.
+  Wiersz sumy dodasz np. przez <code>raport.loc["razem"] = raport.sum(numeric_only=True)</code>
+  i przeliczenie procentów.</li>
+<li>Część 2, punkt 2: zajrzyj do <code>kwarantanna</code> — jakie zamówienia tam są i ile
+  były warte w systemie sprzedażowym?</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Na co patrzę przy ocenie</p>
+<p>W części 1 — na liczby w scorecardzie (są deterministyczne, mam je dla
+każdego miasta) i na to, czy w odpowiedzi odróżniasz <strong>liczbę</strong> naruszeń od
+ich <strong>skutku</strong> w złotówkach. W części 2 — na zgodność <code>unikalne = czyste +
+kwarantanna</code>, na tabelę przychodów i na kontrakt: czy jest na tyle konkretny,
+że zespół integracji wiedziałby, co ma zrobić, gdy jutro znowu przyjdą kwoty
+w groszach albo zdublowany dzień.</p>
+</div>
+<h3 id="punktacja-9-pkt">Punktacja (9 pkt)<a class="headerlink" href="#punktacja-9-pkt" title="Permanent link">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Punkty</th>
+<th>Za co</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>9 pkt</strong></td>
+<td>obie części zrobione <strong>na zajęciach</strong> i pokazane prowadzącemu</td>
+</tr>
+<tr>
+<td><strong>6 pkt</strong></td>
+<td>jedna z dwóch części zrobiona na zajęciach</td>
+</tr>
+<tr>
+<td><strong>3 pkt</strong></td>
+<td>zadanie dokończone po zajęciach i wysłane na Moodle <strong>w terminie</strong></td>
+</tr>
+<tr>
+<td><strong>0 pkt</strong></td>
+<td>brak rozwiązania albo wysłane po terminie</td>
+</tr>
+</tbody>
+</table>
+<p>Termin przesłania na Moodle: <strong>2026-12-19</strong> (dzień przed kolejnymi zajęciami).</p>
+<div class="admonition danger">
+<p class="admonition-title">Reguła 1–10–100 dotyczy też punktów</p>
+<p>Zadanie zrobione na zajęciach — 9 pkt. To samo zadanie dokończone w domu —
+3 pkt. Zostawione na później, aż „samo się zrobi” — 0 pkt. Zapobieganie
+jest najtańsze.</p>
+</div>
+<hr />
+<h2 id="na-koniec-konto-w-databricks-free-edition">Na koniec: konto w Databricks Free Edition<a class="headerlink" href="#na-koniec-konto-w-databricks-free-edition" title="Permanent link">#</a></h2>
+<p>Na zajęciach 4 będziemy pracować w <strong>Databricks</strong> — w katalogu danych Unity
+Catalog będziemy opisywać tabele FreshBoxa, nadawać uprawnienia i oglądać, skąd
+pochodzą dane. Konto zakładamy dziś, żeby na zajęciach 4 nie tracić na to czasu.</p>
+<ol>
+<li>Wejdź na
+   <a href="https://www.databricks.com/signup/free-edition">databricks.com/signup/free-edition</a>
+   i zarejestruj się (najprościej kontem Google).</li>
+<li>Potwierdź adres e-mail i zaloguj się do swojego workspace'u.</li>
+<li>Sprawdź, że widzisz stronę główną workspace'u z menu po lewej stronie
+   (<strong>Workspace</strong>, <strong>Catalog</strong>, <strong>SQL Editor</strong>…). To wszystko — resztę zrobimy
+   na zajęciach 4.</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Free Edition, nie Free Trial</p>
+<p>Jeśli formularz każe Ci wybrać dostawcę chmury (AWS, Azure, GCP) albo podać
+kartę płatniczą, to trafiłeś na 14-dniowy <em>Free Trial</em>. Wróć i wybierz
+<strong>Free Edition</strong> — darmową bezterminowo, bez karty.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Mail z potwierdzeniem</p>
+<p>Mail z kodem czasem przychodzi z opóźnieniem albo wpada do spamu. Jeśli nie
+zdążysz dziś, załóż konto w domu — byle przed zajęciami 4.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "toc.integrate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Skopiowano do schowka", "clipboard.copy": "Kopiuj do schowka", "search.result.more.one": "1 wi\u0119cej na tej stronie", "search.result.more.other": "# wi\u0119cej na tej stronie", "search.result.none": "Brak wynik\u00f3w wyszukiwania", "search.result.one": "Wyniki wyszukiwania: 1", "search.result.other": "Wyniki wyszukiwania: #", "search.result.placeholder": "Zacznij pisa\u0107, aby szuka\u0107", "search.result.term.missing": "Brak", "select.version": "Wybierz wersj\u0119"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
