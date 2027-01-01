@@ -52,12 +52,12 @@ Terminy przesłania rozwiązań na Moodle:
 | Zadanie 1 | 2026-09-27 | **2026-10-24** |
 | Zadanie 2 | 2026-10-25 | **2026-11-28** |
 | Zadanie 3 | 2026-11-29 | **2027-01-02** |
-| Zadanie 4 | 2027-01-03 | **2027-01-10** |
+| Zadanie 4 | 2027-01-03 | **2027-01-17** |
 
 ### Test końcowy — 50 pkt
 
 - Test na platformie **Moodle**, pisany na ostatnich zajęciach (2027-01-03).
-- Obejmuje materiał z **zajęć 1–3**: 50 pytań zamkniętych, 40 minut.
+- Obejmuje materiał z **zajęć 1–3**: 50 pytań zamkniętych, 60 minut.
 - Sprawdza rozumienie, a nie pamięć do składni — pytania są w stylu „co oznacza
   ten wynik", „która miara jest tu właściwa", „co jest nie tak z tym wnioskiem".
 

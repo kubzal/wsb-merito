@@ -36,45 +36,13 @@ Po dzisiejszych zajęciach będziesz w stanie:
 
 | Blok | Czas |
 |---|---|
-| **Test końcowy na Moodle** (zajęcia 1–3) | **40 min** |
-| Od opisu do prognozy | 10 min |
-| Pierwszy model: dane, podział, drzewo | 25 min |
+| Od opisu do prognozy | 5 min |
+| Pierwszy model: dane, podział, drzewo | 20 min |
 | Przerwa | 10 min |
 | Jak czyta się drzewo | 10 min |
-| Skuteczność, która kłamie | 25 min |
+| Skuteczność, która kłamie | 15 min |
 | **Zadanie 4** | **60 min** |
-
----
-
-## Test końcowy
-
-Zaczynamy od testu — póki jesteście wypoczęci, a materiał z zajęć 1–3 jeszcze
-nie przykryła dzisiejsza nowość.
-
-- Test na **Moodle**, **50 pytań** zamkniętych: jednokrotnego wyboru,
-  prawda/fałsz i kilka do policzenia na kalkulatorze.
-- Czas: **40 minut**. Każde pytanie to **1 punkt**, razem **50 pkt**.
-- Zakres: **zajęcia 1–3** — Excel i pandas, statystyka opisowa, wykresy,
-  jakość danych, braki, łączenie i grupowanie. Dzisiejszego modelu na teście
-  nie ma.
-- Pytania są w stylu „co oznacza ten wynik", „która miara jest tu właściwa",
-  „co jest nie tak z tym wnioskiem". Składni nie trzeba pamiętać co do
-  przecinka — trzeba rozumieć, **co robi** dana linijka.
-
-!!! example "Przykładowe pytanie"
-
-    Średni czas dostawy w firmie kurierskiej to 2,9 dnia, a mediana — 1,0 dnia.
-    Co to najpewniej oznacza?
-
-    - a) dane są błędne, bo średnia nie może być prawie trzy razy większa od mediany
-    - b) **większość paczek dociera następnego dnia, a kilka bardzo spóźnionych
-      zawyża średnią**
-    - c) połowa paczek dociera po 2,9 dnia
-    - d) mediana jest zawsze mniejsza od średniej, więc nic z tego nie wynika
-
-Jak się przygotować: przejrzyj **ramki** (ostrzeżenia, wskazówki, „na co
-uważać") i **ściągawki** z zajęć [1](zajecia_1.md), [2](zajecia_2.md)
-i [3](zajecia_3.md). Tam jest wszystko, o co zapytam.
+| **Test końcowy na Moodle** (zajęcia 1–3) | **60 min** |
 
 ---
 
@@ -867,8 +835,8 @@ df = pd.read_csv(URL)
 | **4 pkt** | zadanie dokończone po zajęciach i wysłane na Moodle **w terminie** |
 | **0 pkt** | brak rozwiązania albo wysłane po terminie |
 
-Termin przesłania na Moodle: **2027-01-10** (tydzień po zajęciach — to ostatnie
-zadanie w semestrze).
+Termin przesłania na Moodle: **2027-01-17** (dwa tygodnie po zajęciach — to
+ostatnie zadanie w semestrze).
 
 !!! danger "Serio, róbcie to na zajęciach"
 
@@ -876,3 +844,35 @@ zadanie w semestrze).
     ostatnie zadanie w semestrze — i ostatnia okazja, żeby zrobić je z moją
     pomocą. Pamiętajcie też o **2 pkt za regularność**: liczą się, jeśli na
     zajęciach zrobiliście co najmniej 3 z 4 zadań.
+
+---
+
+## Test końcowy
+
+Ostatnia godzina zajęć to test — po zadaniu, więc najpierw zrób i pokaż
+zadanie, a potem spokojnie siadaj do testu.
+
+- Test na **Moodle**, **50 pytań** zamkniętych: jednokrotnego wyboru,
+  prawda/fałsz i kilka do policzenia na kalkulatorze.
+- Czas: **60 minut**. Każde pytanie to **1 punkt**, razem **50 pkt**.
+- Zakres: **zajęcia 1–3** — Excel i pandas, statystyka opisowa, wykresy,
+  jakość danych, braki, łączenie i grupowanie. Dzisiejszego modelu na teście
+  nie ma.
+- Pytania są w stylu „co oznacza ten wynik", „która miara jest tu właściwa",
+  „co jest nie tak z tym wnioskiem". Składni nie trzeba pamiętać co do
+  przecinka — trzeba rozumieć, **co robi** dana linijka.
+
+!!! example "Przykładowe pytanie"
+
+    Średni czas dostawy w firmie kurierskiej to 2,9 dnia, a mediana — 1,0 dnia.
+    Co to najpewniej oznacza?
+
+    - a) dane są błędne, bo średnia nie może być prawie trzy razy większa od mediany
+    - b) **większość paczek dociera następnego dnia, a kilka bardzo spóźnionych
+      zawyża średnią**
+    - c) połowa paczek dociera po 2,9 dnia
+    - d) mediana jest zawsze mniejsza od średniej, więc nic z tego nie wynika
+
+Jak się przygotować: przejrzyj **ramki** (ostrzeżenia, wskazówki, „na co
+uważać") i **ściągawki** z zajęć [1](zajecia_1.md), [2](zajecia_2.md)
+i [3](zajecia_3.md). Tam jest wszystko, o co zapytam.
