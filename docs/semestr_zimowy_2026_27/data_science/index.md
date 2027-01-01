@@ -57,7 +57,7 @@ Terminy przesłania rozwiązań na Moodle:
 ### Test końcowy — 50 pkt
 
 - Test na platformie **Moodle**, pisany na ostatnich zajęciach (2027-01-03).
-- Obejmuje materiał z całego semestru.
+- Obejmuje materiał z **zajęć 1–3**: 50 pytań zamkniętych, 40 minut.
 - Sprawdza rozumienie, a nie pamięć do składni — pytania są w stylu „co oznacza
   ten wynik", „która miara jest tu właściwa", „co jest nie tak z tym wnioskiem".
 
