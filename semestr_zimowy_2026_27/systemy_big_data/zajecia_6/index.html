@@ -1,0 +1,4875 @@
+
+<!doctype html>
+<html lang="pl" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/systemy_big_data/zajecia_6/">
+      
+      
+        <link rel="prev" href="../zajecia_5/">
+      
+      
+        <link rel="next" href="../../uczenie_glebokie/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Zajęcia 6 - Jakub Zalewski - WSB Merito</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#zajecia-6" class="md-skip">
+          Przejdź do treści
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Nagłówek">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-header__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Jakub Zalewski - WSB Merito
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Zajęcia 6
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Szukaj" placeholder="Szukaj" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Szukaj">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Wyczyść" aria-label="Wyczyść" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicjowanie wyszukiwania
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Zakładki" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Hello world!
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active md-tabs__item--nested">
+      <a href="../../data_science/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Semestr zimowy 2026/27
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../data_science/" class="md-tabs__dropdown-link">
+              Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../data_science_w_pythonie/" class="md-tabs__dropdown-link">
+              Data Science w Pythonie
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/" class="md-tabs__dropdown-link">
+              Metody analizy, przetwarzania i wizualizacji danych
+            </a>
+          </li>
+        
+          
+          
+            
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../" class="md-tabs__dropdown-link md-tabs__dropdown-link--active">
+              Systemy BIG DATA
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../uczenie_glebokie/" class="md-tabs__dropdown-link">
+              Uczenie głębokie
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item md-tabs__item--nested">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Archiwum
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__dropdown-link">
+              Jakość aplikacji
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-tabs__dropdown-link">
+              Programowanie stron internetowych 2
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-tabs__dropdown-link">
+              Programowanie wysokopoziomowe
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_zaawansowane/" class="md-tabs__dropdown-link">
+              Programowanie zaawansowane
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/python_w_data_science/" class="md-tabs__dropdown-link">
+              Python dla Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Nawigacja" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-nav__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    Jakub Zalewski - WSB Merito
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hello world!
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Semestr zimowy 2026/27
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Semestr zimowy 2026/27
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science w Pythonie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science w Pythonie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systemy BIG DATA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Systemy BIG DATA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Spis treści">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Spis treści
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#przetwarzanie-strumieniowe-dane-ktore-sie-nie-koncza" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Przetwarzanie strumieniowe — dane, które się nie kończą
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#plan-na-dzis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plan na dziś
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#batch-a-strumien" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Batch a strumień
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Batch a strumień">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dwa-sposoby-patrzenia-na-dane" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dwa sposoby patrzenia na dane
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#skad-biora-sie-strumienie-kafka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Skąd biorą się strumienie: Kafka
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Skąd biorą się strumienie: Kafka">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#broker-wiadomosci" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Broker wiadomości
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#structured-streaming" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Structured Streaming
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Structured Streaming">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#strumien-jako-tabela-bez-konca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Strumień jako tabela bez końca
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mikropartie-i-triggery" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mikropartie i triggery
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bez-stanu-i-ze-stanem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bez stanu i ze stanem
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tryby-wyjscia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tryby wyjścia
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#czas-zdarzenia-okna-i-watermarki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Czas zdarzenia, okna i watermarki
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Czas zdarzenia, okna i watermarki">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#czas-zdarzenia-a-czas-przetwarzania" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Czas zdarzenia a czas przetwarzania
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#okna-czasowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Okna czasowe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#spoznione-zdarzenia-i-stan-bez-konca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Spóźnione zdarzenia i stan bez końca
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#watermark" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Watermark
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#duplikaty-w-strumieniu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Duplikaty w strumieniu
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#strumien-i-tabela-wymiaru" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Strumień i tabela wymiaru
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#demo-czujniki-w-chodni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Demo: czujniki w chłodni
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Demo: czujniki w chłodni">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#przygotowanie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Przygotowanie
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bramka-wysya-odczyty" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bramka wysyła odczyty
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#strumien-ze-zroda-plikowego" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Strumień ze źródła plikowego
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wersja-naiwna-okna-w-trybie-complete" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wersja naiwna: okna w trybie complete
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#druga-fala-spoznialski-i-duplikat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Druga fala: spóźnialski i duplikat
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wersja-porzadna-watermark-deduplikacja-wymiar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wersja porządna: watermark, deduplikacja, wymiar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trzecia-fala-bardzo-spozniony-odczyt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trzecia fala: bardzo spóźniony odczyt
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#co-jest-w-checkpoincie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Co jest w checkpoincie
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sciagawka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ściągawka
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zadanie-6-klikniecia-w-sklepie-internetowym-6-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zadanie 6 — Kliknięcia w sklepie internetowym (6 pkt)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Zadanie 6 — Kliknięcia w sklepie internetowym (6 pkt)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#twoje-dane" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Twoje dane
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#czesc-1-okna-i-checkpoint-ok-20-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 1 — okna i checkpoint (ok. 20 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#czesc-2-watermark-duplikaty-i-wymiar-ok-25-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 2 — watermark, duplikaty i wymiar (ok. 25 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wskazowki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wskazówki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#punktacja-6-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Punktacja (6 pkt)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uczenie głębokie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Uczenie głębokie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Archiwum
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Archiwum
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jakość aplikacji
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Jakość aplikacji
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie stron internetowych 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie stron internetowych 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/projekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projekt końcowy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie wysokopoziomowe
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie wysokopoziomowe
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie zaawansowane
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie zaawansowane
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python dla Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python dla Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/projekt_zaliczeniowy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Praca projektowa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="zajecia-6">Zajęcia 6<a class="headerlink" href="#zajecia-6" title="Permanent link">#</a></h1>
+<h2 id="przetwarzanie-strumieniowe-dane-ktore-sie-nie-koncza">Przetwarzanie strumieniowe — dane, które się nie kończą<a class="headerlink" href="#przetwarzanie-strumieniowe-dane-ktore-sie-nie-koncza" title="Permanent link">#</a></h2>
+<p>Do tej pory dane przychodziły w paczkach: plik raz dziennie, pipeline w nocy,
+raport rano. Na zajęciach 5 w kodzie Auto Loadera pojawiły się jednak słowa
+<code>readStream</code> i <code>writeStream</code> i obiecałem, że do nich wrócimy. Dziś zajmiemy się
+danymi, które płyną bez przerwy: kliknięciami w sklepie internetowym, odczytami
+czujników, płatnościami kartą. Nikt nie chce czekać do rana, żeby się dowiedzieć,
+że w chłodni od godziny jest +12°C. Strumień ma też własne kłopoty: zdarzenia
+przychodzą spóźnione, nie po kolei i czasem dwa razy. Dziś nauczymy się sobie
+z nimi radzić.</p>
+<p>Po dzisiejszych zajęciach będziesz w stanie:</p>
+<ul>
+<li>wyjaśnić różnicę między przetwarzaniem <strong>wsadowym</strong> a <strong>strumieniowym</strong>
+  i powiedzieć, kiedy które się opłaca,</li>
+<li>opisać model <strong>Apache Kafka</strong>: topic, partycja, offset, grupa konsumentów,</li>
+<li>napisać zapytanie <strong>Structured Streaming</strong>: źródło, transformacje, ujście,
+  checkpoint, trigger i tryb wyjścia,</li>
+<li>odróżnić <strong>czas zdarzenia</strong> od <strong>czasu przetwarzania</strong> i liczyć agregaty
+  w <strong>oknach czasowych</strong>,</li>
+<li>obsłużyć spóźnione i zduplikowane zdarzenia <strong>watermarkiem</strong>
+  i <code>dropDuplicates</code>,</li>
+<li>wzbogacić strumień złączeniem ze <strong>statyczną tabelą wymiaru</strong>.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Przykłady z zajęć w Databricksie</p>
+<p>Cały kod z demo jest też w gotowym notatniku. Databricks nie ma przycisku
+„Open in…” takiego jak Colab, ale import notatnika zajmuje kilka sekund:</p>
+<ol>
+<li>W lewym menu <strong>Workspace</strong> → <strong>Home</strong> (Twój folder).</li>
+<li>Prawy przycisk na folderze albo menu <strong>⋮</strong> w prawym górnym rogu →
+   <strong>Import</strong>.</li>
+<li>
+<p>Wybierz <strong>URL</strong> i wklej adres:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>https://raw.githubusercontent.com/kubzal/wsb-merito/main/notebooks/semestr_zimowy_2026_27/systemy_big_data/zajecia_6.ipynb
+</span></code></pre></div>
+</li>
+<li>
+<p><strong>Import</strong>, otwórz notatnik i <strong>Connect → Serverless</strong>.</p>
+</li>
+</ol>
+<p>Notatnik możesz też
+<a href="https://github.com/kubzal/wsb-merito/blob/main/notebooks/semestr_zimowy_2026_27/systemy_big_data/zajecia_6.ipynb">obejrzeć na GitHubie</a>,
+pobrać (<em>Download raw file</em>) i przeciągnąć do okna importu (opcja <strong>File</strong>).</p>
+</div>
+<hr />
+<h2 id="plan-na-dzis">Plan na dziś<a class="headerlink" href="#plan-na-dzis" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Blok</th>
+<th>Czas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Batch a strumień</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Skąd biorą się strumienie: Kafka</td>
+<td>7 min</td>
+</tr>
+<tr>
+<td>Structured Streaming</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>Czas zdarzenia, okna i watermarki</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Demo: czujniki w chłodni</td>
+<td>12 min</td>
+</tr>
+<tr>
+<td><strong>Zadanie 6</strong></td>
+<td><strong>45 min</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="batch-a-strumien">Batch a strumień<a class="headerlink" href="#batch-a-strumien" title="Permanent link">#</a></h2>
+<h3 id="dwa-sposoby-patrzenia-na-dane">Dwa sposoby patrzenia na dane<a class="headerlink" href="#dwa-sposoby-patrzenia-na-dane" title="Permanent link">#</a></h3>
+<p><strong>Przetwarzanie wsadowe</strong> (<em>batch</em>) znasz z poprzednich zajęć: masz skończony
+zbiór danych — plik, tabelę, partycję z wczoraj — uruchamiasz obliczenia,
+dostajesz wynik i koniec. <strong>Przetwarzanie strumieniowe</strong> (<em>stream processing</em>)
+zakłada, że danych przybywa cały czas i nigdy nie będzie „wszystkich”. Wynik nie
+jest liczony raz, tylko aktualizowany w miarę, jak przychodzą nowe zdarzenia.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Wsadowe</th>
+<th>Strumieniowe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dane</td>
+<td>skończone</td>
+<td>nieograniczone (<em>unbounded</em>), płyną bez końca</td>
+</tr>
+<tr>
+<td>Kiedy liczysz</td>
+<td>według harmonogramu, np. co noc</td>
+<td>na bieżąco, co kilka sekund lub minut</td>
+</tr>
+<tr>
+<td>Opóźnienie wyniku (<em>latency</em>)</td>
+<td>godziny</td>
+<td>sekundy, minuty</td>
+</tr>
+<tr>
+<td>Wynik</td>
+<td>ostateczny</td>
+<td>ciągle aktualizowany</td>
+</tr>
+<tr>
+<td>Typowe użycie</td>
+<td>raporty, rozliczenia, trenowanie modeli</td>
+<td>wykrywanie oszustw, monitoring, alarmy, rekomendacje „na żywo”</td>
+</tr>
+</tbody>
+</table>
+<p>Strumień opłaca się wtedy, gdy wartość informacji szybko spada. Podejrzaną
+płatność kartą trzeba zablokować w sekundę, a nie jutro rano. Alarm z chłodni
+po dobie jest wart tyle, co zepsuty jogurt. Rekomendację „klienci, którzy
+oglądali ten produkt, kupili też…” trzeba pokazać, zanim klient zamknie kartę.
+Za to dzienny raport sprzedaży spokojnie policzysz w nocy. Strumień byłby tu
+droższy (coś musi działać cały czas) i trudniejszy w utrzymaniu.</p>
+<div class="admonition note">
+<p class="admonition-title">Granica jest płynna</p>
+<p>Auto Loader z zajęć 5 to strumień uruchamiany raz dziennie, a strumień, który
+co minutę przetwarza porcję danych, to w praktyce bardzo częsty batch.
+Dawniej firmy budowały dwie osobne ścieżki: wsadową (dokładną) i strumieniową
+(szybką), z tą samą logiką napisaną dwa razy — to tak zwana <strong>architektura
+Lambda</strong>. Dziś częściej wybiera się <strong>architekturę Kappa</strong>: wszystko jest
+strumieniem, a żeby przeliczyć historię, odtwarza się strumień od początku.
+Structured Streaming, który dziś poznasz, idzie w tę stronę — ten sam kod
+działa na danych wsadowych i na strumieniu.</p>
+</div>
+<hr />
+<h2 id="skad-biora-sie-strumienie-kafka">Skąd biorą się strumienie: Kafka<a class="headerlink" href="#skad-biora-sie-strumienie-kafka" title="Permanent link">#</a></h2>
+<h3 id="broker-wiadomosci">Broker wiadomości<a class="headerlink" href="#broker-wiadomosci" title="Permanent link">#</a></h3>
+<p>Zdarzenia z tysięcy telefonów, kas i czujników trzeba gdzieś zebrać, zanim
+ktokolwiek je przetworzy. Prosto do bazy danych? Baza nie wytrzyma szczytu
+w Black Friday, a gdy padnie, zdarzenia przepadną. Dlatego pomiędzy tymi, którzy
+zdarzenia wysyłają, a tymi, którzy je czytają, stawia się <strong>broker wiadomości</strong> —
+wielki, odporny na awarie bufor. Standardem jest <strong>Apache Kafka</strong>, stworzona
+w 2011 roku w LinkedInie do zbierania kliknięć użytkowników.</p>
+<pre class="mermaid"><code>flowchart LR
+    P1["Aplikacja mobilna"] --&gt; T
+    P2["Sklep WWW"] --&gt; T
+    subgraph T["Topic: klikniecia"]
+        direction TB
+        T0["Partycja 0: 0 | 1 | 2 | 3 | 4 | …"]
+        T1["Partycja 1: 0 | 1 | 2 | …"]
+        T2["Partycja 2: 0 | 1 | 2 | 3 | …"]
+    end
+    T --&gt; G1["Grupa konsumentów&lt;br/&gt;spark-raporty"]
+    T --&gt; G2["Grupa konsumentów&lt;br/&gt;wykrywanie-oszustw"]</code></pre>
+<table>
+<thead>
+<tr>
+<th>Pojęcie</th>
+<th>Co to jest</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>producent</strong> (<em>producer</em>)</td>
+<td>system, który wysyła zdarzenia, np. aplikacja sklepu</td>
+</tr>
+<tr>
+<td><strong>topic</strong></td>
+<td>nazwany strumień zdarzeń jednego rodzaju, np. <code>klikniecia</code> — coś jak tabela</td>
+</tr>
+<tr>
+<td><strong>partycja</strong></td>
+<td>topic jest podzielony na partycje: niezależne logi, do których tylko się dopisuje. Kolejność zdarzeń jest gwarantowana <strong>tylko w obrębie partycji</strong>. Zdarzenia z tym samym kluczem (np. id użytkownika) trafiają zawsze do tej samej partycji</td>
+</tr>
+<tr>
+<td><strong>offset</strong></td>
+<td>numer kolejny wiadomości w partycji. Konsument pamięta, do którego offsetu już doczytał</td>
+</tr>
+<tr>
+<td><strong>konsument</strong> i <strong>grupa konsumentów</strong> (<em>consumer group</em>)</td>
+<td>konsumenci z jednej grupy dzielą się partycjami — każdą partycję czyta jeden członek grupy. Tak skaluje się czytanie. Różne grupy czytają ten sam topic niezależnie, każda ze swoimi offsetami</td>
+</tr>
+<tr>
+<td><strong>retencja</strong></td>
+<td>Kafka nie kasuje wiadomości po przeczytaniu, tylko po czasie (np. po 7 dniach). Można więc „przewinąć” i przeczytać wszystko jeszcze raz</td>
+</tr>
+</tbody>
+</table>
+<p>Partycje w Kafce to ten sam pomysł co partycje w Sparku z zajęć 2: równoległość.
+Topic z 12 partycjami może czytać naraz 12 konsumentów. Spark czyta Kafkę tak:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">klikniecia</span> <span class="o">=</span> <span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">readStream</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="s2">"kafka"</span><span class="p">)</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    <span class="o">.</span><span class="n">option</span><span class="p">(</span><span class="s2">"kafka.bootstrap.servers"</span><span class="p">,</span> <span class="s2">"broker1:9092"</span><span class="p">)</span>    <span class="c1"># adres brokera</span>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="o">.</span><span class="n">option</span><span class="p">(</span><span class="s2">"subscribe"</span><span class="p">,</span> <span class="s2">"klikniecia"</span><span class="p">)</span>                    <span class="c1"># topic</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="o">.</span><span class="n">option</span><span class="p">(</span><span class="s2">"startingOffsets"</span><span class="p">,</span> <span class="s2">"earliest"</span><span class="p">)</span>                <span class="c1"># od najstarszej zachowanej wiadomości</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="o">.</span><span class="n">load</span><span class="p">()</span>                                               <span class="c1"># kolumny: key, value, topic, partition, offset, timestamp</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">from_json</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"value"</span><span class="p">)</span><span class="o">.</span><span class="n">cast</span><span class="p">(</span><span class="s2">"string"</span><span class="p">),</span> <span class="n">SCHEMAT</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"z"</span><span class="p">))</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="s2">"z.*"</span><span class="p">))</span>                                       <span class="c1"># treść wiadomości (JSON) → kolumny</span>
+</span></code></pre></div>
+<p>Offsety, do których Spark doczytał, lądują w checkpoincie. To ta sama idea co
+lista przeczytanych plików w Auto Loaderze. Kafkę można też kupić jako usługę:
+Confluent Cloud, Amazon MSK, a jej odpowiedniki w chmurach to Amazon Kinesis,
+Google Pub/Sub i Azure Event Hubs. <strong>Redpanda</strong> to zgodna z Kafką, lżejsza
+implementacja.</p>
+<div class="admonition info">
+<p class="admonition-title">U nas zamiast Kafki — pliki w wolumenie</p>
+<p>Free Edition nie ma Kafki, a strumień na compute serverless działa tylko
+w trybie <code>availableNow</code>. Dlatego Kafkę udajemy: „producent” zapisuje
+zdarzenia do plików JSON w wolumenie, a Spark czyta katalog jako strumień.
+Plik odpowiada porcji wiadomości, katalog — topicowi, a lista przeczytanych
+plików w checkpoincie — offsetom. Reszta kodu, czyli okna, watermarki
+i joiny, wygląda tak samo bez względu na źródło. Jeśli masz Dockera, w domu
+postawisz Redpandę jednym poleceniem i podłączysz do niej lokalnego Sparka.</p>
+</div>
+<hr />
+<h2 id="structured-streaming">Structured Streaming<a class="headerlink" href="#structured-streaming" title="Permanent link">#</a></h2>
+<h3 id="strumien-jako-tabela-bez-konca">Strumień jako tabela bez końca<a class="headerlink" href="#strumien-jako-tabela-bez-konca" title="Permanent link">#</a></h3>
+<p>Pomysł <strong>Structured Streaming</strong> jest prosty: strumień to tabela, do której ciągle
+dopisywane są nowe wiersze. Zapytanie piszesz tak samo jak na zwykłym DataFrame —
+<code>filter</code>, <code>groupBy</code>, <code>join</code> — a Spark sam zamienia je na obliczenia
+<strong>przyrostowe</strong>: gdy przychodzi nowa porcja danych, aktualizuje wynik, zamiast
+liczyć wszystko od początku.</p>
+<pre class="mermaid"><code>flowchart LR
+    Z["Źródło&lt;br/&gt;pliki, Kafka,&lt;br/&gt;tabela Delta"] --&gt; Q["Zapytanie&lt;br/&gt;filter, groupBy,&lt;br/&gt;window, join"]
+    Q --&gt; U["Ujście (sink)&lt;br/&gt;tabela Delta,&lt;br/&gt;Kafka"]
+    Q &lt;--&gt; C[("Checkpoint&lt;br/&gt;offsety i stan")]</code></pre>
+<p>Szkielet każdego zapytania strumieniowego:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">readStream</span>                             <span class="c1"># 1. źródło: jak spark.read, tylko strumieniowo</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    <span class="o">.</span><span class="n">schema</span><span class="p">(</span><span class="n">SCHEMAT</span><span class="p">)</span>                          <span class="c1">#    schemat podajesz z góry</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>    <span class="o">.</span><span class="n">json</span><span class="p">(</span><span class="s2">"/Volumes/workspace/zajecia6/demo/zdarzenia"</span><span class="p">)</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"akcja"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"zakup"</span><span class="p">)</span>        <span class="c1"># 2. transformacje: zwykłe DataFrame API</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="o">.</span><span class="n">writeStream</span>                              <span class="c1"># 3. ujście</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="o">.</span><span class="n">outputMode</span><span class="p">(</span><span class="s2">"append"</span><span class="p">)</span>                     <span class="c1">#    co wysyłać do ujścia</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="o">.</span><span class="n">option</span><span class="p">(</span><span class="s2">"checkpointLocation"</span><span class="p">,</span> <span class="n">CHECKPOINT</span><span class="p">)</span> <span class="c1">#    gdzie zapamiętać postęp</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="o">.</span><span class="n">trigger</span><span class="p">(</span><span class="n">availableNow</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>               <span class="c1">#    kiedy liczyć</span>
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="o">.</span><span class="n">toTable</span><span class="p">(</span><span class="s2">"workspace.zajecia6.zakupy"</span><span class="p">))</span>
+</span></code></pre></div>
+<p>Dlaczego schemat z góry? Zwykłe <code>spark.read.json</code> przegląda dane i zgaduje typy
+kolumn. Strumień nie ma czego przeglądać — danych jeszcze nie ma. Auto Loader
+radzi sobie z tym, zapisując schemat wykryty z pierwszych plików
+w <code>schemaLocation</code>. Zwykłe źródło plikowe wymaga schematu podanego wprost.</p>
+<p>Ze strumieniowym DataFrame nie zrobisz też <code>count()</code> ani <code>show()</code> — Spark
+odpowie błędem, że zapytanie ze źródłem strumieniowym trzeba uruchomić przez
+<code>writeStream</code>. Tabela bez końca nie ma przecież liczby wierszy.</p>
+<h3 id="mikropartie-i-triggery">Mikropartie i triggery<a class="headerlink" href="#mikropartie-i-triggery" title="Permanent link">#</a></h3>
+<p>Spark przetwarza strumień w <strong>mikropartiach</strong> (<em>micro-batches</em>): sprawdza, co
+nowego przyszło do źródła, przetwarza tę porcję jak mały batch i zapisuje wynik.
+O tym, kiedy to robi, decyduje <strong>trigger</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Trigger</th>
+<th>Co robi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>brak (domyślny)</td>
+<td>kolejna mikropartia zaraz po zakończeniu poprzedniej; strumień działa bez końca</td>
+</tr>
+<tr>
+<td><code>.trigger(processingTime="1 minute")</code></td>
+<td>mikropartia co minutę; strumień działa bez końca</td>
+</tr>
+<tr>
+<td><code>.trigger(availableNow=True)</code></td>
+<td>przetwarza wszystko, co jest w źródle, w jednej lub kilku mikropartiach — i kończy</td>
+</tr>
+<tr>
+<td><code>.trigger(continuous="1 second")</code></td>
+<td>tryb ciągły bez mikropartii, opóźnienia rzędu milisekund; eksperymentalny, obsługuje mało operacji</td>
+</tr>
+</tbody>
+</table>
+<p>Strumień działający bez końca to klaster włączony całą dobę, a za to się płaci.
+<code>availableNow</code> w jobie uruchamianym np. co 15 minut daje wynik „prawie na
+bieżąco” za ułamek ceny. Na Free Edition to jedyny dostępny tryb. Checkpoint
+sprawia, że kolejne uruchomienie zaczyna dokładnie tam, gdzie skończyło
+poprzednie.</p>
+<div class="admonition info">
+<p class="admonition-title">Dokładnie raz</p>
+<p>Co, jeśli job padnie w połowie mikropartii? Po restarcie Spark sprawdzi
+w checkpoincie, której mikropartii nie dokończył, i przetworzy ją jeszcze raz.
+Tabela Delta zapisuje każdą mikropartię jako jedną transakcję i pamięta, które
+już zapisała. Dzięki temu każde zdarzenie trafi do wyniku <strong>dokładnie raz</strong>
+(<em>exactly-once</em>), nawet po awarii. Pod warunkiem że źródło umie oddać dane
+jeszcze raz — pliki i Kafka umieją.</p>
+</div>
+<h3 id="bez-stanu-i-ze-stanem">Bez stanu i ze stanem<a class="headerlink" href="#bez-stanu-i-ze-stanem" title="Permanent link">#</a></h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Bezstanowe (<em>stateless</em>)</th>
+<th>Stanowe (<em>stateful</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Przykłady</td>
+<td><code>select</code>, <code>filter</code>, <code>withColumn</code>, join ze statyczną tabelą</td>
+<td><code>groupBy</code> z agregacją, <code>dropDuplicates</code>, join dwóch strumieni</td>
+</tr>
+<tr>
+<td>Co pamięta między mikropartiami</td>
+<td>nic — każdy wiersz przetwarza niezależnie</td>
+<td><strong>stan</strong>: bieżące sumy w oknach, widziane już identyfikatory</td>
+</tr>
+<tr>
+<td>Gdzie jest stan</td>
+<td>—</td>
+<td>w checkpoincie, w katalogu <code>state/</code></td>
+</tr>
+</tbody>
+</table>
+<p>Stan to sedno przetwarzania przyrostowego. <code>groupBy(…).count()</code> po stu
+mikropartiach nie czyta jeszcze raz wszystkich danych, tylko pamięta bieżące
+liczniki i dolicza do nich nowe wiersze. Kłopot w tym, że stan rośnie. Wrócimy do
+tego przy watermarkach.</p>
+<h3 id="tryby-wyjscia">Tryby wyjścia<a class="headerlink" href="#tryby-wyjscia" title="Permanent link">#</a></h3>
+<p>Agregacja w strumieniu ciągle się zmienia. Co w takim razie zapisać do ujścia po
+każdej mikropartii? Decyduje o tym <strong>tryb wyjścia</strong> (<em>output mode</em>):</p>
+<table>
+<thead>
+<tr>
+<th>Tryb</th>
+<th>Co trafia do ujścia po każdej mikropartii</th>
+<th>Kiedy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>append</code></td>
+<td>tylko nowe wiersze, które już się nie zmienią</td>
+<td>bez agregacji; agregacja w oknach z watermarkiem</td>
+</tr>
+<tr>
+<td><code>complete</code></td>
+<td>cały wynik od nowa</td>
+<td>agregacje z małym wynikiem, np. kilkaset okien</td>
+</tr>
+<tr>
+<td><code>update</code></td>
+<td>tylko wiersze zmienione w tej mikropartii</td>
+<td>agregacje, gdy ujście umie aktualizować wiersze — w Delcie przez <code>foreachBatch</code> i <code>MERGE</code></td>
+</tr>
+</tbody>
+</table>
+<p>Tabela Delta jako ujście przyjmuje wprost <code>append</code> i <code>complete</code>.</p>
+<div class="admonition danger">
+<p class="admonition-title">Checkpoint jest jeszcze ważniejszy niż przy Auto Loaderze</p>
+<p>Zasady z zajęć 5 obowiązują dalej: jedna tabela — jeden checkpoint, a gdy
+zaczynasz od nowa, usuwasz <strong>oba</strong>. Dochodzi jedna nowa: w checkpoincie
+siedzi teraz <strong>stan</strong>, czyli liczniki w oknach. Jeśli zmienisz agregację
+(inne okno, inna kolumna w <code>groupBy</code>) i uruchomisz ją ze starym
+checkpointem, dostaniesz błąd albo bzdury. Zmieniasz logikę — zaczynasz od
+nowego checkpointu i pustej tabeli.</p>
+</div>
+<hr />
+<h2 id="czas-zdarzenia-okna-i-watermarki">Czas zdarzenia, okna i watermarki<a class="headerlink" href="#czas-zdarzenia-okna-i-watermarki" title="Permanent link">#</a></h2>
+<h3 id="czas-zdarzenia-a-czas-przetwarzania">Czas zdarzenia a czas przetwarzania<a class="headerlink" href="#czas-zdarzenia-a-czas-przetwarzania" title="Permanent link">#</a></h3>
+<p>Każde zdarzenie ma dwa czasy:</p>
+<ul>
+<li><strong>czas zdarzenia</strong> (<em>event time</em>) — kiedy coś naprawdę się stało; jest zapisany
+  w danych, u nas w kolumnie <code>czas</code>,</li>
+<li><strong>czas przetwarzania</strong> (<em>processing time</em>) — kiedy zdarzenie dotarło do Sparka.</li>
+</ul>
+<p>Zwykle dzieli je kilka sekund. Ale klient przegląda sklep w metrze: telefon traci
+zasięg, a kliknięcia z 10:03 docierają o 10:21, gdy wyjedzie na powierzchnię.
+Czujnik w mroźni gubi Wi-Fi. Kafka ma przestój, a potem wysyła wszystko naraz.</p>
+<table>
+<thead>
+<tr>
+<th>Zdarzenie</th>
+<th>Czas zdarzenia</th>
+<th>Dotarło</th>
+<th>Opóźnienie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>kliknięcie A</td>
+<td>10:01:12</td>
+<td>10:01:13</td>
+<td>1 s</td>
+</tr>
+<tr>
+<td>kliknięcie B</td>
+<td>10:03:40</td>
+<td>10:21:05</td>
+<td>ponad 17 minut (metro)</td>
+</tr>
+<tr>
+<td>kliknięcie C</td>
+<td>10:04:55</td>
+<td>10:05:01</td>
+<td>6 s</td>
+</tr>
+</tbody>
+</table>
+<p>Kliknięcie C dotarło przed B, choć B zdarzyło się wcześniej. Kolejność dotarcia
+to nie kolejność zdarzeń. Wnioski liczymy zawsze według <strong>czasu zdarzenia</strong>:
+sprzedaż z 10:03 to sprzedaż z 10:03, nawet jeśli wiemy o niej dopiero od 10:21.</p>
+<h3 id="okna-czasowe">Okna czasowe<a class="headerlink" href="#okna-czasowe" title="Permanent link">#</a></h3>
+<p>Agregacje w strumieniu liczy się w <strong>oknach</strong> (<em>windows</em>) według czasu zdarzenia,
+na przykład „ile kliknięć w każdych 5 minutach”. Spark ma trzy rodzaje okien:</p>
+<table>
+<thead>
+<tr>
+<th>Okno</th>
+<th>Kod</th>
+<th>Jak działa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>stałe (<em>tumbling</em>)</td>
+<td><code>F.window("czas", "5 minutes")</code></td>
+<td>10:00–10:05, 10:05–10:10, … Każde zdarzenie trafia do jednego okna</td>
+</tr>
+<tr>
+<td>przesuwne (<em>sliding</em>)</td>
+<td><code>F.window("czas", "10 minutes", "5 minutes")</code></td>
+<td>okna 10-minutowe co 5 minut: 10:00–10:10, 10:05–10:15, … Zdarzenie trafia do dwóch okien</td>
+</tr>
+<tr>
+<td>sesyjne (<em>session</em>)</td>
+<td><code>F.session_window("czas", "15 minutes")</code></td>
+<td>okno trwa, dopóki przerwy między zdarzeniami są krótsze niż 15 minut — „wizyta” użytkownika</td>
+</tr>
+</tbody>
+</table>
+<p><code>F.window</code> zwraca strukturę z polami <code>start</code> i <code>end</code> (początek należy do okna,
+koniec już nie). Grupujesz po niej jak po zwykłej kolumnie:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">zdarzenia</span><span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">window</span><span class="p">(</span><span class="s2">"czas"</span><span class="p">,</span> <span class="s2">"5 minutes"</span><span class="p">))</span><span class="o">.</span><span class="n">count</span><span class="p">()</span>
+</span></code></pre></div>
+<p>Okna działają też na zwykłym, wsadowym DataFrame. To wygodny sposób, żeby szybko
+sprawdzić wynik strumienia.</p>
+<h3 id="spoznione-zdarzenia-i-stan-bez-konca">Spóźnione zdarzenia i stan bez końca<a class="headerlink" href="#spoznione-zdarzenia-i-stan-bez-konca" title="Permanent link">#</a></h3>
+<p>Okna rodzą dwa problemy:</p>
+<ol>
+<li><strong>Kiedy okno jest gotowe?</strong> Okno 10:00–10:05 może dostać zdarzenie jeszcze
+   o 10:21 (metro). Jeśli zawsze czekamy na spóźnialskich, okna nigdy nie da się
+   zamknąć i uznać wyniku za ostateczny.</li>
+<li><strong>Stan rośnie bez końca.</strong> Skoro każde okno może jeszcze coś dostać, Spark musi
+   trzymać w stanie liczniki <strong>wszystkich</strong> okien od początku świata. Po miesiącu
+   to dziesiątki tysięcy okien, a po roku — setki tysięcy. To samo
+   z <code>dropDuplicates(["id"])</code> na strumieniu: żeby odrzucić duplikat, trzeba
+   pamiętać <strong>każde</strong> id, jakie kiedykolwiek przyszło.</li>
+</ol>
+<h3 id="watermark">Watermark<a class="headerlink" href="#watermark" title="Permanent link">#</a></h3>
+<p><strong>Watermark</strong> to umowa: „zdarzenia spóźnione o więcej niż X nas nie
+interesują”.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">zdarzenia</span><span class="o">.</span><span class="n">withWatermark</span><span class="p">(</span><span class="s2">"czas"</span><span class="p">,</span> <span class="s2">"10 minutes"</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Spark śledzi największy czas zdarzenia, jaki do tej pory widział. Watermark to ten
+czas minus 10 minut. Po każdej mikropartii:</p>
+<ul>
+<li>zdarzenie z czasem nie późniejszym niż watermark jest <strong>za późne</strong> i zostaje
+  odrzucone,</li>
+<li>okno, które kończy się przed watermarkiem, jest <strong>zamknięte</strong>: już nic do niego
+  nie dojdzie. W trybie <code>append</code> trafia wtedy do ujścia, a jego stan jest
+  usuwany,</li>
+<li><code>dropDuplicates</code> zapomina identyfikatory z czasem sprzed watermarku.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Po mikropartii</th>
+<th>Największy widziany czas</th>
+<th>Watermark</th>
+<th>Zamknięte okna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>10:08</td>
+<td>09:58</td>
+<td>żadne</td>
+</tr>
+<tr>
+<td>2</td>
+<td>10:18</td>
+<td>10:08</td>
+<td>10:00–10:05</td>
+</tr>
+<tr>
+<td>3</td>
+<td>10:28</td>
+<td>10:18</td>
+<td>10:05–10:10, 10:10–10:15</td>
+</tr>
+</tbody>
+</table>
+<p>Watermark przesuwa się <strong>między</strong> mikropartiami: w bieżącej mikropartii obowiązuje
+watermark wyliczony po poprzedniej. Spark gwarantuje, że nie odrzuci zdarzenia
+spóźnionego o mniej niż X. Bardziej spóźnione zdarzenie może się jeszcze
+„załapać”, jeśli trafi do tej samej mikropartii co nowsze dane, ale nie ma co na
+to liczyć.</p>
+<p>Jak dobrać X? To zawsze kompromis:</p>
+<table>
+<thead>
+<tr>
+<th>Mały watermark (np. 1 min)</th>
+<th>Duży watermark (np. 2 h)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wynik szybko i mały stan</td>
+<td>prawie wszystkie spóźnione zdarzenia wliczone</td>
+</tr>
+<tr>
+<td>więcej spóźnionych zdarzeń odrzuconych</td>
+<td>wynik dopiero po dwóch godzinach, duży stan</td>
+</tr>
+</tbody>
+</table>
+<p>Dobiera się go do danych: jeśli 99% zdarzeń dociera w ciągu 5 minut, watermark
+10 minut odrzuci mniej niż 1% z nich.</p>
+<div class="admonition warning">
+<p class="admonition-title">Watermark nie działa w trybie <code>complete</code></p>
+<p>W trybie <code>complete</code> Spark za każdym razem wypisuje cały wynik, więc musi
+pamiętać wszystkie okna. Watermark niczego wtedy nie zamyka ani nie usuwa
+ze stanu — działa tylko w trybach <code>append</code> i <code>update</code>.</p>
+</div>
+<h3 id="duplikaty-w-strumieniu">Duplikaty w strumieniu<a class="headerlink" href="#duplikaty-w-strumieniu" title="Permanent link">#</a></h3>
+<p>Producent, który nie dostał potwierdzenia, wysyła zdarzenie jeszcze raz. Lepiej
+dwa razy niż wcale — taka gwarancja nazywa się <em>at-least-once</em>. Duplikaty usuwa
+się więc w strumieniu:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">(</span><span class="n">zdarzenia</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>    <span class="o">.</span><span class="n">withWatermark</span><span class="p">(</span><span class="s2">"czas"</span><span class="p">,</span> <span class="s2">"10 minutes"</span><span class="p">)</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>    <span class="o">.</span><span class="n">dropDuplicates</span><span class="p">([</span><span class="s2">"id"</span><span class="p">,</span> <span class="s2">"czas"</span><span class="p">]))</span>          <span class="c1"># czas w kluczu → Spark może zapominać stare id</span>
+</span></code></pre></div>
+<p>Kolumna z watermarkiem w kluczu deduplikacji pozwala Sparkowi usuwać ze stanu
+identyfikatory sprzed watermarku. Bez niej stan rośnie w nieskończoność. Jeśli
+kopie mogą mieć różny czas (np. czas wysłania zamiast czasu zdarzenia), od Sparka
+3.5 jest <code>dropDuplicatesWithinWatermark(["id"])</code>.</p>
+<h3 id="strumien-i-tabela-wymiaru">Strumień i tabela wymiaru<a class="headerlink" href="#strumien-i-tabela-wymiaru" title="Permanent link">#</a></h3>
+<p>Zdarzenia zwykle niosą same identyfikatory: id produktu, id czujnika. Nazwy,
+kategorie, ceny i progi leżą w tabelach wymiarów, jak w modelu gwiazdy
+z zajęć 3. Join strumienia ze statyczną tabelą wygląda jak zwykły join:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">produkty</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">table</span><span class="p">(</span><span class="s2">"workspace.zajecia6.produkty"</span><span class="p">)</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="n">zdarzenia</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">produkty</span><span class="p">,</span> <span class="s2">"id_produktu"</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Taki join jest bezstanowy: każda mikropartia jest łączona z tabelą wymiaru
+osobno. Jeśli wymiar jest tabelą Delta, każda mikropartia widzi jego <strong>najnowszą
+wersję</strong>. Zmiana ceny działa więc od następnej mikropartii, bez restartu
+strumienia. Okien już zapisanych to jednak nie przelicza.</p>
+<p>Można też łączyć dwa strumienie, na przykład wyświetlenia reklamy z kliknięciami
+w nią. Taki join jest stanowy, wymaga watermarków po obu stronach i warunku na
+czas, więc dziś go pominiemy.</p>
+<hr />
+<h2 id="demo-czujniki-w-chodni">Demo: czujniki w chłodni<a class="headerlink" href="#demo-czujniki-w-chodni" title="Permanent link">#</a></h2>
+<p>Sklep z zajęć 4 i 5 ma magazyn z chłodnią (nabiał) i mroźnią (lody). Dwa czujniki,
+<code>C1</code> i <code>M1</code>, co 2 minuty mierzą temperaturę. Odczyty zbiera bramka IoT, która co
+10 minut wrzuca do wolumenu plik z tym, co do niej dotarło. Zbudujemy alarm:
+średnia temperatura w każdym 5-minutowym oknie, porównana z normą. Najpierw
+naiwnie, potem porządnie. Pracujemy w schemacie <code>workspace.zajecia6</code>.</p>
+<h3 id="przygotowanie">Przygotowanie<a class="headerlink" href="#przygotowanie" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">json</span><span class="o">,</span><span class="w"> </span><span class="nn">os</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.sql</span><span class="w"> </span><span class="kn">import</span> <span class="n">functions</span> <span class="k">as</span> <span class="n">F</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="n">spark</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"CREATE SCHEMA IF NOT EXISTS workspace.zajecia6"</span><span class="p">)</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="n">spark</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"CREATE VOLUME IF NOT EXISTS workspace.zajecia6.demo"</span><span class="p">)</span>
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="n">WEJSCIE</span>     <span class="o">=</span> <span class="s2">"/Volumes/workspace/zajecia6/demo/odczyty"</span>        <span class="c1"># tu bramka wrzuca pliki</span>
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="n">CHECKPOINTY</span> <span class="o">=</span> <span class="s2">"/Volumes/workspace/zajecia6/demo/_checkpointy"</span>   <span class="c1"># tu strumienie notują postęp i stan</span>
+</span></code></pre></div>
+<p>Żeby demo dało się powtórzyć od zera, usuwamy tabele, pliki i checkpointy
+z poprzedniego uruchomienia:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"czujniki"</span><span class="p">,</span> <span class="s2">"okna_naiwne"</span><span class="p">,</span> <span class="s2">"okna_czujnikow"</span><span class="p">]:</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>    <span class="n">spark</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="sa">f</span><span class="s2">"DROP TABLE IF EXISTS workspace.zajecia6.</span><span class="si">{</span><span class="n">t</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="n">dbutils</span><span class="o">.</span><span class="n">fs</span><span class="o">.</span><span class="n">rm</span><span class="p">(</span><span class="n">WEJSCIE</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="n">dbutils</span><span class="o">.</span><span class="n">fs</span><span class="o">.</span><span class="n">rm</span><span class="p">(</span><span class="n">CHECKPOINTY</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Tabela wymiaru z normami — zwykła, statyczna tabela Delta:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="n">spark</span><span class="o">.</span><span class="n">createDataFrame</span><span class="p">([</span>
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>    <span class="p">(</span><span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"chłodnia — nabiał"</span><span class="p">,</span>  <span class="mf">6.0</span><span class="p">),</span>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>    <span class="p">(</span><span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"mroźnia — lody"</span><span class="p">,</span>   <span class="o">-</span><span class="mf">15.0</span><span class="p">),</span>
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="p">],</span> <span class="s2">"czujnik STRING, miejsce STRING, temp_max DOUBLE"</span><span class="p">)</span><span class="o">.</span><span class="n">write</span><span class="o">.</span><span class="n">saveAsTable</span><span class="p">(</span><span class="s2">"workspace.zajecia6.czujniki"</span><span class="p">)</span>
+</span></code></pre></div>
+<h3 id="bramka-wysya-odczyty">Bramka wysyła odczyty<a class="headerlink" href="#bramka-wysya-odczyty" title="Permanent link">#</a></h3>
+<p>Każdy odczyt to <code>(id, czujnik, godzina, temperatura)</code>. Funkcja zapisuje jedną
+„falę” odczytów jako plik JSON Lines:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">bramka_wysyla</span><span class="p">(</span><span class="n">fala</span><span class="p">,</span> <span class="n">odczyty</span><span class="p">):</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">    </span><span class="sd">"""Udaje bramkę IoT: zapisuje do wolumenu plik z odczytami, które dotarły w tej fali."""</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>    <span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="n">WEJSCIE</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">WEJSCIE</span><span class="si">}</span><span class="s2">/fala_</span><span class="si">{</span><span class="n">fala</span><span class="si">}</span><span class="s2">.json"</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>        <span class="k">for</span> <span class="n">id_</span><span class="p">,</span> <span class="n">czujnik</span><span class="p">,</span> <span class="n">godzina</span><span class="p">,</span> <span class="n">temp</span> <span class="ow">in</span> <span class="n">odczyty</span><span class="p">:</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">({</span><span class="s2">"id"</span><span class="p">:</span> <span class="n">id_</span><span class="p">,</span> <span class="s2">"czujnik"</span><span class="p">:</span> <span class="n">czujnik</span><span class="p">,</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>                                <span class="s2">"czas"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"2026-12-19 </span><span class="si">{</span><span class="n">godzina</span><span class="si">}</span><span class="s2">:00"</span><span class="p">,</span> <span class="s2">"temp"</span><span class="p">:</span> <span class="n">temp</span><span class="p">})</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Pierwsza fala przychodzi o 10:10. Czujnik w mroźni ma słabe Wi-Fi: jego odczyty
+z 10:02 (id 4) i 10:06 (id 8) nie dotarły.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="n">bramka_wysyla</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">[</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>    <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:00"</span><span class="p">,</span> <span class="mf">4.1</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span>  <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:00"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.2</span><span class="p">),</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>    <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:02"</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">),</span>
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>    <span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:04"</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">),</span> <span class="p">(</span><span class="mi">6</span><span class="p">,</span>  <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:04"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.1</span><span class="p">),</span>
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a>    <span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:06"</span><span class="p">,</span> <span class="mf">4.4</span><span class="p">),</span>
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>    <span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:08"</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">),</span> <span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:08"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.3</span><span class="p">),</span>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="p">])</span>
+</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="nb">print</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">WEJSCIE</span><span class="si">}</span><span class="s2">/fala_1.json"</span><span class="p">)</span><span class="o">.</span><span class="n">readline</span><span class="p">())</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>{"id": 1, "czujnik": "C1", "czas": "2026-12-19 10:00:00", "temp": 4.1}
+</span></code></pre></div>
+<h3 id="strumien-ze-zroda-plikowego">Strumień ze źródła plikowego<a class="headerlink" href="#strumien-ze-zroda-plikowego" title="Permanent link">#</a></h3>
+<p>Katalog czytamy jako strumień. Schemat podajemy z góry, a kolumna <code>czas</code> od razu
+dostaje typ <code>TIMESTAMP</code>:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="n">SCHEMAT</span> <span class="o">=</span> <span class="s2">"id BIGINT, czujnik STRING, czas TIMESTAMP, temp DOUBLE"</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="n">odczyty</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">readStream</span><span class="o">.</span><span class="n">schema</span><span class="p">(</span><span class="n">SCHEMAT</span><span class="p">)</span><span class="o">.</span><span class="n">json</span><span class="p">(</span><span class="n">WEJSCIE</span><span class="p">)</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">odczyty</span><span class="o">.</span><span class="n">isStreaming</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>True
+</span></code></pre></div>
+<p>Przyda się funkcja, która po każdym przebiegu powie, ile było mikropartii, ile
+wierszy przeczytano i ile odrzucił watermark. <code>recentProgress</code> to lista raportów
+z ostatnich mikropartii:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">podsumuj</span><span class="p">(</span><span class="n">q</span><span class="p">):</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="w">    </span><span class="sd">"""Raport z przebiegu strumienia: mikropartie, przeczytane wiersze, odrzucone przez watermark."""</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>    <span class="n">przeczytane</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="s2">"numInputRows"</span><span class="p">]</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">q</span><span class="o">.</span><span class="n">recentProgress</span><span class="p">)</span>
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>    <span class="n">odrzucone</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="s2">"numRowsDroppedByWatermark"</span><span class="p">]</span>
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a>                    <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">q</span><span class="o">.</span><span class="n">recentProgress</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">p</span><span class="p">[</span><span class="s2">"stateOperators"</span><span class="p">])</span>
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mikropartii: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">q</span><span class="o">.</span><span class="n">recentProgress</span><span class="p">)</span><span class="si">}</span><span class="s2">, przeczytane wiersze: </span><span class="si">{</span><span class="n">przeczytane</span><span class="si">}</span><span class="s2">, "</span>
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a>          <span class="sa">f</span><span class="s2">"odrzucone przez watermark: </span><span class="si">{</span><span class="n">odrzucone</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span></code></pre></div>
+<h3 id="wersja-naiwna-okna-w-trybie-complete">Wersja naiwna: okna w trybie <code>complete</code><a class="headerlink" href="#wersja-naiwna-okna-w-trybie-complete" title="Permanent link">#</a></h3>
+<p>Średnia i liczba odczytów w 5-minutowych oknach, dla każdego czujnika. Tryb
+<code>complete</code> za każdym razem zapisuje do tabeli cały wynik:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="k">def</span><span class="w"> </span><span class="nf">licz_naiwnie</span><span class="p">():</span>
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>    <span class="n">q</span> <span class="o">=</span> <span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">readStream</span><span class="o">.</span><span class="n">schema</span><span class="p">(</span><span class="n">SCHEMAT</span><span class="p">)</span><span class="o">.</span><span class="n">json</span><span class="p">(</span><span class="n">WEJSCIE</span><span class="p">)</span>
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>        <span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">window</span><span class="p">(</span><span class="s2">"czas"</span><span class="p">,</span> <span class="s2">"5 minutes"</span><span class="p">),</span> <span class="s2">"czujnik"</span><span class="p">)</span>
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>        <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">"*"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"odczytow"</span><span class="p">),</span>
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>             <span class="n">F</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">avg</span><span class="p">(</span><span class="s2">"temp"</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"srednia"</span><span class="p">))</span>
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>        <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"window.start"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"od"</span><span class="p">),</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"window.end"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"do"</span><span class="p">),</span>
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>                <span class="s2">"czujnik"</span><span class="p">,</span> <span class="s2">"odczytow"</span><span class="p">,</span> <span class="s2">"srednia"</span><span class="p">)</span>
+</span><span id="__span-16-8"><a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a>        <span class="o">.</span><span class="n">writeStream</span>
+</span><span id="__span-16-9"><a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a>        <span class="o">.</span><span class="n">outputMode</span><span class="p">(</span><span class="s2">"complete"</span><span class="p">)</span>                                   <span class="c1"># cały wynik za każdym razem</span>
+</span><span id="__span-16-10"><a id="__codelineno-16-10" name="__codelineno-16-10" href="#__codelineno-16-10"></a>        <span class="o">.</span><span class="n">option</span><span class="p">(</span><span class="s2">"checkpointLocation"</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">CHECKPOINTY</span><span class="si">}</span><span class="s2">/okna_naiwne"</span><span class="p">)</span>
+</span><span id="__span-16-11"><a id="__codelineno-16-11" name="__codelineno-16-11" href="#__codelineno-16-11"></a>        <span class="o">.</span><span class="n">trigger</span><span class="p">(</span><span class="n">availableNow</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>                               <span class="c1"># przetwórz, co jest, i zakończ</span>
+</span><span id="__span-16-12"><a id="__codelineno-16-12" name="__codelineno-16-12" href="#__codelineno-16-12"></a>        <span class="o">.</span><span class="n">toTable</span><span class="p">(</span><span class="s2">"workspace.zajecia6.okna_naiwne"</span><span class="p">))</span>
+</span><span id="__span-16-13"><a id="__codelineno-16-13" name="__codelineno-16-13" href="#__codelineno-16-13"></a>    <span class="n">q</span><span class="o">.</span><span class="n">awaitTermination</span><span class="p">()</span>                                          <span class="c1"># poczekaj na koniec przebiegu</span>
+</span><span id="__span-16-14"><a id="__codelineno-16-14" name="__codelineno-16-14" href="#__codelineno-16-14"></a>    <span class="k">return</span> <span class="n">q</span>
+</span><span id="__span-16-15"><a id="__codelineno-16-15" name="__codelineno-16-15" href="#__codelineno-16-15"></a>
+</span><span id="__span-16-16"><a id="__codelineno-16-16" name="__codelineno-16-16" href="#__codelineno-16-16"></a><span class="n">q</span> <span class="o">=</span> <span class="n">licz_naiwnie</span><span class="p">()</span>
+</span><span id="__span-16-17"><a id="__codelineno-16-17" name="__codelineno-16-17" href="#__codelineno-16-17"></a><span class="n">podsumuj</span><span class="p">(</span><span class="n">q</span><span class="p">)</span>
+</span><span id="__span-16-18"><a id="__codelineno-16-18" name="__codelineno-16-18" href="#__codelineno-16-18"></a><span class="n">display</span><span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">table</span><span class="p">(</span><span class="s2">"workspace.zajecia6.okna_naiwne"</span><span class="p">)</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="s2">"od"</span><span class="p">,</span> <span class="s2">"czujnik"</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>mikropartii: 1, przeczytane wiersze: 8, odrzucone przez watermark: 0
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>+-------------------+-------------------+-------+--------+-------+
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>|                 od|                 do|czujnik|odczytow|srednia|
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>+-------------------+-------------------+-------+--------+-------+
+</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|     C1|       3|    4.2|
+</span><span id="__span-17-6"><a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|     M1|       2| -18.15|
+</span><span id="__span-17-7"><a id="__codelineno-17-7" name="__codelineno-17-7" href="#__codelineno-17-7"></a>|2026-12-19 10:05:00|2026-12-19 10:10:00|     C1|       2|   4.35|
+</span><span id="__span-17-8"><a id="__codelineno-17-8" name="__codelineno-17-8" href="#__codelineno-17-8"></a>|2026-12-19 10:05:00|2026-12-19 10:10:00|     M1|       1|  -18.3|
+</span><span id="__span-17-9"><a id="__codelineno-17-9" name="__codelineno-17-9" href="#__codelineno-17-9"></a>+-------------------+-------------------+-------+--------+-------+
+</span></code></pre></div>
+<h3 id="druga-fala-spoznialski-i-duplikat">Druga fala: spóźnialski i duplikat<a class="headerlink" href="#druga-fala-spoznialski-i-duplikat" title="Permanent link">#</a></h3>
+<p>O 10:20 przychodzi druga fala. Ktoś zostawił otwarte drzwi chłodni, więc o 10:10
+temperatura skacze. Mroźnia odzyskała Wi-Fi i dosłała zaległy odczyt z 10:06
+(id 8). Bramka nie dostała potwierdzenia za odczyt 9 i wysłała go drugi raz.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="n">bramka_wysyla</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">[</span>
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>    <span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:10"</span><span class="p">,</span> <span class="mf">6.8</span><span class="p">),</span> <span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:10"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.0</span><span class="p">),</span>
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>    <span class="p">(</span><span class="mi">13</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:12"</span><span class="p">,</span> <span class="mf">7.9</span><span class="p">),</span> <span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:12"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.2</span><span class="p">),</span>
+</span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a>    <span class="p">(</span><span class="mi">15</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:14"</span><span class="p">,</span> <span class="mf">7.1</span><span class="p">),</span> <span class="p">(</span><span class="mi">16</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:14"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.1</span><span class="p">),</span>
+</span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a>    <span class="p">(</span><span class="mi">17</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:16"</span><span class="p">,</span> <span class="mf">5.2</span><span class="p">),</span> <span class="p">(</span><span class="mi">18</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:16"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.4</span><span class="p">),</span>
+</span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a>    <span class="p">(</span><span class="mi">19</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:18"</span><span class="p">,</span> <span class="mf">4.6</span><span class="p">),</span> <span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:18"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.2</span><span class="p">),</span>
+</span><span id="__span-18-7"><a id="__codelineno-18-7" name="__codelineno-18-7" href="#__codelineno-18-7"></a>    <span class="p">(</span><span class="mi">8</span><span class="p">,</span>  <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:06"</span><span class="p">,</span> <span class="o">-</span><span class="mf">17.9</span><span class="p">),</span>     <span class="c1"># spóźniony o kilkanaście minut</span>
+</span><span id="__span-18-8"><a id="__codelineno-18-8" name="__codelineno-18-8" href="#__codelineno-18-8"></a>    <span class="p">(</span><span class="mi">9</span><span class="p">,</span>  <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:08"</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">),</span>       <span class="c1"># duplikat z fali 1</span>
+</span><span id="__span-18-9"><a id="__codelineno-18-9" name="__codelineno-18-9" href="#__codelineno-18-9"></a><span class="p">])</span>
+</span><span id="__span-18-10"><a id="__codelineno-18-10" name="__codelineno-18-10" href="#__codelineno-18-10"></a>
+</span><span id="__span-18-11"><a id="__codelineno-18-11" name="__codelineno-18-11" href="#__codelineno-18-11"></a><span class="n">q</span> <span class="o">=</span> <span class="n">licz_naiwnie</span><span class="p">()</span>
+</span><span id="__span-18-12"><a id="__codelineno-18-12" name="__codelineno-18-12" href="#__codelineno-18-12"></a><span class="n">podsumuj</span><span class="p">(</span><span class="n">q</span><span class="p">)</span>
+</span><span id="__span-18-13"><a id="__codelineno-18-13" name="__codelineno-18-13" href="#__codelineno-18-13"></a><span class="n">display</span><span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">table</span><span class="p">(</span><span class="s2">"workspace.zajecia6.okna_naiwne"</span><span class="p">)</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="s2">"od"</span><span class="p">,</span> <span class="s2">"czujnik"</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>mikropartii: 1, przeczytane wiersze: 12, odrzucone przez watermark: 0
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>+-------------------+-------------------+-------+--------+-------+
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>|                 od|                 do|czujnik|odczytow|srednia|
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>+-------------------+-------------------+-------+--------+-------+
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|     C1|       3|    4.2|
+</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|     M1|       2| -18.15|
+</span><span id="__span-19-7"><a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a>|2026-12-19 10:05:00|2026-12-19 10:10:00|     C1|       3|   4.33|
+</span><span id="__span-19-8"><a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>|2026-12-19 10:05:00|2026-12-19 10:10:00|     M1|       2|  -18.1|
+</span><span id="__span-19-9"><a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a>|2026-12-19 10:10:00|2026-12-19 10:15:00|     C1|       3|   7.27|
+</span><span id="__span-19-10"><a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a>|2026-12-19 10:10:00|2026-12-19 10:15:00|     M1|       3|  -18.1|
+</span><span id="__span-19-11"><a id="__codelineno-19-11" name="__codelineno-19-11" href="#__codelineno-19-11"></a>|2026-12-19 10:15:00|2026-12-19 10:20:00|     C1|       2|    4.9|
+</span><span id="__span-19-12"><a id="__codelineno-19-12" name="__codelineno-19-12" href="#__codelineno-19-12"></a>|2026-12-19 10:15:00|2026-12-19 10:20:00|     M1|       2|  -18.3|
+</span><span id="__span-19-13"><a id="__codelineno-19-13" name="__codelineno-19-13" href="#__codelineno-19-13"></a>+-------------------+-------------------+-------+--------+-------+
+</span></code></pre></div>
+<p>Trzy rzeczy warte uwagi:</p>
+<ul>
+<li>strumień przeczytał <strong>tylko 12 nowych wierszy</strong>, a tabela ma sumy z obu fal.
+  Liczniki z fali 1 Spark trzymał w stanie, w checkpoincie,</li>
+<li>okno M1 10:05–10:10 zmieniło się z 1 na 2 odczyty, choć dotyczy przeszłości.
+  Spóźniony odczyt trafił do okna według <strong>czasu zdarzenia</strong>,</li>
+<li>okno C1 10:05–10:10 ma 3 odczyty zamiast 2 — <strong>duplikat</strong> został policzony,
+  a średnia przesunęła się z 4.35 na 4.33.</li>
+</ul>
+<p>Dodatkowo nie wiadomo, kiedy któreś okno jest ostateczne, a stan rośnie z każdym
+nowym oknem.</p>
+<h3 id="wersja-porzadna-watermark-deduplikacja-wymiar">Wersja porządna: watermark, deduplikacja, wymiar<a class="headerlink" href="#wersja-porzadna-watermark-deduplikacja-wymiar" title="Permanent link">#</a></h3>
+<p>Teraz to samo porządnie: watermark 10 minut, usunięcie duplikatów, join z tabelą
+<code>czujniki</code> i alarm, gdy średnia przekroczy normę. Tryb <code>append</code> zapisuje tylko
+okna zamknięte:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="n">czujniki</span> <span class="o">=</span> <span class="n">spark</span><span class="o">.</span><span class="n">table</span><span class="p">(</span><span class="s2">"workspace.zajecia6.czujniki"</span><span class="p">)</span>
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a><span class="k">def</span><span class="w"> </span><span class="nf">licz_okna</span><span class="p">():</span>
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>    <span class="n">q</span> <span class="o">=</span> <span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">readStream</span><span class="o">.</span><span class="n">schema</span><span class="p">(</span><span class="n">SCHEMAT</span><span class="p">)</span><span class="o">.</span><span class="n">json</span><span class="p">(</span><span class="n">WEJSCIE</span><span class="p">)</span>
+</span><span id="__span-20-5"><a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>        <span class="o">.</span><span class="n">withWatermark</span><span class="p">(</span><span class="s2">"czas"</span><span class="p">,</span> <span class="s2">"10 minutes"</span><span class="p">)</span>                      <span class="c1"># spóźnione o &gt; 10 min nas nie interesują</span>
+</span><span id="__span-20-6"><a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>        <span class="o">.</span><span class="n">dropDuplicates</span><span class="p">([</span><span class="s2">"id"</span><span class="p">,</span> <span class="s2">"czas"</span><span class="p">])</span>                           <span class="c1"># duplikaty out, stan ograniczony watermarkiem</span>
+</span><span id="__span-20-7"><a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>        <span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">czujniki</span><span class="p">,</span> <span class="s2">"czujnik"</span><span class="p">)</span>                                <span class="c1"># join ze statyczną tabelą wymiaru</span>
+</span><span id="__span-20-8"><a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a>        <span class="o">.</span><span class="n">groupBy</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">window</span><span class="p">(</span><span class="s2">"czas"</span><span class="p">,</span> <span class="s2">"5 minutes"</span><span class="p">),</span> <span class="s2">"czujnik"</span><span class="p">,</span> <span class="s2">"miejsce"</span><span class="p">,</span> <span class="s2">"temp_max"</span><span class="p">)</span>
+</span><span id="__span-20-9"><a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a>        <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">"*"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"odczytow"</span><span class="p">),</span>
+</span><span id="__span-20-10"><a id="__codelineno-20-10" name="__codelineno-20-10" href="#__codelineno-20-10"></a>             <span class="n">F</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">avg</span><span class="p">(</span><span class="s2">"temp"</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"srednia"</span><span class="p">))</span>
+</span><span id="__span-20-11"><a id="__codelineno-20-11" name="__codelineno-20-11" href="#__codelineno-20-11"></a>        <span class="o">.</span><span class="n">select</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"window.start"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"od"</span><span class="p">),</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"window.end"</span><span class="p">)</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"do"</span><span class="p">),</span>
+</span><span id="__span-20-12"><a id="__codelineno-20-12" name="__codelineno-20-12" href="#__codelineno-20-12"></a>                <span class="s2">"miejsce"</span><span class="p">,</span> <span class="s2">"odczytow"</span><span class="p">,</span> <span class="s2">"srednia"</span><span class="p">,</span>
+</span><span id="__span-20-13"><a id="__codelineno-20-13" name="__codelineno-20-13" href="#__codelineno-20-13"></a>                <span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"srednia"</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">F</span><span class="o">.</span><span class="n">col</span><span class="p">(</span><span class="s2">"temp_max"</span><span class="p">))</span><span class="o">.</span><span class="n">alias</span><span class="p">(</span><span class="s2">"alarm"</span><span class="p">))</span>
+</span><span id="__span-20-14"><a id="__codelineno-20-14" name="__codelineno-20-14" href="#__codelineno-20-14"></a>        <span class="o">.</span><span class="n">writeStream</span>
+</span><span id="__span-20-15"><a id="__codelineno-20-15" name="__codelineno-20-15" href="#__codelineno-20-15"></a>        <span class="o">.</span><span class="n">outputMode</span><span class="p">(</span><span class="s2">"append"</span><span class="p">)</span>                                     <span class="c1"># tylko okna zamknięte</span>
+</span><span id="__span-20-16"><a id="__codelineno-20-16" name="__codelineno-20-16" href="#__codelineno-20-16"></a>        <span class="o">.</span><span class="n">option</span><span class="p">(</span><span class="s2">"checkpointLocation"</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">CHECKPOINTY</span><span class="si">}</span><span class="s2">/okna_czujnikow"</span><span class="p">)</span>
+</span><span id="__span-20-17"><a id="__codelineno-20-17" name="__codelineno-20-17" href="#__codelineno-20-17"></a>        <span class="o">.</span><span class="n">trigger</span><span class="p">(</span><span class="n">availableNow</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span><span id="__span-20-18"><a id="__codelineno-20-18" name="__codelineno-20-18" href="#__codelineno-20-18"></a>        <span class="o">.</span><span class="n">toTable</span><span class="p">(</span><span class="s2">"workspace.zajecia6.okna_czujnikow"</span><span class="p">))</span>
+</span><span id="__span-20-19"><a id="__codelineno-20-19" name="__codelineno-20-19" href="#__codelineno-20-19"></a>    <span class="n">q</span><span class="o">.</span><span class="n">awaitTermination</span><span class="p">()</span>
+</span><span id="__span-20-20"><a id="__codelineno-20-20" name="__codelineno-20-20" href="#__codelineno-20-20"></a>    <span class="k">return</span> <span class="n">q</span>
+</span><span id="__span-20-21"><a id="__codelineno-20-21" name="__codelineno-20-21" href="#__codelineno-20-21"></a>
+</span><span id="__span-20-22"><a id="__codelineno-20-22" name="__codelineno-20-22" href="#__codelineno-20-22"></a><span class="n">q</span> <span class="o">=</span> <span class="n">licz_okna</span><span class="p">()</span>
+</span><span id="__span-20-23"><a id="__codelineno-20-23" name="__codelineno-20-23" href="#__codelineno-20-23"></a><span class="n">podsumuj</span><span class="p">(</span><span class="n">q</span><span class="p">)</span>
+</span><span id="__span-20-24"><a id="__codelineno-20-24" name="__codelineno-20-24" href="#__codelineno-20-24"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"watermark:"</span><span class="p">,</span> <span class="n">q</span><span class="o">.</span><span class="n">lastProgress</span><span class="p">[</span><span class="s2">"eventTime"</span><span class="p">][</span><span class="s2">"watermark"</span><span class="p">])</span>
+</span><span id="__span-20-25"><a id="__codelineno-20-25" name="__codelineno-20-25" href="#__codelineno-20-25"></a><span class="n">display</span><span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">table</span><span class="p">(</span><span class="s2">"workspace.zajecia6.okna_czujnikow"</span><span class="p">)</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="s2">"od"</span><span class="p">,</span> <span class="s2">"miejsce"</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>mikropartii: 2, przeczytane wiersze: 20, odrzucone przez watermark: 0
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>watermark: 2026-12-19T10:08:00.000Z
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>+-------------------+-------------------+-----------------+--------+-------+-----+
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>|                 od|                 do|          miejsce|odczytow|srednia|alarm|
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a>+-------------------+-------------------+-----------------+--------+-------+-----+
+</span><span id="__span-21-6"><a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|chłodnia — nabiał|       3|    4.2|false|
+</span><span id="__span-21-7"><a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|   mroźnia — lody|       2| -18.15|false|
+</span><span id="__span-21-8"><a id="__codelineno-21-8" name="__codelineno-21-8" href="#__codelineno-21-8"></a>+-------------------+-------------------+-----------------+--------+-------+-----+
+</span></code></pre></div>
+<p>Nowy strumień ma własny checkpoint, więc przeczytał oba pliki naraz: 20 wierszy.
+Największy czas zdarzenia to 10:18, więc watermark wynosi 10:08. Zamknięte jest
+tylko okno 10:00–10:05 i tylko ono trafiło do tabeli. Okno 10:05–10:10 kończy się
+po watermarku — może jeszcze coś dostać.</p>
+<p>Skąd dwie mikropartie? Druga jest <strong>pusta</strong> (0 wierszy). Spark uruchomił ją po to,
+żeby przesunąć watermark i wypisać okna, które się zamknęły. Bez niej okno
+10:00–10:05 czekałoby na następny przebieg.</p>
+<h3 id="trzecia-fala-bardzo-spozniony-odczyt">Trzecia fala: bardzo spóźniony odczyt<a class="headerlink" href="#trzecia-fala-bardzo-spozniony-odczyt" title="Permanent link">#</a></h3>
+<p>O 10:30 przychodzi trzecia fala, a w niej odczyt z mroźni z 10:02 (id 4) —
+spóźniony o prawie pół godziny. Uruchamiamy oba strumienie:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="n">bramka_wysyla</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="p">[</span>
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>    <span class="p">(</span><span class="mi">21</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:20"</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">),</span> <span class="p">(</span><span class="mi">22</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:20"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.1</span><span class="p">),</span>
+</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>    <span class="p">(</span><span class="mi">23</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:22"</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">),</span> <span class="p">(</span><span class="mi">24</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:22"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.3</span><span class="p">),</span>
+</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>    <span class="p">(</span><span class="mi">25</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:24"</span><span class="p">,</span> <span class="mf">4.1</span><span class="p">),</span> <span class="p">(</span><span class="mi">26</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:24"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.2</span><span class="p">),</span>
+</span><span id="__span-22-5"><a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a>    <span class="p">(</span><span class="mi">27</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:26"</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">),</span> <span class="p">(</span><span class="mi">28</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:26"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.0</span><span class="p">),</span>
+</span><span id="__span-22-6"><a id="__codelineno-22-6" name="__codelineno-22-6" href="#__codelineno-22-6"></a>    <span class="p">(</span><span class="mi">29</span><span class="p">,</span> <span class="s2">"C1"</span><span class="p">,</span> <span class="s2">"10:28"</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">),</span> <span class="p">(</span><span class="mi">30</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:28"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.1</span><span class="p">),</span>
+</span><span id="__span-22-7"><a id="__codelineno-22-7" name="__codelineno-22-7" href="#__codelineno-22-7"></a>    <span class="p">(</span><span class="mi">4</span><span class="p">,</span>  <span class="s2">"M1"</span><span class="p">,</span> <span class="s2">"10:02"</span><span class="p">,</span> <span class="o">-</span><span class="mf">18.0</span><span class="p">),</span>     <span class="c1"># spóźniony o prawie pół godziny</span>
+</span><span id="__span-22-8"><a id="__codelineno-22-8" name="__codelineno-22-8" href="#__codelineno-22-8"></a><span class="p">])</span>
+</span><span id="__span-22-9"><a id="__codelineno-22-9" name="__codelineno-22-9" href="#__codelineno-22-9"></a>
+</span><span id="__span-22-10"><a id="__codelineno-22-10" name="__codelineno-22-10" href="#__codelineno-22-10"></a><span class="n">q</span> <span class="o">=</span> <span class="n">licz_naiwnie</span><span class="p">()</span>
+</span><span id="__span-22-11"><a id="__codelineno-22-11" name="__codelineno-22-11" href="#__codelineno-22-11"></a><span class="n">podsumuj</span><span class="p">(</span><span class="n">q</span><span class="p">)</span>
+</span><span id="__span-22-12"><a id="__codelineno-22-12" name="__codelineno-22-12" href="#__codelineno-22-12"></a><span class="n">q</span> <span class="o">=</span> <span class="n">licz_okna</span><span class="p">()</span>
+</span><span id="__span-22-13"><a id="__codelineno-22-13" name="__codelineno-22-13" href="#__codelineno-22-13"></a><span class="n">podsumuj</span><span class="p">(</span><span class="n">q</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>mikropartii: 1, przeczytane wiersze: 11, odrzucone przez watermark: 0
+</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>mikropartii: 2, przeczytane wiersze: 11, odrzucone przez watermark: 1
+</span></code></pre></div>
+<p>Wersja porządna odrzuciła odczyt z 10:02 — w tej mikropartii obowiązywał
+watermark 10:08. Wersja naiwna przyjęła go i dopisała do okna sprzed pół godziny:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="n">display</span><span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">table</span><span class="p">(</span><span class="s2">"workspace.zajecia6.okna_naiwne"</span><span class="p">)</span>
+</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>        <span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="s2">"od &lt; '2026-12-19 10:15:00'"</span><span class="p">)</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="s2">"od"</span><span class="p">,</span> <span class="s2">"czujnik"</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>+-------------------+-------------------+-------+--------+-------+
+</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a>|                 od|                 do|czujnik|odczytow|srednia|
+</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>+-------------------+-------------------+-------+--------+-------+
+</span><span id="__span-25-4"><a id="__codelineno-25-4" name="__codelineno-25-4" href="#__codelineno-25-4"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|     C1|       3|    4.2|
+</span><span id="__span-25-5"><a id="__codelineno-25-5" name="__codelineno-25-5" href="#__codelineno-25-5"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|     M1|       3|  -18.1|
+</span><span id="__span-25-6"><a id="__codelineno-25-6" name="__codelineno-25-6" href="#__codelineno-25-6"></a>|2026-12-19 10:05:00|2026-12-19 10:10:00|     C1|       3|   4.33|
+</span><span id="__span-25-7"><a id="__codelineno-25-7" name="__codelineno-25-7" href="#__codelineno-25-7"></a>|2026-12-19 10:05:00|2026-12-19 10:10:00|     M1|       2|  -18.1|
+</span><span id="__span-25-8"><a id="__codelineno-25-8" name="__codelineno-25-8" href="#__codelineno-25-8"></a>|2026-12-19 10:10:00|2026-12-19 10:15:00|     C1|       3|   7.27|
+</span><span id="__span-25-9"><a id="__codelineno-25-9" name="__codelineno-25-9" href="#__codelineno-25-9"></a>|2026-12-19 10:10:00|2026-12-19 10:15:00|     M1|       3|  -18.1|
+</span><span id="__span-25-10"><a id="__codelineno-25-10" name="__codelineno-25-10" href="#__codelineno-25-10"></a>+-------------------+-------------------+-------+--------+-------+
+</span></code></pre></div>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="n">display</span><span class="p">(</span><span class="n">spark</span><span class="o">.</span><span class="n">table</span><span class="p">(</span><span class="s2">"workspace.zajecia6.okna_czujnikow"</span><span class="p">)</span><span class="o">.</span><span class="n">orderBy</span><span class="p">(</span><span class="s2">"od"</span><span class="p">,</span> <span class="s2">"miejsce"</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>+-------------------+-------------------+-----------------+--------+-------+-----+
+</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>|                 od|                 do|          miejsce|odczytow|srednia|alarm|
+</span><span id="__span-27-3"><a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a>+-------------------+-------------------+-----------------+--------+-------+-----+
+</span><span id="__span-27-4"><a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|chłodnia — nabiał|       3|    4.2|false|
+</span><span id="__span-27-5"><a id="__codelineno-27-5" name="__codelineno-27-5" href="#__codelineno-27-5"></a>|2026-12-19 10:00:00|2026-12-19 10:05:00|   mroźnia — lody|       2| -18.15|false|
+</span><span id="__span-27-6"><a id="__codelineno-27-6" name="__codelineno-27-6" href="#__codelineno-27-6"></a>|2026-12-19 10:05:00|2026-12-19 10:10:00|chłodnia — nabiał|       2|   4.35|false|
+</span><span id="__span-27-7"><a id="__codelineno-27-7" name="__codelineno-27-7" href="#__codelineno-27-7"></a>|2026-12-19 10:05:00|2026-12-19 10:10:00|   mroźnia — lody|       2|  -18.1|false|
+</span><span id="__span-27-8"><a id="__codelineno-27-8" name="__codelineno-27-8" href="#__codelineno-27-8"></a>|2026-12-19 10:10:00|2026-12-19 10:15:00|chłodnia — nabiał|       3|   7.27| true|
+</span><span id="__span-27-9"><a id="__codelineno-27-9" name="__codelineno-27-9" href="#__codelineno-27-9"></a>|2026-12-19 10:10:00|2026-12-19 10:15:00|   mroźnia — lody|       3|  -18.1|false|
+</span><span id="__span-27-10"><a id="__codelineno-27-10" name="__codelineno-27-10" href="#__codelineno-27-10"></a>+-------------------+-------------------+-----------------+--------+-------+-----+
+</span></code></pre></div>
+<p>Watermark przesunął się na 10:18 i zamknęły się dwa kolejne okna. Chłodnia
+10:05–10:10 ma 2 odczyty, a nie 3 — duplikat odpadł. Mroźnia 10:05–10:10 ma
+spóźniony odczyt z fali 2, bo przyszedł w granicach watermarku. Jest też
+<strong>alarm</strong>: drzwi chłodni otwarte o 10:10. Zwróć uwagę na cenę: alarm za okno
+10:10–10:15 pojawił się dopiero po fali, która przyszła o 10:30. Na tym polega
+kompromis watermarku — w zamian za pewność, że okno jest kompletne, płacimy
+opóźnieniem.</p>
+<h3 id="co-jest-w-checkpoincie">Co jest w checkpoincie<a class="headerlink" href="#co-jest-w-checkpoincie" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="nb">print</span><span class="p">([</span><span class="n">p</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">CHECKPOINTY</span><span class="si">}</span><span class="s2">/okna_czujnikow"</span><span class="p">))</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">p</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"."</span><span class="p">)])</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>['commits', 'metadata', 'offsets', 'sources', 'state']
+</span></code></pre></div>
+<p><code>sources</code> i <code>offsets</code> to odpowiednik offsetów Kafki: które pliki należały do
+której mikropartii. <code>commits</code> to mikropartie zakończone. <code>state</code> to stan:
+liczniki otwartych okien i identyfikatory do deduplikacji. Właśnie dlatego
+checkpointu nie wolno kopiować między zapytaniami ani usuwać bez usunięcia
+tabeli.</p>
+<hr />
+<h2 id="sciagawka">Ściągawka<a class="headerlink" href="#sciagawka" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Chcę…</th>
+<th>Kod</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wczytać katalog plików jako strumień</td>
+<td><code>spark.readStream.schema("id BIGINT, czas TIMESTAMP, …").json(katalog)</code></td>
+</tr>
+<tr>
+<td>sprawdzić, czy DataFrame to strumień</td>
+<td><code>df.isStreaming</code></td>
+</tr>
+<tr>
+<td>okno stałe 5-minutowe</td>
+<td><code>df.groupBy(F.window("czas", "5 minutes"))</code></td>
+</tr>
+<tr>
+<td>okno przesuwne</td>
+<td><code>F.window("czas", "10 minutes", "5 minutes")</code></td>
+</tr>
+<tr>
+<td>początek i koniec okna</td>
+<td><code>F.col("window.start")</code>, <code>F.col("window.end")</code></td>
+</tr>
+<tr>
+<td>ustawić watermark</td>
+<td><code>df.withWatermark("czas", "10 minutes")</code></td>
+</tr>
+<tr>
+<td>usunąć duplikaty w strumieniu</td>
+<td><code>df.withWatermark("czas", "10 minutes").dropDuplicates(["id", "czas"])</code></td>
+</tr>
+<tr>
+<td>join ze statyczną tabelą</td>
+<td><code>df.join(spark.table("workspace.zajecia6.t"), "klucz")</code></td>
+</tr>
+<tr>
+<td>liczyć warunkowo</td>
+<td><code>F.count_if(warunek)</code>, <code>F.sum(F.when(warunek, F.col("x")).otherwise(0))</code></td>
+</tr>
+<tr>
+<td>zapisać strumień do tabeli</td>
+<td><code>.writeStream.outputMode("append").option("checkpointLocation", chk).trigger(availableNow=True).toTable("t")</code></td>
+</tr>
+<tr>
+<td>zapisywać cały wynik za każdym razem</td>
+<td><code>.outputMode("complete")</code></td>
+</tr>
+<tr>
+<td>poczekać na koniec przebiegu</td>
+<td><code>q = ….toTable("t")</code>, potem <code>q.awaitTermination()</code></td>
+</tr>
+<tr>
+<td>ile wierszy przeczytał przebieg</td>
+<td><code>sum(p["numInputRows"] for p in q.recentProgress)</code></td>
+</tr>
+<tr>
+<td>ile wierszy odrzucił watermark</td>
+<td><code>sum(s["numRowsDroppedByWatermark"] for p in q.recentProgress for s in p["stateOperators"])</code></td>
+</tr>
+<tr>
+<td>watermark po przebiegu</td>
+<td><code>q.lastProgress["eventTime"]["watermark"]</code></td>
+</tr>
+<tr>
+<td>tabela w poprzedniej wersji</td>
+<td><code>SELECT * FROM t VERSION AS OF 1</code> (numery wersji: <code>DESCRIBE HISTORY t</code>)</td>
+</tr>
+<tr>
+<td>zacząć strumień od nowa</td>
+<td><code>DROP TABLE IF EXISTS t</code> <strong>i</strong> <code>dbutils.fs.rm(checkpoint, True)</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="zadanie-6-klikniecia-w-sklepie-internetowym-6-pkt">Zadanie 6 — Kliknięcia w sklepie internetowym (6 pkt)<a class="headerlink" href="#zadanie-6-klikniecia-w-sklepie-internetowym-6-pkt" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Czas:</strong> maks. 45 minut</li>
+<li><strong>Środowisko:</strong> Databricks Free Edition (notatnik, compute serverless)</li>
+<li><strong>Oddanie:</strong> notatnik wyeksportowany jako <code>.ipynb</code> na Moodle (<em>File → Export →
+IPython Notebook</em>)</li>
+</ul>
+<p>Zadanie ma dwie części. Rób je po kolei i <strong>pokaż mi wynik każdej części, gdy
+będzie gotowa</strong> — punktacja zależy od tego, ile zrobisz na zajęciach.</p>
+<p>Sklep z kawą i herbatą z poprzednich zajęć ma sklep internetowy. Aplikacja
+wysyła zdarzenia: wyświetlenie produktu, dodanie do koszyka, zakup. Zdarzenia
+trafiają do wolumenu w plikach, po jednym pliku na każdą minutę. Zbudujesz
+„dashboard na żywo”: ruch i sprzedaż w 5-minutowych oknach. Najpierw naiwnie,
+potem porządnie — bo telefony klientów, jak czujnik w mroźni, gubią zasięg,
+a aplikacja czasem wysyła to samo zdarzenie dwa razy.</p>
+<h3 id="twoje-dane">Twoje dane<a class="headerlink" href="#twoje-dane" title="Permanent link">#</a></h3>
+<p>Każdy ma inną godzinę i inny strumień zdarzeń — generator startuje od Twojego
+numeru albumu. Pierwsza komórka notatnika (skopiuj ją w całości):</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">json</span><span class="o">,</span><span class="w"> </span><span class="nn">os</span><span class="o">,</span><span class="w"> </span><span class="nn">random</span>
+</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span>
+</span><span id="__span-30-3"><a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pyspark.sql</span><span class="w"> </span><span class="kn">import</span> <span class="n">functions</span> <span class="k">as</span> <span class="n">F</span>
+</span><span id="__span-30-4"><a id="__codelineno-30-4" name="__codelineno-30-4" href="#__codelineno-30-4"></a>
+</span><span id="__span-30-5"><a id="__codelineno-30-5" name="__codelineno-30-5" href="#__codelineno-30-5"></a><span class="n">NR_ALBUMU</span> <span class="o">=</span> <span class="mi">123456</span>                  <span class="c1"># ← wpisz swój numer albumu</span>
+</span><span id="__span-30-6"><a id="__codelineno-30-6" name="__codelineno-30-6" href="#__codelineno-30-6"></a><span class="n">GODZINA</span>   <span class="o">=</span> <span class="mi">8</span> <span class="o">+</span> <span class="n">NR_ALBUMU</span> <span class="o">%</span> <span class="mi">12</span>      <span class="c1"># godzina, z której są Twoje kliknięcia (8–19)</span>
+</span><span id="__span-30-7"><a id="__codelineno-30-7" name="__codelineno-30-7" href="#__codelineno-30-7"></a>
+</span><span id="__span-30-8"><a id="__codelineno-30-8" name="__codelineno-30-8" href="#__codelineno-30-8"></a><span class="n">spark</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"CREATE SCHEMA IF NOT EXISTS workspace.zajecia6"</span><span class="p">)</span>
+</span><span id="__span-30-9"><a id="__codelineno-30-9" name="__codelineno-30-9" href="#__codelineno-30-9"></a><span class="n">spark</span><span class="o">.</span><span class="n">sql</span><span class="p">(</span><span class="s2">"CREATE VOLUME IF NOT EXISTS workspace.zajecia6.surowe"</span><span class="p">)</span>
+</span><span id="__span-30-10"><a id="__codelineno-30-10" name="__codelineno-30-10" href="#__codelineno-30-10"></a><span class="n">WEJSCIE</span>     <span class="o">=</span> <span class="s2">"/Volumes/workspace/zajecia6/surowe/klikniecia"</span>     <span class="c1"># tu sklep wrzuca pliki ze zdarzeniami</span>
+</span><span id="__span-30-11"><a id="__codelineno-30-11" name="__codelineno-30-11" href="#__codelineno-30-11"></a><span class="n">CHECKPOINTY</span> <span class="o">=</span> <span class="s2">"/Volumes/workspace/zajecia6/surowe/_checkpointy"</span>   <span class="c1"># tu trzymaj checkpointy</span>
+</span><span id="__span-30-12"><a id="__codelineno-30-12" name="__codelineno-30-12" href="#__codelineno-30-12"></a>
+</span><span id="__span-30-13"><a id="__codelineno-30-13" name="__codelineno-30-13" href="#__codelineno-30-13"></a><span class="n">spark</span><span class="o">.</span><span class="n">createDataFrame</span><span class="p">([</span>
+</span><span id="__span-30-14"><a id="__codelineno-30-14" name="__codelineno-30-14" href="#__codelineno-30-14"></a>    <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"Kawa ziarnista 1 kg"</span><span class="p">,</span> <span class="s2">"kawa"</span><span class="p">,</span> <span class="mf">87.99</span><span class="p">),</span>   <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="s2">"Kawa mielona 250 g"</span><span class="p">,</span> <span class="s2">"kawa"</span><span class="p">,</span> <span class="mf">24.99</span><span class="p">),</span>
+</span><span id="__span-30-15"><a id="__codelineno-30-15" name="__codelineno-30-15" href="#__codelineno-30-15"></a>    <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="s2">"Espresso w kapsułkach"</span><span class="p">,</span> <span class="s2">"kawa"</span><span class="p">,</span> <span class="mf">32.50</span><span class="p">),</span> <span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="s2">"Herbata zielona"</span><span class="p">,</span> <span class="s2">"herbata"</span><span class="p">,</span> <span class="mf">19.90</span><span class="p">),</span>
+</span><span id="__span-30-16"><a id="__codelineno-30-16" name="__codelineno-30-16" href="#__codelineno-30-16"></a>    <span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="s2">"Yerba mate"</span><span class="p">,</span> <span class="s2">"herbata"</span><span class="p">,</span> <span class="mf">29.90</span><span class="p">),</span>         <span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="s2">"Matcha"</span><span class="p">,</span> <span class="s2">"herbata"</span><span class="p">,</span> <span class="mf">49.00</span><span class="p">),</span>
+</span><span id="__span-30-17"><a id="__codelineno-30-17" name="__codelineno-30-17" href="#__codelineno-30-17"></a>    <span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="s2">"Czekolada gorzka"</span><span class="p">,</span> <span class="s2">"słodycze"</span><span class="p">,</span> <span class="mf">7.99</span><span class="p">),</span>   <span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="s2">"Kakao"</span><span class="p">,</span> <span class="s2">"słodycze"</span><span class="p">,</span> <span class="mf">15.49</span><span class="p">),</span>
+</span><span id="__span-30-18"><a id="__codelineno-30-18" name="__codelineno-30-18" href="#__codelineno-30-18"></a>    <span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="s2">"Pierniki"</span><span class="p">,</span> <span class="s2">"słodycze"</span><span class="p">,</span> <span class="mf">12.99</span><span class="p">),</span>          <span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="s2">"Młynek ręczny"</span><span class="p">,</span> <span class="s2">"akcesoria"</span><span class="p">,</span> <span class="mf">129.00</span><span class="p">),</span>
+</span><span id="__span-30-19"><a id="__codelineno-30-19" name="__codelineno-30-19" href="#__codelineno-30-19"></a>    <span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="s2">"Kubek termiczny"</span><span class="p">,</span> <span class="s2">"akcesoria"</span><span class="p">,</span> <span class="mf">59.90</span><span class="p">),</span> <span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="s2">"Zaparzacz"</span><span class="p">,</span> <span class="s2">"akcesoria"</span><span class="p">,</span> <span class="mf">34.90</span><span class="p">),</span>
+</span><span id="__span-30-20"><a id="__codelineno-30-20" name="__codelineno-30-20" href="#__codelineno-30-20"></a><span class="p">],</span> <span class="s2">"id_produktu INT, nazwa STRING, kategoria STRING, cena DOUBLE"</span>
+</span><span id="__span-30-21"><a id="__codelineno-30-21" name="__codelineno-30-21" href="#__codelineno-30-21"></a><span class="p">)</span><span class="o">.</span><span class="n">write</span><span class="o">.</span><span class="n">mode</span><span class="p">(</span><span class="s2">"overwrite"</span><span class="p">)</span><span class="o">.</span><span class="n">saveAsTable</span><span class="p">(</span><span class="s2">"workspace.zajecia6.produkty"</span><span class="p">)</span>
+</span><span id="__span-30-22"><a id="__codelineno-30-22" name="__codelineno-30-22" href="#__codelineno-30-22"></a>
+</span><span id="__span-30-23"><a id="__codelineno-30-23" name="__codelineno-30-23" href="#__codelineno-30-23"></a><span class="k">def</span><span class="w"> </span><span class="nf">_zdarzenia</span><span class="p">():</span>
+</span><span id="__span-30-24"><a id="__codelineno-30-24" name="__codelineno-30-24" href="#__codelineno-30-24"></a>    <span class="n">los</span><span class="p">,</span> <span class="n">start</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">NR_ALBUMU</span><span class="p">),</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">19</span><span class="p">,</span> <span class="n">GODZINA</span><span class="p">)</span>
+</span><span id="__span-30-25"><a id="__codelineno-30-25" name="__codelineno-30-25" href="#__codelineno-30-25"></a>    <span class="n">wynik</span> <span class="o">=</span> <span class="p">[]</span>
+</span><span id="__span-30-26"><a id="__codelineno-30-26" name="__codelineno-30-26" href="#__codelineno-30-26"></a>    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1501</span><span class="p">):</span>
+</span><span id="__span-30-27"><a id="__codelineno-30-27" name="__codelineno-30-27" href="#__codelineno-30-27"></a>        <span class="n">czas</span> <span class="o">=</span> <span class="n">start</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">seconds</span><span class="o">=</span><span class="n">los</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">3600</span><span class="p">))</span>
+</span><span id="__span-30-28"><a id="__codelineno-30-28" name="__codelineno-30-28" href="#__codelineno-30-28"></a>        <span class="n">r</span> <span class="o">=</span> <span class="n">los</span><span class="o">.</span><span class="n">random</span><span class="p">()</span>
+</span><span id="__span-30-29"><a id="__codelineno-30-29" name="__codelineno-30-29" href="#__codelineno-30-29"></a>        <span class="n">opoznienie</span> <span class="o">=</span> <span class="p">(</span><span class="n">los</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">60</span><span class="p">)</span> <span class="k">if</span> <span class="n">r</span> <span class="o">&lt;</span> <span class="mf">0.90</span> <span class="k">else</span>
+</span><span id="__span-30-30"><a id="__codelineno-30-30" name="__codelineno-30-30" href="#__codelineno-30-30"></a>                      <span class="n">los</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">120</span><span class="p">,</span> <span class="mi">480</span><span class="p">)</span> <span class="k">if</span> <span class="n">r</span> <span class="o">&lt;</span> <span class="mf">0.97</span> <span class="k">else</span> <span class="n">los</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">900</span><span class="p">,</span> <span class="mi">2400</span><span class="p">))</span>
+</span><span id="__span-30-31"><a id="__codelineno-30-31" name="__codelineno-30-31" href="#__codelineno-30-31"></a>        <span class="n">zd</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"id_zdarzenia"</span><span class="p">:</span> <span class="n">NR_ALBUMU</span> <span class="o">*</span> <span class="mi">10000</span> <span class="o">+</span> <span class="n">i</span><span class="p">,</span> <span class="s2">"czas"</span><span class="p">:</span> <span class="n">czas</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(</span><span class="s2">" "</span><span class="p">),</span>
+</span><span id="__span-30-32"><a id="__codelineno-30-32" name="__codelineno-30-32" href="#__codelineno-30-32"></a>              <span class="s2">"id_uzytkownika"</span><span class="p">:</span> <span class="n">los</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">301</span><span class="p">),</span> <span class="s2">"id_produktu"</span><span class="p">:</span> <span class="n">los</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">13</span><span class="p">),</span>
+</span><span id="__span-30-33"><a id="__codelineno-30-33" name="__codelineno-30-33" href="#__codelineno-30-33"></a>              <span class="s2">"akcja"</span><span class="p">:</span> <span class="n">los</span><span class="o">.</span><span class="n">choices</span><span class="p">([</span><span class="s2">"wyswietlenie"</span><span class="p">,</span> <span class="s2">"koszyk"</span><span class="p">,</span> <span class="s2">"zakup"</span><span class="p">],</span> <span class="p">[</span><span class="mi">80</span><span class="p">,</span> <span class="mi">14</span><span class="p">,</span> <span class="mi">6</span><span class="p">])[</span><span class="mi">0</span><span class="p">]}</span>
+</span><span id="__span-30-34"><a id="__codelineno-30-34" name="__codelineno-30-34" href="#__codelineno-30-34"></a>        <span class="n">wynik</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">czas</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">seconds</span><span class="o">=</span><span class="n">opoznienie</span><span class="p">),</span> <span class="n">zd</span><span class="p">))</span>
+</span><span id="__span-30-35"><a id="__codelineno-30-35" name="__codelineno-30-35" href="#__codelineno-30-35"></a>        <span class="k">if</span> <span class="n">los</span><span class="o">.</span><span class="n">random</span><span class="p">()</span> <span class="o">&lt;</span> <span class="mf">0.04</span><span class="p">:</span>     <span class="c1"># aplikacja nie dostała potwierdzenia i wysłała zdarzenie jeszcze raz</span>
+</span><span id="__span-30-36"><a id="__codelineno-30-36" name="__codelineno-30-36" href="#__codelineno-30-36"></a>            <span class="n">wynik</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">czas</span> <span class="o">+</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">seconds</span><span class="o">=</span><span class="n">opoznienie</span> <span class="o">+</span> <span class="n">los</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">60</span><span class="p">,</span> <span class="mi">360</span><span class="p">)),</span> <span class="n">zd</span><span class="p">))</span>
+</span><span id="__span-30-37"><a id="__codelineno-30-37" name="__codelineno-30-37" href="#__codelineno-30-37"></a>    <span class="k">return</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">wynik</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="s2">"id_zdarzenia"</span><span class="p">]))</span>
+</span><span id="__span-30-38"><a id="__codelineno-30-38" name="__codelineno-30-38" href="#__codelineno-30-38"></a>
+</span><span id="__span-30-39"><a id="__codelineno-30-39" name="__codelineno-30-39" href="#__codelineno-30-39"></a><span class="k">def</span><span class="w"> </span><span class="nf">paczka</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+</span><span id="__span-30-40"><a id="__codelineno-30-40" name="__codelineno-30-40" href="#__codelineno-30-40"></a><span class="w">    </span><span class="sd">"""Sklep wrzuca do WEJSCIE paczkę n (1, 2 albo 3): jeden plik na każdą minutę, w której dotarły zdarzenia."""</span>
+</span><span id="__span-30-41"><a id="__codelineno-30-41" name="__codelineno-30-41" href="#__codelineno-30-41"></a>    <span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="n">WEJSCIE</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span><span id="__span-30-42"><a id="__codelineno-30-42" name="__codelineno-30-42" href="#__codelineno-30-42"></a>    <span class="n">od</span><span class="p">,</span> <span class="n">do</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">:</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">25</span><span class="p">),</span> <span class="mi">2</span><span class="p">:</span> <span class="p">(</span><span class="mi">25</span><span class="p">,</span> <span class="mi">45</span><span class="p">),</span> <span class="mi">3</span><span class="p">:</span> <span class="p">(</span><span class="mi">45</span><span class="p">,</span> <span class="mi">999</span><span class="p">)}[</span><span class="n">n</span><span class="p">]</span>
+</span><span id="__span-30-43"><a id="__codelineno-30-43" name="__codelineno-30-43" href="#__codelineno-30-43"></a>    <span class="n">pliki</span> <span class="o">=</span> <span class="p">{}</span>
+</span><span id="__span-30-44"><a id="__codelineno-30-44" name="__codelineno-30-44" href="#__codelineno-30-44"></a>    <span class="k">for</span> <span class="n">dotarlo</span><span class="p">,</span> <span class="n">zd</span> <span class="ow">in</span> <span class="n">_zdarzenia</span><span class="p">():</span>
+</span><span id="__span-30-45"><a id="__codelineno-30-45" name="__codelineno-30-45" href="#__codelineno-30-45"></a>        <span class="n">minuta</span> <span class="o">=</span> <span class="nb">int</span><span class="p">((</span><span class="n">dotarlo</span> <span class="o">-</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">19</span><span class="p">,</span> <span class="n">GODZINA</span><span class="p">))</span><span class="o">.</span><span class="n">total_seconds</span><span class="p">()</span> <span class="o">//</span> <span class="mi">60</span><span class="p">)</span>
+</span><span id="__span-30-46"><a id="__codelineno-30-46" name="__codelineno-30-46" href="#__codelineno-30-46"></a>        <span class="k">if</span> <span class="n">od</span> <span class="o">&lt;=</span> <span class="n">minuta</span> <span class="o">&lt;</span> <span class="n">do</span><span class="p">:</span>
+</span><span id="__span-30-47"><a id="__codelineno-30-47" name="__codelineno-30-47" href="#__codelineno-30-47"></a>            <span class="n">pliki</span><span class="o">.</span><span class="n">setdefault</span><span class="p">(</span><span class="n">dotarlo</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s2">"%H-%M"</span><span class="p">),</span> <span class="p">[])</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">zd</span><span class="p">)</span>
+</span><span id="__span-30-48"><a id="__codelineno-30-48" name="__codelineno-30-48" href="#__codelineno-30-48"></a>    <span class="k">for</span> <span class="n">nazwa</span><span class="p">,</span> <span class="n">zd</span> <span class="ow">in</span> <span class="n">pliki</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+</span><span id="__span-30-49"><a id="__codelineno-30-49" name="__codelineno-30-49" href="#__codelineno-30-49"></a>        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">WEJSCIE</span><span class="si">}</span><span class="s2">/klikniecia_</span><span class="si">{</span><span class="n">nazwa</span><span class="si">}</span><span class="s2">.json"</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+</span><span id="__span-30-50"><a id="__codelineno-30-50" name="__codelineno-30-50" href="#__codelineno-30-50"></a>            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">z</span><span class="p">,</span> <span class="n">ensure_ascii</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span> <span class="k">for</span> <span class="n">z</span> <span class="ow">in</span> <span class="n">zd</span><span class="p">))</span>
+</span><span id="__span-30-51"><a id="__codelineno-30-51" name="__codelineno-30-51" href="#__codelineno-30-51"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Paczka </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">pliki</span><span class="p">)</span><span class="si">}</span><span class="s2"> plików, </span><span class="si">{</span><span class="nb">sum</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">z</span><span class="p">)</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">z</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="n">pliki</span><span class="o">.</span><span class="n">values</span><span class="p">())</span><span class="si">}</span><span class="s2"> zdarzeń"</span><span class="p">)</span>
+</span><span id="__span-30-52"><a id="__codelineno-30-52" name="__codelineno-30-52" href="#__codelineno-30-52"></a>
+</span><span id="__span-30-53"><a id="__codelineno-30-53" name="__codelineno-30-53" href="#__codelineno-30-53"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Twoje kliknięcia: 2026-12-19, godz. </span><span class="si">{</span><span class="n">GODZINA</span><span class="si">}</span><span class="s2">:00–</span><span class="si">{</span><span class="n">GODZINA</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">:00"</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Funkcja <code>paczka(n)</code> udaje aplikację sklepu: wrzuca do wolumenu pliki
+<code>klikniecia_GG-MM.json</code> z polami <code>id_zdarzenia</code>, <code>czas</code> (czas zdarzenia),
+<code>id_uzytkownika</code>, <code>id_produktu</code> i <code>akcja</code> (<code>wyswietlenie</code>, <code>koszyk</code> albo
+<code>zakup</code>). Paczka 1 to zdarzenia, które dotarły w pierwszych 25 minutach Twojej
+godziny, paczka 2 — w kolejnych 20 minutach, a paczka 3 — cała reszta. Kodu
+generatora nie musisz rozumieć. Wywołuj paczki dopiero wtedy, gdy każe Ci treść
+zadania, każdą <strong>tylko raz</strong> i <strong>po kolei</strong>.</p>
+<p>Komórka tworzy też tabelę wymiaru <code>workspace.zajecia6.produkty</code>. Swoje tabele
+zapisujesz w tym samym schemacie: <code>okna_naiwne</code> i <code>okna_kategorie</code>. Rozwiązania
+z cudzym numerem albumu nie zaliczam.</p>
+<h3 id="czesc-1-okna-i-checkpoint-ok-20-min">Część 1 — okna i checkpoint (ok. 20 min)<a class="headerlink" href="#czesc-1-okna-i-checkpoint-ok-20-min" title="Permanent link">#</a></h3>
+<ol>
+<li><strong>Pierwsza paczka.</strong> Uruchom <code>paczka(1)</code>. Wczytaj katalog <code>WEJSCIE</code> jako
+   strumień ze schematem podanym z góry. Dla każdego 5-minutowego okna czasu
+   zdarzenia policz liczbę zdarzeń (<code>zdarzen</code>) i liczbę zakupów (<code>zakupow</code>).
+   Zapisz wynik w trybie <code>complete</code> do tabeli <code>okna_naiwne</code> (kolumny <code>od</code>, <code>do</code>,
+   <code>zdarzen</code>, <code>zakupow</code>), z checkpointem i <code>trigger(availableNow=True)</code>. Pokaż
+   tabelę posortowaną według <code>od</code>.</li>
+<li><strong>Druga paczka.</strong> Uruchom <code>paczka(2)</code> i ten sam strumień jeszcze raz, bez zmian
+   w kodzie. Pokaż, ile wierszy przeczytał ten przebieg, i porównaj z liczbą
+   zdarzeń w paczce 2. Pokaż tabelę jeszcze raz.</li>
+<li><strong>Co się zmieniło?</strong> Zestaw tabelę po pierwszym i po drugim przebiegu (time
+   travel z zajęć 4) i pokaż okna, w których zmieniła się liczba zdarzeń.
+   W komórce Markdown odpowiedz na dwa pytania: dlaczego zmieniły się też okna
+   z pierwszych 25 minut, skoro paczka 2 to zdarzenia, które dotarły później?
+   I skąd strumień zna liczby z paczki 1, skoro w drugim przebiegu jej nie
+   czytał?</li>
+</ol>
+<h3 id="czesc-2-watermark-duplikaty-i-wymiar-ok-25-min">Część 2 — watermark, duplikaty i wymiar (ok. 25 min)<a class="headerlink" href="#czesc-2-watermark-duplikaty-i-wymiar-ok-25-min" title="Permanent link">#</a></h3>
+<p>Tabela naiwna liczy duplikaty, a jej okna mogą się zmienić w każdej chwili —
+nie wiadomo, kiedy wynik jest ostateczny. Do tego stan rośnie bez końca.</p>
+<ol>
+<li><strong>Czysty strumień.</strong> Zbuduj drugi strumień z tego samego katalogu, z <strong>nowym</strong>
+   checkpointem: watermark 10 minut na kolumnie <code>czas</code>, usunięcie duplikatów
+   (<code>id_zdarzenia</code> i <code>czas</code>), join z tabelą <code>produkty</code>. Dla każdego 5-minutowego
+   okna i kategorii policz <code>zdarzen</code>, <code>zakupow</code> i <code>przychod</code> (suma <code>cena</code> dla
+   zakupów). Zapisz wynik w trybie <code>append</code> do <code>okna_kategorie</code> (kolumny <code>od</code>,
+   <code>do</code>, <code>kategoria</code>, <code>zdarzen</code>, <code>zakupow</code>, <code>przychod</code>) i uruchom. Pokaż tabelę
+   i watermark po przebiegu. W komórce Markdown wyjaśnij, dlaczego brakuje
+   w niej okien, które już są w <code>okna_naiwne</code>.</li>
+<li><strong>Trzecia paczka.</strong> Uruchom <code>paczka(3)</code>, a potem oba strumienie, naiwny
+   i czysty, bez zmian w kodzie. Pokaż, ile wierszy przeczytał czysty strumień
+   i ile z nich odrzucił watermark. Pokaż, które okna doszły do <code>okna_kategorie</code>.</li>
+<li><strong>Naiwnie kontra czysto.</strong> Dla okien, które są już w <code>okna_kategorie</code>, zestaw
+   w jednej tabeli: <code>zdarzen</code> z <code>okna_naiwne</code>, sumę <code>zdarzen</code> ze wszystkich
+   kategorii w <code>okna_kategorie</code> i różnicę. W komórce Markdown odpowiedz: skąd
+   biorą się różnice? Co by się zmieniło, gdyby watermark wynosił 1 minutę,
+   a co, gdyby wynosił 2 godziny?</li>
+</ol>
+<h3 id="wskazowki">Wskazówki<a class="headerlink" href="#wskazowki" title="Permanent link">#</a></h3>
+<ul>
+<li>Ściągawka i demo są kilka sekcji wyżej. Kod z demo przeniesiesz prawie 1:1 —
+  zmieniają się nazwy tabel, kolumny i agregacje.</li>
+<li>Schemat zdarzeń:
+  <code>"id_zdarzenia BIGINT, czas TIMESTAMP, id_uzytkownika INT, id_produktu INT, akcja STRING"</code>.</li>
+<li>Strumień zamknij w funkcji, która po <code>awaitTermination()</code> zwraca obiekt
+  zapytania — jak <code>licz_naiwnie()</code> w demo. Funkcję <code>podsumuj(q)</code> z demo możesz
+  skopiować. Ostatnia mikropartia przebiegu bywa pusta (0 wierszy) — to ta,
+  w której Spark tylko przesuwa watermark i zamyka okna.</li>
+<li>Liczba zakupów: <code>F.count_if(F.col("akcja") == "zakup")</code>. Przychód:
+  <code>F.sum(F.when(F.col("akcja") == "zakup", F.col("cena")).otherwise(0))</code>,
+  najlepiej zaokrąglony <code>F.round(…, 2)</code>.</li>
+<li>Część 1, punkt 3: numery wersji tabeli znajdziesz w
+  <code>DESCRIBE HISTORY workspace.zajecia6.okna_naiwne</code>. Potem złącz
+  <code>okna_naiwne VERSION AS OF …</code> z nowszą wersją po kolumnie <code>od</code>.</li>
+<li>Część 2, punkt 1: watermark po przebiegu jest w czasie UTC, tak samo jak
+  kolumna <code>czas</code>. Porównaj go z końcami okien.</li>
+<li>Część 2, punkt 3: najpierw zsumuj <code>okna_kategorie</code> po <code>od</code>
+  (<code>groupBy("od").agg(F.sum("zdarzen"))</code>), potem złącz z <code>okna_naiwne</code> po <code>od</code>.
+  Złączenie wewnętrzne samo zostawi tylko okna zamknięte.</li>
+<li><strong>Coś poszło nie tak?</strong> Usuń <strong>i</strong> tabelę, <strong>i</strong> jej checkpoint
+  (<code>DROP TABLE</code> oraz <code>dbutils.fs.rm(f"{CHECKPOINTY}/okna_kategorie", True)</code>)
+  i uruchom strumień od nowa. Pliki w <code>WEJSCIE</code> zostają. Uwaga na kolejność:
+  czysty strumień ma pierwszy raz ruszyć po paczce 2, a przed paczką 3. Jeśli
+  musisz go zacząć od nowa już po paczce 3, przeczyta wszystko w jednej
+  mikropartii i watermark niczego nie odrzuci — napisz wtedy o tym w Markdownie.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Na co patrzę przy ocenie</p>
+<p>Na liczby — są deterministyczne i mam funkcję, która liczy je dla każdego
+numeru albumu — oraz na odpowiedzi w komórkach Markdown. Chcę zobaczyć, że
+rozumiesz różnicę między czasem zdarzenia a czasem przetwarzania, wiesz, co
+jest w checkpoincie, i wiesz, co daje i ile kosztuje watermark.</p>
+</div>
+<h3 id="punktacja-6-pkt">Punktacja (6 pkt)<a class="headerlink" href="#punktacja-6-pkt" title="Permanent link">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Punkty</th>
+<th>Za co</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>6 pkt</strong></td>
+<td>obie części zrobione <strong>na zajęciach</strong> i pokazane prowadzącemu</td>
+</tr>
+<tr>
+<td><strong>4 pkt</strong></td>
+<td>jedna z dwóch części zrobiona na zajęciach</td>
+</tr>
+<tr>
+<td><strong>2 pkt</strong></td>
+<td>zadanie dokończone po zajęciach i wysłane na Moodle <strong>w terminie</strong></td>
+</tr>
+<tr>
+<td><strong>0 pkt</strong></td>
+<td>brak rozwiązania albo wysłane po terminie</td>
+</tr>
+</tbody>
+</table>
+<p>Termin przesłania na Moodle: <strong>2027-01-08</strong> (dzień przed kolejnymi zajęciami).</p>
+<div class="admonition danger">
+<p class="admonition-title">Watermark dla rozwiązań</p>
+<p>Termin działa jak watermark: rozwiązanie, które dotrze po 2027-01-08, jest
+za późne i zostaje odrzucone. Bez względu na to, jak słaby był zasięg
+w metrze.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "toc.integrate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Skopiowano do schowka", "clipboard.copy": "Kopiuj do schowka", "search.result.more.one": "1 wi\u0119cej na tej stronie", "search.result.more.other": "# wi\u0119cej na tej stronie", "search.result.none": "Brak wynik\u00f3w wyszukiwania", "search.result.one": "Wyniki wyszukiwania: 1", "search.result.other": "Wyniki wyszukiwania: #", "search.result.placeholder": "Zacznij pisa\u0107, aby szuka\u0107", "search.result.term.missing": "Brak", "select.version": "Wybierz wersj\u0119"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

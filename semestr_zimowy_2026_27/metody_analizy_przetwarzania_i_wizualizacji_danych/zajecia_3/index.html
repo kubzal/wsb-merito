@@ -1,0 +1,4852 @@
+
+<!doctype html>
+<html lang="pl" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_3/">
+      
+      
+        <link rel="prev" href="../zajecia_2/">
+      
+      
+        <link rel="next" href="../../systemy_big_data/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Zajęcia 3 - Jakub Zalewski - WSB Merito</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#zajecia-3" class="md-skip">
+          Przejdź do treści
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Nagłówek">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-header__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Jakub Zalewski - WSB Merito
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Zajęcia 3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Szukaj" placeholder="Szukaj" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Szukaj">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Wyczyść" aria-label="Wyczyść" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicjowanie wyszukiwania
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Zakładki" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Hello world!
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active md-tabs__item--nested">
+      <a href="../../data_science/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Semestr zimowy 2026/27
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../data_science/" class="md-tabs__dropdown-link">
+              Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../data_science_w_pythonie/" class="md-tabs__dropdown-link">
+              Data Science w Pythonie
+            </a>
+          </li>
+        
+          
+          
+            
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../" class="md-tabs__dropdown-link md-tabs__dropdown-link--active">
+              Metody analizy, przetwarzania i wizualizacji danych
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../systemy_big_data/" class="md-tabs__dropdown-link">
+              Systemy BIG DATA
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../uczenie_glebokie/" class="md-tabs__dropdown-link">
+              Uczenie głębokie
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item md-tabs__item--nested">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Archiwum
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__dropdown-link">
+              Jakość aplikacji
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-tabs__dropdown-link">
+              Programowanie stron internetowych 2
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-tabs__dropdown-link">
+              Programowanie wysokopoziomowe
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_zaawansowane/" class="md-tabs__dropdown-link">
+              Programowanie zaawansowane
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/python_w_data_science/" class="md-tabs__dropdown-link">
+              Python dla Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Nawigacja" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-nav__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    Jakub Zalewski - WSB Merito
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hello world!
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Semestr zimowy 2026/27
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Semestr zimowy 2026/27
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science w Pythonie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science w Pythonie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Spis treści">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Spis treści
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#eksploracyjna-analiza-danych-eda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Eksploracyjna analiza danych (EDA)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#plan-na-dzis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plan na dziś
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#przypomnienie-zajecia-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Przypomnienie — zajęcia 2
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#po-co-eda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Po co EDA
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Po co EDA">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#typy-zmiennych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Typy zmiennych
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dane-na-ktorych-pracujemy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dane, na których pracujemy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#statystyki-opisowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Statystyki opisowe
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Statystyki opisowe">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#describe-wszystko-naraz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        describe() — wszystko naraz
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#srednia-kontra-mediana" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Średnia kontra mediana
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ksztat-rozkadu-skosnosc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kształt rozkładu — skośność
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#statystyki-w-grupach" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Statystyki w grupach
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rozkad-na-wykresie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rozkład na wykresie
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Rozkład na wykresie">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#histogram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Histogram
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wykres-pudekowy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wykres pudełkowy
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wartosci-odstajace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wartości odstające
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wartości odstające">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#metoda-iqr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Metoda IQR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#zostawic-usunac-czy-przyciac" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zostawić, usunąć czy przyciąć?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#porownywanie-grup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Porównywanie grup
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Porównywanie grup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#groupby-agg-z-nazwami-kolumn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        groupby + agg z nazwami kolumn
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#crosstab-ile-w-kazdej-kombinacji" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        crosstab — ile w każdej kombinacji
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#korelacja" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Korelacja
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Korelacja">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wykres-rozrzutu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wykres rozrzutu
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wspoczynnik-korelacji" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Współczynnik korelacji
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pearson-czy-spearman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pearson czy Spearman?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#korelacja-to-nie-przyczyna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Korelacja to nie przyczyna
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#od-liczb-do-wnioskow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Od liczb do wniosków
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sciagawka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ściągawka
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zadanie-3-co-mowia-dane-12-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zadanie 3 — Co mówią dane? (12 pkt)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Zadanie 3 — Co mówią dane? (12 pkt)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#czesc-1-rozkad-wartosci-zamowienia-ok-25-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 1 — Rozkład wartości zamówienia (ok. 25 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#czesc-2-trzy-pytania-zarzadu-ok-35-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 2 — Trzy pytania zarządu (ok. 35 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wskazowki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wskazówki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#punktacja-12-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Punktacja (12 pkt)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systemy BIG DATA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Systemy BIG DATA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uczenie głębokie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Uczenie głębokie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Archiwum
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Archiwum
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jakość aplikacji
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Jakość aplikacji
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie stron internetowych 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie stron internetowych 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/projekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projekt końcowy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie wysokopoziomowe
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie wysokopoziomowe
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie zaawansowane
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie zaawansowane
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python dla Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python dla Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/projekt_zaliczeniowy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Praca projektowa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="zajecia-3">Zajęcia 3<a class="headerlink" href="#zajecia-3" title="Permanent link">#</a></h1>
+<h2 id="eksploracyjna-analiza-danych-eda">Eksploracyjna analiza danych (EDA)<a class="headerlink" href="#eksploracyjna-analiza-danych-eda" title="Permanent link">#</a></h2>
+<p>Dane są wczytane i posprzątane. Teraz najprzyjemniejsza część: sprawdzamy, <strong>co
+z nich wynika</strong>. Zanim ktokolwiek zbuduje model, dashboard albo prezentację dla
+zarządu, ktoś musi przejrzeć dane z bliska: jakie wartości są typowe, które są
+dziwne, czym różnią się grupy i co idzie w parze z czym. Ta faza ma swoją nazwę —
+<strong>eksploracyjna analiza danych</strong> (<em>exploratory data analysis</em>, EDA).</p>
+<p>Statystyk John Tukey, który ją wymyślił, porównywał EDA do pracy detektywa:
+najpierw zbierasz ślady, a dopiero potem stawiasz komuś zarzuty. Dziś robimy
+trzeci krok naszej drogi: <strong>pozyskanie → czyszczenie → analiza → wizualizacja</strong>.</p>
+<p>Po dzisiejszych zajęciach będziesz w stanie:</p>
+<ul>
+<li>rozpoznać typ zmiennej i dobrać do niego statystyki,</li>
+<li>opisać rozkład zmiennej: średnia, mediana, odchylenie, kwartyle, skośność —
+  i powiedzieć, kiedy średnia kłamie,</li>
+<li>czytać histogram i wykres pudełkowy (<em>boxplot</em>),</li>
+<li>wyznaczyć wartości odstające metodą IQR i świadomie zdecydować, co z nimi
+  zrobić,</li>
+<li>porównywać grupy (<code>groupby</code> + <code>agg</code>, <code>crosstab</code>),</li>
+<li>policzyć i zinterpretować korelację — i nie wpaść w pułapkę „korelacja
+  oznacza przyczynę",</li>
+<li>zamienić liczby we wniosek, który zrozumie ktoś, kto nie zna pandas.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Przykłady z zajęć w Colabie</p>
+<p>Cały materiał z tej strony jest też w gotowym notatniku — z kodem do
+uruchomienia. Otwórz go i uruchamiaj komórki po kolei, czytając materiał. Żeby zachować
+swoje zmiany, zapisz kopię: <strong>Plik → Zapisz kopię na Dysku</strong>.</p>
+<p><a href="https://colab.research.google.com/github/kubzal/wsb-merito/blob/main/notebooks/semestr_zimowy_2026_27/metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_3.ipynb"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
+</div>
+<div class="admonition info">
+<p class="admonition-title">Gdzie jesteśmy</p>
+<p>W demo zostajemy przy wrześniowych przejazdach wypożyczalni rowerów, które
+sprzątaliśmy miesiąc temu — tym razem dostajemy je od razu czyste i z dwiema
+nowymi kolumnami. W zadaniu wracasz do sklepu „Gadżet24": zarząd ma już czysty
+eksport zamówień z tego roku i chce wiedzieć, co z niego wynika.</p>
+</div>
+<hr />
+<h2 id="plan-na-dzis">Plan na dziś<a class="headerlink" href="#plan-na-dzis" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Blok</th>
+<th>Czas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Przypomnienie zajęć 2</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Po co EDA i jakie mamy zmienne</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Statystyki opisowe — położenie i rozrzut</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Rozkład na wykresie i wartości odstające</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>Porównywanie grup i korelacja</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>Przerwa</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td><strong>Zadanie 3</strong></td>
+<td><strong>60 min</strong></td>
+</tr>
+<tr>
+<td>Omówienie — kilka osób czyta swoje wnioski</td>
+<td>10 min</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="przypomnienie-zajecia-2">Przypomnienie — zajęcia 2<a class="headerlink" href="#przypomnienie-zajecia-2" title="Permanent link">#</a></h2>
+<ul>
+<li>Diagnozę zaczynamy zawsze od <code>info()</code>, <code>isna().sum()</code>, <code>duplicated().sum()</code>
+  i <code>value_counts()</code> / <code>unique()</code>.</li>
+<li>Tekst ujednolicamy łańcuchem <code>.str.strip().str.title()</code> i słownikiem
+  w <code>replace</code>, liczby i daty zamieniamy przez <code>to_numeric</code> / <code>to_datetime</code>
+  z <code>errors="coerce"</code> — i zawsze sprawdzamy, co zamieniło się na brak.</li>
+<li>Z brakiem można zrobić trzy rzeczy: usunąć, uzupełnić, oznaczyć.</li>
+<li>Nowe kolumny robimy z daty (<code>.dt.day_of_week</code>), z przedziałów (<code>pd.cut</code>),
+  a zestawienia „coś × coś" — tabelą przestawną (<code>pivot_table</code>).</li>
+</ul>
+<p>Dziś zakładamy, że dane są czyste, i zaczynamy zadawać im pytania.</p>
+<hr />
+<h2 id="po-co-eda">Po co EDA<a class="headerlink" href="#po-co-eda" title="Permanent link">#</a></h2>
+<p>EDA to rozmowa z danymi, zanim zaczniesz cokolwiek „udowadniać". Odpowiada na
+cztery pytania:</p>
+<ol>
+<li><strong>Jak wyglądają typowe wartości?</strong> — średnia, mediana, rozrzut.</li>
+<li><strong>Co jest dziwne?</strong> — wartości odstające, podejrzane skupiska, dziury.</li>
+<li><strong>Czym różnią się grupy?</strong> — weekend kontra dzień roboczy, rower elektryczny
+   kontra klasyczny.</li>
+<li><strong>Co idzie w parze z czym?</strong> — dłuższy przejazd, wyższa opłata?</li>
+</ol>
+<p>Przy okazji EDA bywa ostatnią linią obrony przed błędami z czyszczenia. Jeśli
+coś przeoczyłeś na zajęciach 2, tu to wyjdzie: w histogramie, w maksimum
+z <code>describe()</code> albo w podejrzanie wysokiej korelacji.</p>
+<h3 id="typy-zmiennych">Typy zmiennych<a class="headerlink" href="#typy-zmiennych" title="Permanent link">#</a></h3>
+<p>Zanim cokolwiek policzysz, ustal, z jaką zmienną masz do czynienia. Od typu
+zależy, które statystyki i wykresy mają sens — średnia numeru stacji jest tak
+samo bez sensu jak średnia kodu pocztowego.</p>
+<table>
+<thead>
+<tr>
+<th>Typ</th>
+<th>Co to jest</th>
+<th>Przykład z naszych danych</th>
+<th>Co liczymy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ilościowa ciągła</strong></td>
+<td>liczba, która może mieć dowolną wartość z przedziału</td>
+<td><code>dystans_km</code>, <code>temp</code></td>
+<td>średnia, mediana, odchylenie, korelacja</td>
+</tr>
+<tr>
+<td><strong>ilościowa dyskretna</strong></td>
+<td>liczba, którą się zlicza</td>
+<td><code>czas_min</code> (w pełnych minutach), liczba sztuk</td>
+<td>jak wyżej</td>
+</tr>
+<tr>
+<td><strong>jakościowa nominalna</strong></td>
+<td>kategoria bez kolejności</td>
+<td><code>stacja</code>, <code>rower</code></td>
+<td>liczebność, udział, dominanta</td>
+</tr>
+<tr>
+<td><strong>jakościowa porządkowa</strong></td>
+<td>kategoria z kolejnością</td>
+<td>taryfa „do 20 min" &lt; „20–60 min", ocena 1–5</td>
+<td>liczebność, mediana</td>
+</tr>
+<tr>
+<td><strong>logiczna</strong></td>
+<td>prawda / fałsz</td>
+<td><code>weekend</code></td>
+<td>udział (<code>mean()</code> daje procent prawd)</td>
+</tr>
+<tr>
+<td><strong>data i czas</strong></td>
+<td>punkt w czasie</td>
+<td><code>start</code></td>
+<td>zakres, części daty (miesiąc, dzień tygodnia)</td>
+</tr>
+</tbody>
+</table>
+<p><code>id</code> to liczba tylko z wyglądu. Numer przejazdu nie ma średniej — to etykieta.</p>
+<hr />
+<h2 id="dane-na-ktorych-pracujemy">Dane, na których pracujemy<a class="headerlink" href="#dane-na-ktorych-pracujemy" title="Permanent link">#</a></h2>
+<p>Te same 600 przejazdów z września 2026 co na zajęciach 2, tylko już czyste:
+z prawdziwym czasem przejazdu (bez uzupełniania medianą) i z dwiema nowymi
+kolumnami, które dołożył dział IT:</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/></svg></span> <a href="../dane/przejazdy_wrzesien_2026_czyste.csv"><strong>przejazdy_wrzesien_2026_czyste.csv</strong></a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Kolumna</th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>numer przejazdu</td>
+</tr>
+<tr>
+<td><code>start</code></td>
+<td>data i godzina wypożyczenia</td>
+</tr>
+<tr>
+<td><code>stacja</code></td>
+<td>stacja, na której wypożyczono rower</td>
+</tr>
+<tr>
+<td><code>rower</code></td>
+<td>klasyczny albo elektryczny</td>
+</tr>
+<tr>
+<td><code>czas_min</code></td>
+<td>czas przejazdu w minutach</td>
+</tr>
+<tr>
+<td><code>dystans_km</code></td>
+<td>przejechany dystans według GPS roweru</td>
+</tr>
+<tr>
+<td><code>oplata</code></td>
+<td>ile klient zapłacił (pierwsze 20 minut gratis)</td>
+</tr>
+<tr>
+<td><code>temp</code></td>
+<td>temperatura powietrza w chwili wypożyczenia (°C)</td>
+</tr>
+</tbody>
+</table>
+<p>Parametr <code>parse_dates</code> od razu zamienia wskazane kolumny na daty — to skrót od
+<code>pd.to_datetime</code> po wczytaniu, gdy wiesz, że daty są w jednym, porządnym
+formacie. Kolumnę <code>weekend</code> znasz z zajęć 2:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/metody_analizy_przetwarzania_i_wizualizacji_danych/dane/przejazdy_wrzesien_2026_czyste.csv"</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">URL</span><span class="p">,</span> <span class="n">parse_dates</span><span class="o">=</span><span class="p">[</span><span class="s2">"start"</span><span class="p">])</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="n">df</span><span class="p">[</span><span class="s2">"weekend"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"start"</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">day_of_week</span> <span class="o">&gt;=</span> <span class="mi">5</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>   id               start            stacja        rower  czas_min  dystans_km  oplata  temp  weekend
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>0   1 2026-09-01 06:09:00  Pole Mokotowskie    klasyczny         6         1.8     0.0  19.4    False
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>1   2 2026-09-01 06:28:00  Pole Mokotowskie  elektryczny        35        11.5     2.0  18.2    False
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>2   3 2026-09-01 06:53:00     Metro Centrum    klasyczny        16         4.3     0.0  17.1    False
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>3   4 2026-09-01 07:25:00     Metro Centrum  elektryczny        15         4.5     0.0  18.7    False
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>4   5 2026-09-01 08:30:00  Pole Mokotowskie    klasyczny        30         6.0     1.0  20.2    False
+</span></code></pre></div>
+<hr />
+<h2 id="statystyki-opisowe">Statystyki opisowe<a class="headerlink" href="#statystyki-opisowe" title="Permanent link">#</a></h2>
+<h3 id="describe-wszystko-naraz"><code>describe()</code> — wszystko naraz<a class="headerlink" href="#describe-wszystko-naraz" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>count    600.000000
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>mean      20.905000
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>std       24.551727
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>min        2.000000
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>25%        7.000000
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>50%       14.000000
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>75%       26.000000
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>max      220.000000
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>Name: czas_min, dtype: float64
+</span></code></pre></div>
+<p>Osiem liczb, które warto umieć przeczytać:</p>
+<table>
+<thead>
+<tr>
+<th>Wiersz</th>
+<th>Co to jest</th>
+<th>Tutaj</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>count</code></td>
+<td>ile wartości (bez braków)</td>
+<td>600 przejazdów</td>
+</tr>
+<tr>
+<td><code>mean</code></td>
+<td><strong>średnia</strong> — suma podzielona przez liczbę wartości</td>
+<td>20,9 min</td>
+</tr>
+<tr>
+<td><code>std</code></td>
+<td><strong>odchylenie standardowe</strong> — jak daleko, przeciętnie, wartości leżą od średniej</td>
+<td>24,6 min</td>
+</tr>
+<tr>
+<td><code>min</code>, <code>max</code></td>
+<td>najmniejsza i największa wartość</td>
+<td>2 i 220 min</td>
+</tr>
+<tr>
+<td><code>25%</code></td>
+<td><strong>pierwszy kwartyl (Q1)</strong> — ćwierć wartości jest mniejsza</td>
+<td>7 min</td>
+</tr>
+<tr>
+<td><code>50%</code></td>
+<td><strong>mediana</strong> — połowa wartości jest mniejsza, połowa większa</td>
+<td>14 min</td>
+</tr>
+<tr>
+<td><code>75%</code></td>
+<td><strong>trzeci kwartyl (Q3)</strong> — trzy czwarte wartości jest mniejsze</td>
+<td>26 min</td>
+</tr>
+</tbody>
+</table>
+<p>Pierwsze, co rzuca się w oczy: odchylenie jest <strong>większe od średniej</strong>,
+a maksimum (220 min) jest prawie 16 razy większe od mediany. To znak, że
+w danych siedzi garstka bardzo długich przejazdów.</p>
+<h3 id="srednia-kontra-mediana">Średnia kontra mediana<a class="headerlink" href="#srednia-kontra-mediana" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"średnia: "</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">))</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"mediana: "</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">median</span><span class="p">())</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"dominanta:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">mode</span><span class="p">()[</span><span class="mi">0</span><span class="p">])</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>średnia:  20.9
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>mediana:  14.0
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>dominanta: 2
+</span></code></pre></div>
+<p>Średnia mówi 21 minut, mediana — 14. Która jest „prawdziwa"? Obie, tylko
+odpowiadają na inne pytania:</p>
+<ul>
+<li><strong>średnia</strong> odpowiada na pytanie „ile minut wyjeżdżono łącznie, w przeliczeniu
+  na przejazd". Każda wartość ciągnie ją w swoją stronę — sam jeden przejazd
+  220-minutowy podnosi średnią o jedną trzecią minuty,</li>
+<li><strong>mediana</strong> odpowiada na pytanie „ile trwa typowy przejazd". Jest odporna na
+  wartości skrajne: gdyby najdłuższy przejazd trwał 2200 minut, mediana by się
+  nie ruszyła,</li>
+<li><strong>dominanta</strong> (<code>mode</code>) to wartość najczęstsza. Dla liczb rzadko przydatna (tu
+  wyszły 2 minuty — pewnie ktoś wypożyczył i od razu oddał rower), dla kategorii
+  — podstawowa.</li>
+</ul>
+<p>Gdy średnia wyraźnie odstaje od mediany, typową wartość opisuje <strong>mediana</strong>.
+Klasyczny przykład z życia to zarobki: „przeciętne wynagrodzenie" podawane
+w wiadomościach to średnia, którą podnoszą najlepiej zarabiający, więc
+większość pracowników zarabia mniej niż ona. Mediana mówi, ile zarabia osoba
+„w środku".</p>
+<h3 id="ksztat-rozkadu-skosnosc">Kształt rozkładu — skośność<a class="headerlink" href="#ksztat-rozkadu-skosnosc" title="Permanent link">#</a></h3>
+<p>Rozkład, w którym większość wartości jest mała, a nieliczne bardzo duże, ma
+<strong>długi prawy ogon</strong>. Mówimy, że jest <strong>prawostronnie skośny</strong>. Tak wyglądają
+czasy, kwoty zamówień, zarobki, ceny mieszkań — prawie wszystko, co ma dolną
+granicę (zero), a nie ma górnej.</p>
+<p><img alt="Trzy kształty rozkładu: symetryczny, prawostronnie skośny i lewostronnie skośny, z zaznaczoną średnią i medianą" src="../obrazki/zajecia_3_ksztalty.png" /></p>
+<p>Skośność mierzy się jedną liczbą:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">skew</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>np.float64(3.676964901204487)
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Skośność</th>
+<th>Rozkład</th>
+<th>Średnia a mediana</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>około 0 (od −0,5 do 0,5)</td>
+<td>symetryczny</td>
+<td>prawie równe</td>
+</tr>
+<tr>
+<td>dodatnia</td>
+<td>prawostronnie skośny (długi prawy ogon)</td>
+<td>średnia &gt; mediana</td>
+</tr>
+<tr>
+<td>ujemna</td>
+<td>lewostronnie skośny (długi lewy ogon)</td>
+<td>średnia &lt; mediana</td>
+</tr>
+</tbody>
+</table>
+<p>3,7 to bardzo silna skośność. Tę samą informację niesie porównanie średniej
+z medianą — skośność po prostu zamyka ją w jednej liczbie.</p>
+<h3 id="statystyki-w-grupach">Statystyki w grupach<a class="headerlink" href="#statystyki-w-grupach" title="Permanent link">#</a></h3>
+<p>Statystyki dla całej kolumny to dopiero początek. Ciekawie robi się, gdy
+porównujesz grupy — <code>agg</code> z listą funkcji liczy kilka statystyk naraz:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"rower"</span><span class="p">)[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">agg</span><span class="p">([</span><span class="s2">"mean"</span><span class="p">,</span> <span class="s2">"median"</span><span class="p">,</span> <span class="s2">"std"</span><span class="p">])</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>             mean  median   std
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>rower
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>elektryczny  27.1    18.0  29.2
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>klasyczny    17.8    12.0  21.2
+</span></code></pre></div>
+<p>Na elektrycznym jeździ się dłużej — i w obu grupach średnia wyraźnie przewyższa
+medianę, więc skośność nie jest sprawą jednego typu roweru.</p>
+<hr />
+<h2 id="rozkad-na-wykresie">Rozkład na wykresie<a class="headerlink" href="#rozkad-na-wykresie" title="Permanent link">#</a></h2>
+<p>Liczby to streszczenie. Żeby zobaczyć cały rozkład, potrzebny jest wykres.
+Wykresami zajmiemy się na serio na ostatnich zajęciach, dziś używamy dwóch
+podstawowych z biblioteki <strong>seaborn</strong>.</p>
+<h3 id="histogram">Histogram<a class="headerlink" href="#histogram" title="Permanent link">#</a></h3>
+<p><strong>Histogram</strong> dzieli zakres wartości na przedziały (<em>bins</em>) i pokazuje, ile
+wartości wpadło do każdego z nich:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="n">sns</span><span class="o">.</span><span class="n">histplot</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="mi">40</span><span class="p">)</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="n">plt</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"red"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"średnia"</span><span class="p">)</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="n">plt</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"green"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"mediana"</span><span class="p">)</span>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Czas przejazdu"</span><span class="p">)</span>
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</span></code></pre></div>
+<p><img alt="Histogram czasu przejazdu z zaznaczoną średnią i medianą" src="../obrazki/zajecia_3_histogram.png" /></p>
+<p><code>plt.axvline</code> rysuje pionową linię w podanym miejscu — tu średnią i medianę.
+Widać długi prawy ogon: większość przejazdów trwa kilkanaście minut, a pojedyncze
+ciągną się do prawie czterech godzin. Średnia leży na prawo od mediany, bo ogon
+ciągnie ją w swoją stronę.</p>
+<div class="admonition tip">
+<p class="admonition-title">Ile przedziałów?</p>
+<p>Za mało przedziałów (np. 5) ukrywa kształt, za dużo (np. 300) zamienia
+histogram w grzebień. Zacznij od domyślnego ustawienia seaborna i zmieniaj
+<code>bins</code>, aż kształt przestanie się zmieniać. Zawsze sprawdź dwa, trzy
+ustawienia, zanim wyciągniesz wniosek.</p>
+</div>
+<h3 id="wykres-pudekowy">Wykres pudełkowy<a class="headerlink" href="#wykres-pudekowy" title="Permanent link">#</a></h3>
+<p><strong>Wykres pudełkowy</strong> (<em>boxplot</em>) to <code>describe()</code> narysowany jedną kreską.</p>
+<p><img alt="Budowa wykresu pudełkowego: mediana, kwartyle, wąsy i wartości odstające" src="../obrazki/zajecia_3_boxplot_budowa.png" /></p>
+<ul>
+<li><strong>pudełko</strong> sięga od Q1 do Q3, więc mieści środkową połowę wartości; jego
+  długość to <strong>rozstęp międzykwartylowy (IQR)</strong>,</li>
+<li><strong>kreska w pudełku</strong> to mediana,</li>
+<li><strong>wąsy</strong> sięgają do najdalszej wartości, która leży nie dalej niż 1,5 × IQR od
+  pudełka,</li>
+<li><strong>kropki</strong> za wąsami to wartości odstające.</li>
+</ul>
+<p>Prawdziwa siła boxplotu to porównywanie grup — kilka pudełek obok siebie mówi
+więcej niż kilka histogramów:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="n">sns</span><span class="o">.</span><span class="n">boxplot</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="n">df</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"czas_min"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"rower"</span><span class="p">,</span> <span class="n">hue</span><span class="o">=</span><span class="s2">"weekend"</span><span class="p">)</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Czas przejazdu według roweru i weekendu"</span><span class="p">)</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</span></code></pre></div>
+<p><img alt="Wykresy pudełkowe czasu przejazdu według typu roweru i weekendu" src="../obrazki/zajecia_3_boxplot_grupy.png" /></p>
+<p>W weekend pudełka przesuwają się w prawo i są wyraźnie szersze — przejazdy są
+dłuższe i bardziej zróżnicowane. Zwróć uwagę, że każde pudełko ma własne
+granice: przejazd 50-minutowy na klasycznym rowerze jest odstający w dzień
+roboczy, a w weekend — zupełnie typowy.</p>
+<hr />
+<h2 id="wartosci-odstajace">Wartości odstające<a class="headerlink" href="#wartosci-odstajace" title="Permanent link">#</a></h2>
+<h3 id="metoda-iqr">Metoda IQR<a class="headerlink" href="#metoda-iqr" title="Permanent link">#</a></h3>
+<p>Wartość odstająca (<em>outlier</em>) to obserwacja, która wyraźnie nie pasuje do
+reszty. „Wyraźnie" trzeba jakoś zdefiniować — najpopularniejsza definicja to ta
+sama, której używa boxplot, czyli <strong>reguła 1,5 × IQR</strong>:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>IQR    = Q3 − Q1
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>dolna  = Q1 − 1,5 × IQR
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>górna  = Q3 + 1,5 × IQR
+</span></code></pre></div>
+<p>Wszystko poniżej dolnej albo powyżej górnej granicy jest odstające:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="n">q1</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="n">q3</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.75</span><span class="p">)</span>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="n">iqr</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">-</span> <span class="n">q1</span>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="n">dolna</span> <span class="o">=</span> <span class="n">q1</span> <span class="o">-</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">iqr</span>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="n">gorna</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">+</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">iqr</span>
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Q1 = </span><span class="si">{</span><span class="n">q1</span><span class="si">}</span><span class="s2">, Q3 = </span><span class="si">{</span><span class="n">q3</span><span class="si">}</span><span class="s2">, IQR = </span><span class="si">{</span><span class="n">iqr</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"granice: </span><span class="si">{</span><span class="n">dolna</span><span class="si">}</span><span class="s2"> – </span><span class="si">{</span><span class="n">gorna</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>Q1 = 7.0, Q3 = 26.0, IQR = 19.0
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>granice: -21.5 – 54.5
+</span></code></pre></div>
+<p>Dolna granica wyszła ujemna, a przejazd nie trwa mniej niż zero minut — z dołu
+nic nie odstaje. Typowe przy rozkładach prawostronnie skośnych. Filtrujemy więc
+w praktyce tylko górę:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="n">odstajace</span> <span class="o">=</span> <span class="n">df</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">dolna</span><span class="p">)</span> <span class="o">|</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">gorna</span><span class="p">)]</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">odstajace</span><span class="p">),</span> <span class="s2">"przejazdów odstających"</span><span class="p">)</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="n">odstajace</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"czas_min"</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>38 przejazdów odstających
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>      id               start            stacja        rower  czas_min  dystans_km  oplata  temp  weekend
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>91    92 2026-09-05 20:38:00      Plac Wilsona    klasyczny       220        29.0    16.0  23.7     True
+</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>380  381 2026-09-19 15:13:00  Stadion Narodowy  elektryczny       209        19.0    32.0  22.2     True
+</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>96    97 2026-09-06 09:49:00  Stadion Narodowy    klasyczny       167        18.7     9.0  21.0     True
+</span><span id="__span-16-6"><a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>239  240 2026-09-12 14:39:00      Plac Wilsona    klasyczny       156        16.7     9.0  26.0     True
+</span><span id="__span-16-7"><a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>407  408 2026-09-20 16:22:00      Plac Wilsona  elektryczny       141        16.4    18.0  23.6     True
+</span></code></pre></div>
+<h3 id="zostawic-usunac-czy-przyciac">Zostawić, usunąć czy przyciąć?<a class="headerlink" href="#zostawic-usunac-czy-przyciac" title="Permanent link">#</a></h3>
+<p>To najważniejsze pytanie tej części — i nie ma na nie automatycznej odpowiedzi.
+Reguła IQR mówi tylko, że wartość jest <strong>nietypowa</strong>. Nie mówi, że jest <strong>zła</strong>.
+Najpierw sprawdź, kim są te przejazdy:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"w weekend:"</span><span class="p">,</span> <span class="n">odstajace</span><span class="p">[</span><span class="s2">"weekend"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="s2">" (wszystkie przejazdy:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"weekend"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="s2">")"</span><span class="p">)</span>
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"przychód z odstających:"</span><span class="p">,</span> <span class="n">odstajace</span><span class="p">[</span><span class="s2">"oplata"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"z"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"oplata"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"zł"</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>w weekend: 0.87  (wszystkie przejazdy: 0.3 )
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>przychód z odstających: 294.0 z 526.0 zł
+</span></code></pre></div>
+<p>87% odstających przejazdów to weekend, a dystans rośnie razem z czasem — to
+nie awaria systemu, tylko weekendowe wycieczki. I to one przynoszą <strong>ponad
+połowę przychodu</strong> (294 z 526 zł). Usunięcie ich jako „błędów" byłoby
+katastrofą: raport pokazałby, że wypożyczalnia prawie nie zarabia.</p>
+<table>
+<thead>
+<tr>
+<th>Co zrobić</th>
+<th>Kiedy</th>
+<th>Jak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>usunąć</strong> albo zamienić na brak</td>
+<td>wartość jest <strong>błędem</strong>: niemożliwa (−29 min, wiek 230 lat), test systemu, pomyłka przy wpisywaniu</td>
+<td>filtr albo <code>df.loc[warunek, "kol"] = np.nan</code> (zajęcia 2)</td>
+</tr>
+<tr>
+<td><strong>zostawić</strong></td>
+<td>wartość jest <strong>prawdziwa</strong>, tylko rzadka</td>
+<td>nic nie zmieniasz, ale do opisu typowej wartości używasz mediany, a nietypowe przypadki analizujesz osobno</td>
+</tr>
+<tr>
+<td><strong>przyciąć</strong> (<em>winsoryzacja</em>)</td>
+<td>wartość jest prawdziwa, ale psuje metodę wrażliwą na skrajności (np. średnią, model regresji)</td>
+<td><code>df["kol"].clip(upper=gorna)</code> — wszystko powyżej granicy zamienia się na granicę</td>
+</tr>
+</tbody>
+</table>
+<p>Jak bardzo każda decyzja zmienia wynik?</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="n">bez</span> <span class="o">=</span> <span class="n">df</span><span class="p">[(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="n">dolna</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">gorna</span><span class="p">)]</span>
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"średnia — wszystkie:        "</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">))</span>
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"średnia — bez odstających:  "</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">bez</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">))</span>
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"średnia — przycięte (clip): "</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">clip</span><span class="p">(</span><span class="n">upper</span><span class="o">=</span><span class="n">gorna</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">))</span>
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"mediana — wszystkie:        "</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">median</span><span class="p">())</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>średnia — wszystkie:         20.9
+</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>średnia — bez odstających:   16.1
+</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>średnia — przycięte (clip):  18.5
+</span><span id="__span-20-4"><a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>mediana — wszystkie:         14.0
+</span></code></pre></div>
+<p>Średnia skacze między 16 a 21 minutami zależnie od decyzji, a mediana stoi
+w miejscu. W raporcie zawsze napisz, co zrobiłeś z wartościami odstającymi —
+inaczej nikt nie odtworzy Twojej liczby.</p>
+<div class="admonition warning">
+<p class="admonition-title">Odstająca ≠ błędna</p>
+<p>Reguła 1,5 × IQR to sygnał „przyjrzyj się", a nie wyrok. W rozkładach
+skośnych (kwoty, czasy, zarobki) zawsze oznaczy kilka procent wartości jako
+odstające, choć wszystkie są prawdziwe. Usuwaj tylko to, o czym wiesz, że jest
+błędem — i zapisz, dlaczego.</p>
+</div>
+<hr />
+<h2 id="porownywanie-grup">Porównywanie grup<a class="headerlink" href="#porownywanie-grup" title="Permanent link">#</a></h2>
+<h3 id="groupby-agg-z-nazwami-kolumn"><code>groupby</code> + <code>agg</code> z nazwami kolumn<a class="headerlink" href="#groupby-agg-z-nazwami-kolumn" title="Permanent link">#</a></h3>
+<p>Na zajęciach 1 i 2 grupowałeś z jedną funkcją. <code>agg</code> potrafi policzyć kilka
+różnych statystyk dla różnych kolumn naraz i od razu nadać wynikom nazwy.
+Zapis <code>nazwa=("kolumna", "funkcja")</code> czytamy: „kolumna wyniku <code>nazwa</code> to
+<code>funkcja</code> policzona na <code>kolumnie</code>":</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"stacja"</span><span class="p">)</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span>
+</span><span id="__span-21-2"><a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a>    <span class="n">przejazdy</span><span class="o">=</span><span class="p">(</span><span class="s2">"id"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">),</span>
+</span><span id="__span-21-3"><a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>    <span class="n">czas_mediana</span><span class="o">=</span><span class="p">(</span><span class="s2">"czas_min"</span><span class="p">,</span> <span class="s2">"median"</span><span class="p">),</span>
+</span><span id="__span-21-4"><a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>    <span class="n">przychod</span><span class="o">=</span><span class="p">(</span><span class="s2">"oplata"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">),</span>
+</span><span id="__span-21-5"><a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a><span class="p">)</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"przychod"</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>                  przejazdy  czas_mediana  przychod
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>stacja
+</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>Stadion Narodowy         87          18.0     118.0
+</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>Plac Wilsona             91          14.0     102.0
+</span><span id="__span-22-5"><a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a>Metro Centrum           150          12.0      90.0
+</span><span id="__span-22-6"><a id="__codelineno-22-6" name="__codelineno-22-6" href="#__codelineno-22-6"></a>Pole Mokotowskie         93          15.0      85.0
+</span><span id="__span-22-7"><a id="__codelineno-22-7" name="__codelineno-22-7" href="#__codelineno-22-7"></a>Dworzec Zachodni         94          11.0      78.0
+</span><span id="__span-22-8"><a id="__codelineno-22-8" name="__codelineno-22-8" href="#__codelineno-22-8"></a>Politechnika             85          13.0      53.0
+</span></code></pre></div>
+<p>Metro Centrum ma najwięcej przejazdów, ale dopiero trzeci przychód — to krótkie,
+darmowe dojazdy. Stadion Narodowy ma o 63 przejazdy mniej, a zarabia najwięcej,
+bo tam zaczynają się długie wycieczki.</p>
+<h3 id="crosstab-ile-w-kazdej-kombinacji"><code>crosstab</code> — ile w każdej kombinacji<a class="headerlink" href="#crosstab-ile-w-kazdej-kombinacji" title="Permanent link">#</a></h3>
+<p><code>pd.crosstab</code> liczy, ile wierszy wpada w każdą kombinację dwóch kategorii. To
+skrót od <code>pivot_table(..., aggfunc="count")</code>:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"stacja"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"weekend"</span><span class="p">])</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>weekend           False  True
+</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>stacja
+</span><span id="__span-24-3"><a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>Dworzec Zachodni     78     16
+</span><span id="__span-24-4"><a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a>Metro Centrum       127     23
+</span><span id="__span-24-5"><a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a>Plac Wilsona         59     32
+</span><span id="__span-24-6"><a id="__codelineno-24-6" name="__codelineno-24-6" href="#__codelineno-24-6"></a>Pole Mokotowskie     44     49
+</span><span id="__span-24-7"><a id="__codelineno-24-7" name="__codelineno-24-7" href="#__codelineno-24-7"></a>Politechnika         74     11
+</span><span id="__span-24-8"><a id="__codelineno-24-8" name="__codelineno-24-8" href="#__codelineno-24-8"></a>Stadion Narodowy     39     48
+</span></code></pre></div>
+<p>Liczebności trudno porównywać, bo stacje mają różną liczbę przejazdów.
+<code>normalize="index"</code> zamienia je na udziały w każdym wierszu:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"stacja"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"weekend"</span><span class="p">],</span> <span class="n">normalize</span><span class="o">=</span><span class="s2">"index"</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>weekend           False  True
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>stacja
+</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a>Dworzec Zachodni   0.83   0.17
+</span><span id="__span-26-4"><a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a>Metro Centrum      0.85   0.15
+</span><span id="__span-26-5"><a id="__codelineno-26-5" name="__codelineno-26-5" href="#__codelineno-26-5"></a>Plac Wilsona       0.65   0.35
+</span><span id="__span-26-6"><a id="__codelineno-26-6" name="__codelineno-26-6" href="#__codelineno-26-6"></a>Pole Mokotowskie   0.47   0.53
+</span><span id="__span-26-7"><a id="__codelineno-26-7" name="__codelineno-26-7" href="#__codelineno-26-7"></a>Politechnika       0.87   0.13
+</span><span id="__span-26-8"><a id="__codelineno-26-8" name="__codelineno-26-8" href="#__codelineno-26-8"></a>Stadion Narodowy   0.45   0.55
+</span></code></pre></div>
+<p>W całych danych na weekend przypada 30% przejazdów. Na Polu Mokotowskim
+i Stadionie Narodowym — ponad połowa, na Politechnice — tylko 13%. Ten sam obraz co na mapie ciepła z zajęć 2, tylko w jednej kolumnie.</p>
+<table>
+<thead>
+<tr>
+<th><code>normalize=</code></th>
+<th>Co sumuje się do 1</th>
+<th>Pytanie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"index"</code></td>
+<td>każdy wiersz</td>
+<td>jaki odsetek przejazdów <strong>tej stacji</strong> to weekend?</td>
+</tr>
+<tr>
+<td><code>"columns"</code></td>
+<td>każda kolumna</td>
+<td>jaki odsetek przejazdów <strong>weekendowych</strong> zaczyna się na tej stacji?</td>
+</tr>
+<tr>
+<td><code>"all"</code></td>
+<td>cała tabela</td>
+<td>jaki odsetek <strong>wszystkich</strong> przejazdów to ta kombinacja?</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="korelacja">Korelacja<a class="headerlink" href="#korelacja" title="Permanent link">#</a></h2>
+<h3 id="wykres-rozrzutu">Wykres rozrzutu<a class="headerlink" href="#wykres-rozrzutu" title="Permanent link">#</a></h3>
+<p>Gdy chcesz zobaczyć, jak dwie zmienne liczbowe idą w parze, rysujesz <strong>wykres
+rozrzutu</strong> (<em>scatter plot</em>): każdy punkt to jeden przejazd.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="n">sns</span><span class="o">.</span><span class="n">scatterplot</span><span class="p">(</span><span class="n">data</span><span class="o">=</span><span class="n">df</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="s2">"czas_min"</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="s2">"dystans_km"</span><span class="p">,</span> <span class="n">hue</span><span class="o">=</span><span class="s2">"rower"</span><span class="p">)</span>
+</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Czas a dystans przejazdu"</span><span class="p">)</span>
+</span><span id="__span-27-3"><a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</span></code></pre></div>
+<p><img alt="Wykres rozrzutu czasu i dystansu przejazdu z podziałem na typ roweru" src="../obrazki/zajecia_3_rozrzut.png" /></p>
+<p>Im dłuższy przejazd, tym dłuższy dystans — punkty układają się wzdłuż linii.
+Elektryki (pomarańczowe) leżą wyżej, bo jadą szybciej. A w prawym dolnym rogu
+widać przejazdy długie, ale z niewielkim dystansem: weekendowe wycieczki
+z postojem na lody.</p>
+<h3 id="wspoczynnik-korelacji">Współczynnik korelacji<a class="headerlink" href="#wspoczynnik-korelacji" title="Permanent link">#</a></h3>
+<p><strong>Współczynnik korelacji Pearsona</strong> (<em>r</em>) streszcza taki wykres w jednej
+liczbie od −1 do 1:</p>
+<p><img alt="Przykłady wykresów rozrzutu dla różnych wartości współczynnika korelacji" src="../obrazki/zajecia_3_korelacja_przyklady.png" /></p>
+<table>
+<thead>
+<tr>
+<th><em>r</em></th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>idealna zależność rosnąca — punkty na jednej prostej</td>
+</tr>
+<tr>
+<td>od 0,7 do 1</td>
+<td>silna zależność rosnąca</td>
+</tr>
+<tr>
+<td>od 0,3 do 0,7</td>
+<td>umiarkowana</td>
+</tr>
+<tr>
+<td>od −0,3 do 0,3</td>
+<td>słaba albo żadna <strong>liniowa</strong></td>
+</tr>
+<tr>
+<td>ujemne</td>
+<td>to samo, tylko malejąco: im więcej jednego, tym mniej drugiego</td>
+</tr>
+</tbody>
+</table>
+<p>Progi są umowne — w różnych dziedzinach przyjmuje się trochę inne. Ostatni
+wykres na rysunku to ostrzeżenie: zależność jest idealna, a <em>r</em> wynosi 0, bo
+Pearson widzi tylko linie proste.</p>
+<p><code>corr()</code> na kilku kolumnach daje <strong>macierz korelacji</strong> — każdą parę naraz:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="n">kolumny</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"czas_min"</span><span class="p">,</span> <span class="s2">"dystans_km"</span><span class="p">,</span> <span class="s2">"oplata"</span><span class="p">,</span> <span class="s2">"temp"</span><span class="p">]</span>
+</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a><span class="n">macierz</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">kolumny</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</span><span id="__span-28-3"><a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a><span class="n">macierz</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>            czas_min  dystans_km  oplata  temp
+</span><span id="__span-29-2"><a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a>czas_min        1.00        0.86    0.87  0.24
+</span><span id="__span-29-3"><a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a>dystans_km      0.86        1.00    0.66  0.25
+</span><span id="__span-29-4"><a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a>oplata          0.87        0.66    1.00  0.19
+</span><span id="__span-29-5"><a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a>temp            0.24        0.25    0.19  1.00
+</span></code></pre></div>
+<p>Macierz najłatwiej czytać jako mapę ciepła. Paleta <code>coolwarm</code> z zakresem od −1
+do 1 sprawia, że zero jest białe, dodatnie — czerwone, a ujemne — niebieskie:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="n">sns</span><span class="o">.</span><span class="n">heatmap</span><span class="p">(</span><span class="n">macierz</span><span class="p">,</span> <span class="n">annot</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">"coolwarm"</span><span class="p">,</span> <span class="n">vmin</span><span class="o">=-</span><span class="mi">1</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Korelacje między zmiennymi"</span><span class="p">)</span>
+</span><span id="__span-30-3"><a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</span></code></pre></div>
+<p><img alt="Mapa ciepła macierzy korelacji czasu, dystansu, opłaty i temperatury" src="../obrazki/zajecia_3_heatmapa_korelacji.png" /></p>
+<p>Czas, dystans i opłata są silnie powiązane — nic dziwnego. Ciekawsza jest
+temperatura: <em>r</em> = 0,24, czyli słaba, ale dodatnia zależność. Czy w cieplejsze
+dni jeździ się dłużej? Za chwilę to sprawdzimy.</p>
+<h3 id="pearson-czy-spearman">Pearson czy Spearman?<a class="headerlink" href="#pearson-czy-spearman" title="Permanent link">#</a></h3>
+<p>Pearson ma dwie słabości: widzi tylko zależności liniowe i jest wrażliwy na
+wartości odstające. <strong>Korelacja Spearmana</strong> liczy to samo, ale na <strong>rangach</strong>
+(miejscach w kolejce od najmniejszej do największej wartości). Sprawdza więc
+tylko, czy „im więcej jednego, tym więcej drugiego", bez względu na kształt:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Pearson: "</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"dystans_km"</span><span class="p">]),</span> <span class="mi">2</span><span class="p">))</span>
+</span><span id="__span-31-2"><a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"Spearman:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"dystans_km"</span><span class="p">],</span> <span class="n">method</span><span class="o">=</span><span class="s2">"spearman"</span><span class="p">),</span> <span class="mi">2</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>Pearson:  0.86
+</span><span id="__span-32-2"><a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a>Spearman: 0.98
+</span></code></pre></div>
+<p>Kolejność się prawie idealnie zgadza (0,98): dłuższy przejazd to prawie zawsze
+dłuższy dystans. Pearsona obniżają wycieczki z postojami — długie w minutach,
+krótkie w kilometrach. Gdy w danych są wartości odstające albo zależność nie
+jest prostą linią, policz oba współczynniki.</p>
+<h3 id="korelacja-to-nie-przyczyna">Korelacja to nie przyczyna<a class="headerlink" href="#korelacja-to-nie-przyczyna" title="Permanent link">#</a></h3>
+<p>Wróćmy do temperatury. <em>r</em> = 0,24 kusi, żeby napisać: „ciepło wydłuża
+przejazdy". Zanim to zrobisz, zadaj pytanie: <strong>czy coś trzeciego nie wpływa na
+obie zmienne naraz?</strong></p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"weekend"</span><span class="p">)[[</span><span class="s2">"temp"</span><span class="p">,</span> <span class="s2">"czas_min"</span><span class="p">]]</span><span class="o">.</span><span class="n">median</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>         temp  czas_min
+</span><span id="__span-34-2"><a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a>weekend
+</span><span id="__span-34-3"><a id="__codelineno-34-3" name="__codelineno-34-3" href="#__codelineno-34-3"></a>False    19.0      11.0
+</span><span id="__span-34-4"><a id="__codelineno-34-4" name="__codelineno-34-4" href="#__codelineno-34-4"></a>True     23.6      25.0
+</span></code></pre></div>
+<p>Weekendy we wrześniu 2026 były wyraźnie cieplejsze — a w weekend jeździ się
+dłużej, bo to wycieczki, a nie dojazdy. Policzmy korelację osobno w każdej
+grupie:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-35-1"><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a><span class="k">for</span> <span class="n">weekend</span><span class="p">,</span> <span class="n">grupa</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"weekend"</span><span class="p">):</span>
+</span><span id="__span-35-2"><a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"weekend"</span> <span class="k">if</span> <span class="n">weekend</span> <span class="k">else</span> <span class="s2">"dzień roboczy"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">grupa</span><span class="p">[</span><span class="s2">"temp"</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">grupa</span><span class="p">[</span><span class="s2">"czas_min"</span><span class="p">]),</span> <span class="mi">2</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>dzień roboczy 0.04
+</span><span id="__span-36-2"><a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>weekend 0.03
+</span></code></pre></div>
+<p>W obu grupach korelacja praktycznie znika. Temperatura nie wydłuża przejazdów —
+oba zjawiska wywołuje <strong>weekend</strong>. Taka trzecia zmienna nazywa się <strong>zmienną
+zakłócającą</strong> (<em>confounder</em>).</p>
+<p><img alt="Temperatura a czas przejazdu: ogólna zależność znika po podziale na weekend i dni robocze" src="../obrazki/zajecia_3_zaklocajaca.png" /></p>
+<p>Korelacja między A i B może oznaczać, że:</p>
+<table>
+<thead>
+<tr>
+<th>Wyjaśnienie</th>
+<th>Przykład</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A powoduje B</td>
+<td>dłuższy przejazd → wyższa opłata (tak działa cennik)</td>
+</tr>
+<tr>
+<td>B powoduje A</td>
+<td>miasta z dużą liczbą policjantów mają więcej przestępstw — ale to przestępczość „powoduje" policjantów</td>
+</tr>
+<tr>
+<td>C powoduje A i B</td>
+<td>sprzedaż lodów i liczba utonięć rosną razem, bo obie zależą od upału</td>
+</tr>
+<tr>
+<td>przypadek</td>
+<td>przy wielu parach zmiennych zawsze któraś wyjdzie skorelowana</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition danger">
+<p class="admonition-title">Najczęstszy błąd w raportach</p>
+<p>„Klienci zapisani do newslettera kupują dwa razy częściej — zapiszmy więc
+wszystkich." Może newsletter rzeczywiście zachęca do zakupów, a może zapisują
+się do niego ci, którzy i tak lubią nasz sklep. Z samych danych historycznych
+tego nie rozstrzygniesz. Firmy sprawdzają takie rzeczy <strong>eksperymentem</strong>
+(testem A/B): losowa połowa klientów dostaje newsletter, losowa połowa nie,
+i porównuje się obie grupy. Dopiero losowanie wyklucza zmienne zakłócające.</p>
+</div>
+<hr />
+<h2 id="od-liczb-do-wnioskow">Od liczb do wniosków<a class="headerlink" href="#od-liczb-do-wnioskow" title="Permanent link">#</a></h2>
+<p>Wynik EDA czyta zwykle ktoś, kto nie zna pandas i nie będzie analizował tabel.
+Dlatego każda analiza kończy się <strong>wnioskiem</strong> — jednym albo dwoma zdaniami,
+które dobrze jest budować według schematu:</p>
+<p><strong>co + ile + w porównaniu z czym + co z tego wynika</strong></p>
+<table>
+<thead>
+<tr>
+<th>Słabo</th>
+<th>Dobrze</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>„Średni czas przejazdu to 20,9 min."</td>
+<td>„Typowy przejazd trwa 14 minut (mediana), a dwie trzecie przejazdów mieści się w darmowych 20 minutach."</td>
+</tr>
+<tr>
+<td>„Są outliery."</td>
+<td>„38 przejazdów (6%) to weekendowe wycieczki powyżej 54 minut. Przynoszą 56% przychodu, więc nie usuwamy ich, tylko warto do nich kierować promocje."</td>
+</tr>
+<tr>
+<td>„Temperatura koreluje z czasem (r = 0,24)."</td>
+<td>„Dłuższe przejazdy w ciepłe dni to efekt weekendu, a nie pogody — w obrębie dni roboczych i weekendów korelacja znika (r ≈ 0,04)."</td>
+</tr>
+<tr>
+<td>„Stacje się różnią."</td>
+<td>„Pole Mokotowskie i Stadion Narodowy to stacje weekendowe (ponad 50% przejazdów w sobotę i niedzielę), więc w piątek trzeba do nich dowieźć rowery."</td>
+</tr>
+</tbody>
+</table>
+<p>Dobry wniosek ma liczbę, porównanie i podpowiada decyzję. Zły — powtarza wynik
+z komórki.</p>
+<hr />
+<h2 id="sciagawka">Ściągawka<a class="headerlink" href="#sciagawka" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Chcę…</th>
+<th>Kod</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wczytać CSV z kolumną daty</td>
+<td><code>pd.read_csv(URL, parse_dates=["data"])</code></td>
+</tr>
+<tr>
+<td>statystyki opisowe</td>
+<td><code>df["kol"].describe()</code></td>
+</tr>
+<tr>
+<td>średnia, mediana, dominanta</td>
+<td><code>.mean()</code>, <code>.median()</code>, <code>.mode()[0]</code></td>
+</tr>
+<tr>
+<td>odchylenie standardowe</td>
+<td><code>.std()</code></td>
+</tr>
+<tr>
+<td>kwantyl (np. Q1)</td>
+<td><code>df["kol"].quantile(0.25)</code></td>
+</tr>
+<tr>
+<td>skośność</td>
+<td><code>df["kol"].skew()</code></td>
+</tr>
+<tr>
+<td>kilka statystyk w grupach</td>
+<td><code>df.groupby("grupa")["kol"].agg(["mean", "median", "std"])</code></td>
+</tr>
+<tr>
+<td>różne statystyki z nazwami</td>
+<td><code>df.groupby("grupa").agg(ile=("id", "count"), suma=("kol", "sum"))</code></td>
+</tr>
+<tr>
+<td>liczebności dwóch kategorii</td>
+<td><code>pd.crosstab(df["a"], df["b"])</code></td>
+</tr>
+<tr>
+<td>udziały w wierszach</td>
+<td><code>pd.crosstab(df["a"], df["b"], normalize="index")</code></td>
+</tr>
+<tr>
+<td>histogram</td>
+<td><code>sns.histplot(df["kol"], bins=30)</code></td>
+</tr>
+<tr>
+<td>pionowa linia na wykresie</td>
+<td><code>plt.axvline(wartosc, color="red", label="opis")</code></td>
+</tr>
+<tr>
+<td>boxplot w grupach</td>
+<td><code>sns.boxplot(data=df, x="kol", y="grupa")</code></td>
+</tr>
+<tr>
+<td>dwa wykresy obok siebie</td>
+<td><code>fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 4))</code>, potem <code>ax=ax1</code></td>
+</tr>
+<tr>
+<td>granice IQR</td>
+<td><code>iqr = q3 - q1</code>, <code>q1 - 1.5 * iqr</code>, <code>q3 + 1.5 * iqr</code></td>
+</tr>
+<tr>
+<td>wartości odstające</td>
+<td><code>df[~df["kol"].between(dolna, gorna)]</code> (<code>~</code> to „nie")</td>
+</tr>
+<tr>
+<td>przyciąć wartości</td>
+<td><code>df["kol"].clip(upper=gorna)</code></td>
+</tr>
+<tr>
+<td>wykres rozrzutu</td>
+<td><code>sns.scatterplot(data=df, x="a", y="b", hue="grupa")</code></td>
+</tr>
+<tr>
+<td>korelacja dwóch kolumn</td>
+<td><code>df["a"].corr(df["b"])</code>, <code>method="spearman"</code></td>
+</tr>
+<tr>
+<td>macierz korelacji</td>
+<td><code>df[["a", "b", "c"]].corr()</code></td>
+</tr>
+<tr>
+<td>mapa ciepła korelacji</td>
+<td><code>sns.heatmap(macierz, annot=True, cmap="coolwarm", vmin=-1, vmax=1)</code></td>
+</tr>
+<tr>
+<td>odsetek prawd w kolumnie logicznej</td>
+<td><code>df["weekend"].mean()</code></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="zadanie-3-co-mowia-dane-12-pkt">Zadanie 3 — Co mówią dane? (12 pkt)<a class="headerlink" href="#zadanie-3-co-mowia-dane-12-pkt" title="Permanent link">#</a></h2>
+<ul>
+<li><strong>Czas:</strong> ok. 60 minut</li>
+<li><strong>Środowisko:</strong> Google Colab</li>
+<li><strong>Oddanie:</strong> notatnik <code>.ipynb</code> na Moodle</li>
+</ul>
+<p>Zarząd „Gadżet24" zamówił na styczeń dashboard sprzedaży. Zanim go zbudujemy,
+chce wiedzieć, co w ogóle warto na nim pokazać. Dostajesz czysty eksport
+wszystkich zamówień z tego roku (do końca listopada) — tym razem nikt po drodze
+niczego nie „poprawiał", więc możesz od razu przejść do analizy.</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/></svg></span> <a href="../dane/zamowienia_2026.csv"><strong>zamowienia_2026.csv</strong></a> —
+  8000 zamówień</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Kolumna</th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>zamowienie_id</code></td>
+<td>numer zamówienia</td>
+</tr>
+<tr>
+<td><code>data</code></td>
+<td>data i godzina złożenia zamówienia</td>
+</tr>
+<tr>
+<td><code>klient_id</code></td>
+<td>identyfikator klienta</td>
+</tr>
+<tr>
+<td><code>miasto</code></td>
+<td>miasto klienta (Warszawa, Kraków, Gdańsk, Wrocław, Poznań, Łódź)</td>
+</tr>
+<tr>
+<td><code>kanal</code></td>
+<td>gdzie złożono zamówienie: <code>www</code> albo <code>aplikacja</code></td>
+</tr>
+<tr>
+<td><code>produkt</code>, <code>kategoria</code></td>
+<td>co kupiono</td>
+</tr>
+<tr>
+<td><code>sztuki</code></td>
+<td>ile sztuk</td>
+</tr>
+<tr>
+<td><code>cena</code></td>
+<td>cena jednej sztuki w złotych</td>
+</tr>
+<tr>
+<td><code>rabat_proc</code></td>
+<td>rabat z kodu rabatowego w procentach (0 = bez kodu)</td>
+</tr>
+<tr>
+<td><code>wartosc</code></td>
+<td>wartość zamówienia po rabacie (sztuki × cena × (1 − rabat))</td>
+</tr>
+<tr>
+<td><code>dostawa_dni</code></td>
+<td>ile dni szła przesyłka</td>
+</tr>
+<tr>
+<td><code>ocena</code></td>
+<td>ocena zamówienia wystawiona przez klienta (1–5); puste, jeśli klient nie ocenił</td>
+</tr>
+</tbody>
+</table>
+<p>Rób części po kolei i <strong>pokaż mi wynik każdej z nich, gdy będzie gotowa</strong> —
+punktacja zależy od tego, ile zdążysz na zajęciach.</p>
+<p>Każdy liczy na <strong>swojej kategorii i swoim mieście</strong> — wariant losujemy tak samo
+jak w Zadaniu 2:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-37-1"><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span id="__span-37-2"><a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+</span><span id="__span-37-3"><a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a><span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>
+</span><span id="__span-37-4"><a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a>
+</span><span id="__span-37-5"><a id="__codelineno-37-5" name="__codelineno-37-5" href="#__codelineno-37-5"></a><span class="n">NR_ALBUMU</span> <span class="o">=</span> <span class="mi">123456</span>   <span class="c1"># ← wpisz swój numer albumu</span>
+</span><span id="__span-37-6"><a id="__codelineno-37-6" name="__codelineno-37-6" href="#__codelineno-37-6"></a>
+</span><span id="__span-37-7"><a id="__codelineno-37-7" name="__codelineno-37-7" href="#__codelineno-37-7"></a><span class="n">KATEGORIE</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Elektronika"</span><span class="p">,</span> <span class="s2">"AGD"</span><span class="p">,</span> <span class="s2">"Dom"</span><span class="p">,</span> <span class="s2">"Akcesoria"</span><span class="p">]</span>
+</span><span id="__span-37-8"><a id="__codelineno-37-8" name="__codelineno-37-8" href="#__codelineno-37-8"></a><span class="n">MIASTA</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"Warszawa"</span><span class="p">,</span> <span class="s2">"Kraków"</span><span class="p">,</span> <span class="s2">"Gdańsk"</span><span class="p">,</span> <span class="s2">"Wrocław"</span><span class="p">,</span> <span class="s2">"Poznań"</span><span class="p">,</span> <span class="s2">"Łódź"</span><span class="p">]</span>
+</span><span id="__span-37-9"><a id="__codelineno-37-9" name="__codelineno-37-9" href="#__codelineno-37-9"></a><span class="n">KATEGORIA</span> <span class="o">=</span> <span class="n">KATEGORIE</span><span class="p">[</span><span class="n">NR_ALBUMU</span> <span class="o">%</span> <span class="mi">4</span><span class="p">]</span>
+</span><span id="__span-37-10"><a id="__codelineno-37-10" name="__codelineno-37-10" href="#__codelineno-37-10"></a><span class="n">MIASTO</span> <span class="o">=</span> <span class="n">MIASTA</span><span class="p">[</span><span class="n">NR_ALBUMU</span> <span class="o">//</span> <span class="mi">4</span> <span class="o">%</span> <span class="mi">6</span><span class="p">]</span>
+</span><span id="__span-37-11"><a id="__codelineno-37-11" name="__codelineno-37-11" href="#__codelineno-37-11"></a>
+</span><span id="__span-37-12"><a id="__codelineno-37-12" name="__codelineno-37-12" href="#__codelineno-37-12"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/metody_analizy_przetwarzania_i_wizualizacji_danych/dane/zamowienia_2026.csv"</span>
+</span><span id="__span-37-13"><a id="__codelineno-37-13" name="__codelineno-37-13" href="#__codelineno-37-13"></a><span class="nb">print</span><span class="p">(</span><span class="n">KATEGORIA</span><span class="p">,</span> <span class="n">MIASTO</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>Elektronika Warszawa
+</span></code></pre></div>
+<h3 id="czesc-1-rozkad-wartosci-zamowienia-ok-25-min">Część 1 — Rozkład wartości zamówienia (ok. 25 min)<a class="headerlink" href="#czesc-1-rozkad-wartosci-zamowienia-ok-25-min" title="Permanent link">#</a></h3>
+<ol>
+<li><strong>Statystyki.</strong> Wczytaj dane do <code>df</code> (kolumna <code>data</code> jako data). Wybierz do
+   <code>moje</code> zamówienia ze swojej kategorii <strong>i</strong> swojego miasta. Dla kolumny
+   <code>wartosc</code> policz statystyki opisowe, medianę i skośność. W komórce tekstowej
+   odpowiedz: czy średnia dobrze opisuje typowe zamówienie w Twoim wariancie?
+   Dlaczego?</li>
+<li><strong>Wykresy.</strong> Narysuj obok siebie histogram i boxplot <code>wartosc</code> dla <code>moje</code>,
+   z tytułami. Na histogramie zaznacz średnią i medianę.</li>
+<li><strong>Wartości odstające.</strong> Wyznacz granice metodą 1,5 × IQR, policz zamówienia
+   odstające (<code>odstajace</code>) i pokaż pięć największych razem z produktem, liczbą
+   sztuk i rabatem. W komórce tekstowej napisz: czy to błędy, czy prawdziwe
+   zamówienia, co z nimi robisz (zostawiasz, usuwasz, przycinasz) i dlaczego.
+   Pokaż, jak zmienia się średnia po Twojej decyzji.</li>
+</ol>
+<p>Komórka sprawdzająca — skopiuj i uruchom:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-39-1"><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"wariant:      </span><span class="si">{</span><span class="n">KATEGORIA</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">MIASTO</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-39-2"><a id="__codelineno-39-2" name="__codelineno-39-2" href="#__codelineno-39-2"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"zamówienia:   </span><span class="si">{</span><span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="si">}</span><span class="s2">   (powinno być (8000, 13))"</span><span class="p">)</span>
+</span><span id="__span-39-3"><a id="__codelineno-39-3" name="__codelineno-39-3" href="#__codelineno-39-3"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"data:         </span><span class="si">{</span><span class="n">df</span><span class="p">[</span><span class="s1">'data'</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="si">}</span><span class="s2">   (powinno być datetime64)"</span><span class="p">)</span>
+</span><span id="__span-39-4"><a id="__codelineno-39-4" name="__codelineno-39-4" href="#__codelineno-39-4"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"przychód:     </span><span class="si">{</span><span class="n">df</span><span class="p">[</span><span class="s1">'wartosc'</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">:</span><span class="s2">,.2f</span><span class="si">}</span><span class="s2">   (powinno być 4,022,548.31)"</span><span class="p">)</span>
+</span><span id="__span-39-5"><a id="__codelineno-39-5" name="__codelineno-39-5" href="#__codelineno-39-5"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"moje:         </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">moje</span><span class="p">)</span><span class="si">}</span><span class="s2"> zamówień, mediana </span><span class="si">{</span><span class="n">moje</span><span class="p">[</span><span class="s1">'wartosc'</span><span class="p">]</span><span class="o">.</span><span class="n">median</span><span class="p">()</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-39-6"><a id="__codelineno-39-6" name="__codelineno-39-6" href="#__codelineno-39-6"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"granice IQR:  </span><span class="si">{</span><span class="n">dolna</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> – </span><span class="si">{</span><span class="n">gorna</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">, odstających: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">odstajace</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span></code></pre></div>
+<h3 id="czesc-2-trzy-pytania-zarzadu-ok-35-min">Część 2 — Trzy pytania zarządu (ok. 35 min)<a class="headerlink" href="#czesc-2-trzy-pytania-zarzadu-ok-35-min" title="Permanent link">#</a></h3>
+<p>Teraz bierzesz <strong>wszystkie</strong> zamówienia ze swojego miasta, ze wszystkich
+kategorii (<code>miasto = df[df["miasto"] == MIASTO]</code>). Odpowiedź na każde pytanie
+to <strong>tabela albo wykres + wniosek w jednym, dwóch zdaniach</strong> — z liczbą
+i porównaniem, tak jak w sekcji „Od liczb do wniosków".</p>
+<ol>
+<li><strong>Kiedy kupujemy?</strong> Który dzień tygodnia przynosi w Twoim mieście największy
+   przychód? Czy to zasługa większej liczby zamówień, czy wyższej wartości
+   zamówienia? (Dla każdego dnia: liczba zamówień, przychód, mediana wartości.)</li>
+<li><strong>Rabaty.</strong> Czy zamówienia z kodem rabatowym są większe? Porównaj zamówienia
+   z rabatem i bez: liczbę zamówień, średnią i medianę liczby sztuk oraz
+   wartości. Dołóż <code>crosstab</code> liczby sztuk z informacją o rabacie (udziały).
+   We wniosku odpowiedz też: czy na tej podstawie można powiedzieć, że rabat
+   <strong>powoduje</strong> większe zakupy?</li>
+<li><strong>Dostawa a ocena.</strong> Czy klienci, którzy dłużej czekają na przesyłkę,
+   wystawiają gorsze oceny? Policz korelację między <code>dostawa_dni</code> a <code>ocena</code>,
+   średnią ocenę dla każdego czasu dostawy i narysuj ją na wykresie. Napisz, na
+   ilu zamówieniach to policzyłeś.</li>
+</ol>
+<p>Komórka sprawdzająca:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-40-1"><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"miasto:          </span><span class="si">{</span><span class="n">MIASTO</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">miasto</span><span class="p">)</span><span class="si">}</span><span class="s2"> zamówień"</span><span class="p">)</span>
+</span><span id="__span-40-2"><a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"z rabatem:       </span><span class="si">{</span><span class="p">(</span><span class="n">miasto</span><span class="p">[</span><span class="s1">'rabat_proc'</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-40-3"><a id="__codelineno-40-3" name="__codelineno-40-3" href="#__codelineno-40-3"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"ocenionych:      </span><span class="si">{</span><span class="n">miasto</span><span class="p">[</span><span class="s1">'ocena'</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-40-4"><a id="__codelineno-40-4" name="__codelineno-40-4" href="#__codelineno-40-4"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"r dostawa–ocena: </span><span class="si">{</span><span class="n">miasto</span><span class="p">[</span><span class="s1">'dostawa_dni'</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">miasto</span><span class="p">[</span><span class="s1">'ocena'</span><span class="p">])</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span></code></pre></div>
+<h3 id="wskazowki">Wskazówki<a class="headerlink" href="#wskazowki" title="Permanent link">#</a></h3>
+<ul>
+<li>Dwa wykresy obok siebie: <code>fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 4))</code>,
+  potem <code>sns.histplot(..., ax=ax1)</code>, <code>ax1.axvline(...)</code>, <code>ax1.set_title(...)</code>
+  i tak samo dla <code>ax2</code>. Na końcu <code>plt.show()</code>.</li>
+<li>Część 1, punkt 3: zanim zdecydujesz, zobacz, <strong>co</strong> kupiono w odstających
+  zamówieniach i ile sztuk. Dziesiątki sztuk jednego produktu to raczej firma niż
+  błąd — a drogi produkt w jednej sztuce to po prostu drogi produkt.</li>
+<li>Część 2, punkt 1: dzień tygodnia to <code>df["data"].dt.day_of_week</code> (0 =
+  poniedziałek). Grupuj po liczbach i dopiero na końcu nadaj polskie nazwy,
+  jak w tabeli przestawnej z zajęć 2.</li>
+<li>Część 2, punkt 2: kolumnę logiczną zrobisz warunkiem
+  <code>miasto["rabat_proc"] &gt; 0</code> — możesz grupować bezpośrednio po nim. Do porównania
+  rozkładu sztuk w obu grupach pasuje <code>normalize="columns"</code>. Zamówienia firmowe
+  mają po kilkadziesiąt sztuk — żeby tabela nie miała 20 wierszy, przytnij
+  liczbę sztuk: <code>miasto["sztuki"].clip(upper=5)</code> (5 = „5 i więcej").</li>
+<li>Część 2, punkt 3: <code>ocena</code> ma braki. <code>corr()</code>, <code>mean()</code> i <code>groupby</code> pomijają je
+  same, ale we wniosku podaj, ilu zamówień dotyczy wynik. Do wykresu wystarczy
+  <code>.plot(marker="o")</code> na wyniku <code>groupby</code> albo <code>sns.barplot</code>. Zastanów się, czy
+  wnioski z rzadkich czasów dostawy (kilka zamówień) są wiarygodne.</li>
+<li>Wniosek to nie opis komórki. „Niedziela: 312 zamówień" to wynik. „Niedziela
+  daje 21% tygodniowego przychodu, o połowę więcej niż sobota — tego dnia warto
+  wysyłać newsletter" to wniosek.</li>
+<li>Wynik się nie zgadza? <strong>Runtime → Restart and run all</strong> — bardzo często winna
+  jest komórka uruchomiona dwa razy albo wcale.</li>
+</ul>
+<h3 id="punktacja-12-pkt">Punktacja (12 pkt)<a class="headerlink" href="#punktacja-12-pkt" title="Permanent link">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Punkty</th>
+<th>Za co</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>12 pkt</strong></td>
+<td>obie części zrobione <strong>na zajęciach</strong> i pokazane prowadzącemu</td>
+</tr>
+<tr>
+<td><strong>8 pkt</strong></td>
+<td>jedna z dwóch części zrobiona <strong>na zajęciach</strong> i pokazana prowadzącemu</td>
+</tr>
+<tr>
+<td><strong>4 pkt</strong></td>
+<td>zadanie dokończone po zajęciach i wysłane na Moodle <strong>w terminie</strong></td>
+</tr>
+<tr>
+<td><strong>0 pkt</strong></td>
+<td>brak rozwiązania albo wysłane po terminie</td>
+</tr>
+</tbody>
+</table>
+<p>Termin przesłania na Moodle: <strong>2027-01-23</strong> (dzień przed kolejnymi zajęciami).</p>
+<div class="admonition danger">
+<p class="admonition-title">Serio, róbcie to na zajęciach</p>
+<p>Ta sama godzina pracy jest warta 12 pkt tu i teraz albo 4 pkt w domu. Mamy
+tylko cztery zadania w całym semestrze, więc każde z nich to 12% oceny
+końcowej. Jestem na sali po to, żeby Wam pomagać — korzystajcie z tego,
+zamiast walczyć z tym samym problemem wieczorem w domu.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "toc.integrate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Skopiowano do schowka", "clipboard.copy": "Kopiuj do schowka", "search.result.more.one": "1 wi\u0119cej na tej stronie", "search.result.more.other": "# wi\u0119cej na tej stronie", "search.result.none": "Brak wynik\u00f3w wyszukiwania", "search.result.one": "Wyniki wyszukiwania: 1", "search.result.other": "Wyniki wyszukiwania: #", "search.result.placeholder": "Zacznij pisa\u0107, aby szuka\u0107", "search.result.term.missing": "Brak", "select.version": "Wybierz wersj\u0119"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

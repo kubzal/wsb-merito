@@ -1,0 +1,4657 @@
+
+<!doctype html>
+<html lang="pl" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science/zajecia_4/">
+      
+      
+        <link rel="prev" href="../zajecia_3/">
+      
+      
+        <link rel="next" href="../../data_science_w_pythonie/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Zajęcia 4 - Jakub Zalewski - WSB Merito</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#zajecia-4" class="md-skip">
+          Przejdź do treści
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Nagłówek">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-header__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Jakub Zalewski - WSB Merito
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Zajęcia 4
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Szukaj" placeholder="Szukaj" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Szukaj">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Wyczyść" aria-label="Wyczyść" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicjowanie wyszukiwania
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Zakładki" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Hello world!
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active md-tabs__item--nested">
+      <a href="../" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Semestr zimowy 2026/27
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+            
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../" class="md-tabs__dropdown-link md-tabs__dropdown-link--active">
+              Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../data_science_w_pythonie/" class="md-tabs__dropdown-link">
+              Data Science w Pythonie
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/" class="md-tabs__dropdown-link">
+              Metody analizy, przetwarzania i wizualizacji danych
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../systemy_big_data/" class="md-tabs__dropdown-link">
+              Systemy BIG DATA
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../uczenie_glebokie/" class="md-tabs__dropdown-link">
+              Uczenie głębokie
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item md-tabs__item--nested">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Archiwum
+
+      </a>
+      <ul class="md-tabs__dropdown">
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/jakosc_aplikacji/" class="md-tabs__dropdown-link">
+              Jakość aplikacji
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-tabs__dropdown-link">
+              Programowanie stron internetowych 2
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-tabs__dropdown-link">
+              Programowanie wysokopoziomowe
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/programowanie_zaawansowane/" class="md-tabs__dropdown-link">
+              Programowanie zaawansowane
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/python_w_data_science/" class="md-tabs__dropdown-link">
+              Python dla Data Science
+            </a>
+          </li>
+        
+          
+          
+          <li class="md-tabs__dropdown-item">
+            <a href="../../../archiwum/zarzadzanie_big_data/" class="md-tabs__dropdown-link">
+              Zarządzanie Big Data
+            </a>
+          </li>
+        
+      </ul>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Nawigacja" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Jakub Zalewski - WSB Merito" class="md-nav__button md-logo" aria-label="Jakub Zalewski - WSB Merito" data-md-component="logo">
+      
+  <img src="../../../images/favicon.ico" alt="logo">
+
+    </a>
+    Jakub Zalewski - WSB Merito
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/kubzal/wsb-merito" title="Przejdź do repozytorium" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    kubzal/wsb-merito
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hello world!
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Semestr zimowy 2026/27
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Semestr zimowy 2026/27
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_1" id="__nav_2_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Spis treści">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Spis treści
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#pierwszy-model-uczenia-maszynowego-prognoza-zamiast-opisu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pierwszy model uczenia maszynowego — prognoza zamiast opisu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#plan-na-dzis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Plan na dziś
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#od-opisu-do-prognozy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Od opisu do prognozy
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Od opisu do prognozy">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dane-na-ktorych-pracujemy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dane, na których pracujemy
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pierwszy-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pierwszy model
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Pierwszy model">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rozpoznanie-terenu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rozpoznanie terenu
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#przygotowanie-model-rozumie-tylko-liczby" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Przygotowanie: model rozumie tylko liczby
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#podzia-na-dane-uczace-i-testowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Podział na dane uczące i testowe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#drzewo-decyzyjne" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Drzewo decyzyjne
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#prognoza-dla-nowych-klientow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prognoza dla nowych klientów
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#przerwa-10-minut" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Przerwa — 10 minut
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#jak-czyta-sie-drzewo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jak czyta się drzewo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Jak czyta się drzewo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ktore-cechy-byy-wazne" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Które cechy były ważne
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#skutecznosc-ktora-kamie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Skuteczność, która kłamie
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Skuteczność, która kłamie">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#model-bazowy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model bazowy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#macierz-pomyek" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Macierz pomyłek
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ile-to-jest-warte-w-zotowkach" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ile to jest warte w złotówkach
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#przeuczenie-drzewo-ktore-wykuo-odpowiedzi-na-pamiec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Przeuczenie — drzewo, które wykuło odpowiedzi na pamięć
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kiedy-model-jest-dobry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kiedy model jest dobry
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sciagawka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ściągawka
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#zadanie-4-komu-bank-powinien-dac-kredyt-12-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Zadanie 4 — Komu bank powinien dać kredyt? (12 pkt)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Zadanie 4 — Komu bank powinien dać kredyt? (12 pkt)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#czesc-1-dane-i-model-bazowy-ok-25-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 1 — dane i model bazowy (ok. 25 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#czesc-2-drzewo-i-ocena-ok-35-min" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Część 2 — drzewo i ocena (ok. 35 min)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wskazowki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wskazówki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#punktacja-12-pkt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Punktacja (12 pkt)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#test-koncowy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Test końcowy
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science w Pythonie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Science w Pythonie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_science_w_pythonie/zajecia_7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Metody analizy, przetwarzania i wizualizacji danych
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metody_analizy_przetwarzania_i_wizualizacji_danych/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systemy BIG DATA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Systemy BIG DATA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systemy_big_data/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Uczenie głębokie
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Uczenie głębokie
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../uczenie_glebokie/zajecia_7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../zarzadzanie_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Archiwum
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Archiwum
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jakość aplikacji
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Jakość aplikacji
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/jakosc_aplikacji/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie stron internetowych 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie stron internetowych 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/projekt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projekt końcowy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_stron_internetowych_2/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie wysokopoziomowe
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie wysokopoziomowe
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_wysokopoziomowe/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programowanie zaawansowane
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programowanie zaawansowane
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/programowanie_zaawansowane/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python dla Data Science
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python dla Data Science
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/python_w_data_science/zajecia_6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zarządzanie Big Data
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Zarządzanie Big Data
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/projekt_zaliczeniowy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Praca projektowa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../archiwum/zarzadzanie_big_data/zajecia_4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zajęcia 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="zajecia-4">Zajęcia 4<a class="headerlink" href="#zajecia-4" title="Permanent link">#</a></h1>
+<h2 id="pierwszy-model-uczenia-maszynowego-prognoza-zamiast-opisu">Pierwszy model uczenia maszynowego — prognoza zamiast opisu<a class="headerlink" href="#pierwszy-model-uczenia-maszynowego-prognoza-zamiast-opisu" title="Permanent link">#</a></h2>
+<p>Przez trzy zajęcia pytaliśmy dane, <strong>co się wydarzyło</strong>: gdzie spadła sprzedaż, ile
+zarabia typowy pracownik, który kanał przyprowadza najlepszych klientów. Dziś
+pierwszy raz zapytamy, <strong>co się wydarzy</strong> — i odpowiedzi nie wymyślimy sami, tylko
+każemy ją znaleźć komputerowi.</p>
+<p>To jest uczenie maszynowe. Brzmi groźnie, ale model, który dziś zbudujemy —
+<strong>drzewo decyzyjne</strong> — to po prostu kilka pytań typu „tak/nie", które komputer
+sam wybrał, oglądając przykłady z przeszłości. Da się je przeczytać jak zagnieżdżone
+<code>JEŻELI</code> z Excela. A najważniejsza lekcja dnia jest ekonomiczna, nie informatyczna:
+<strong>model z 90% skuteczności może być wart dokładnie zero złotych</strong>.</p>
+<p>Po dzisiejszych zajęciach będziesz w stanie:</p>
+<ul>
+<li>wyjaśnić, czym model predykcyjny różni się od analizy opisowej i czym są
+  <strong>cechy</strong> i <strong>zmienna celu</strong>,</li>
+<li>podzielić dane na uczące i testowe — i wyjaśnić, po co,</li>
+<li>wytrenować drzewo decyzyjne w scikit-learn i odczytać z niego reguły,</li>
+<li>porównać model z <strong>modelem bazowym</strong> i przeczytać <strong>macierz pomyłek</strong>,</li>
+<li>rozpoznać <strong>przeuczenie</strong> i ocenić model w złotówkach, a nie tylko w procentach.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Przykłady z zajęć w Colabie</p>
+<p>Cały materiał jest też w gotowym notatniku — z kodem do uruchomienia.
+Otwórz go i uruchamiaj komórki po kolei, czytając materiał. Żeby zachować
+swoje zmiany, zapisz kopię: <strong>Plik → Zapisz kopię na Dysku</strong>.</p>
+<p><a href="https://colab.research.google.com/github/kubzal/wsb-merito/blob/main/notebooks/semestr_zimowy_2026_27/data_science/zajecia_4.ipynb"><img alt="Open In Colab" src="https://colab.research.google.com/assets/colab-badge.svg" /></a></p>
+</div>
+<hr />
+<h2 id="plan-na-dzis">Plan na dziś<a class="headerlink" href="#plan-na-dzis" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Blok</th>
+<th>Czas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Od opisu do prognozy</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Pierwszy model: dane, podział, drzewo</td>
+<td>20 min</td>
+</tr>
+<tr>
+<td>Przerwa</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Jak czyta się drzewo</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Skuteczność, która kłamie</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td><strong>Zadanie 4</strong></td>
+<td><strong>60 min</strong></td>
+</tr>
+<tr>
+<td><strong>Test końcowy na Moodle</strong> (zajęcia 1–3)</td>
+<td><strong>60 min</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="od-opisu-do-prognozy">Od opisu do prognozy<a class="headerlink" href="#od-opisu-do-prognozy" title="Permanent link">#</a></h2>
+<p>Na koniec zajęć 3 była ta tabela:</p>
+<table>
+<thead>
+<tr>
+<th>Analityka opisowa</th>
+<th>Analityka predykcyjna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Co się wydarzyło?</td>
+<td>Co się prawdopodobnie wydarzy?</td>
+</tr>
+<tr>
+<td>Ilu klientów przestało kupować?</td>
+<td><strong>Który</strong> klient przestanie kupować w przyszłym miesiącu?</td>
+</tr>
+<tr>
+<td>średnie, grupy, wykresy</td>
+<td>modele uczenia maszynowego</td>
+</tr>
+</tbody>
+</table>
+<p>Jak komputer ma przewidzieć, kto odejdzie? Można napisać reguły samemu: „jeśli
+klient przychodzi rzadko, to pewnie odejdzie". Tylko co znaczy „rzadko" — dwa
+razy w miesiącu? Pięć? I czy ważniejsze jest to, czy rodzaj karnetu?</p>
+<p><strong>Uczenie maszynowe</strong> odwraca kolejność: dajesz komputerowi <strong>przykłady
+z przeszłości, w których znasz już odpowiedź</strong>, a on sam szuka reguł, które
+najlepiej je rozdzielają. Potem stosuje te reguły do nowych przypadków, w których
+odpowiedzi jeszcze nie znasz.</p>
+<table>
+<thead>
+<tr>
+<th>Pojęcie</th>
+<th>Co to jest</th>
+<th>U nas dziś</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>cechy</strong> (<em>features</em>, <code>X</code>)</td>
+<td>informacje, które znasz w chwili podejmowania decyzji</td>
+<td>wiek, staż, karnet, liczba wizyt</td>
+</tr>
+<tr>
+<td><strong>zmienna celu</strong> (<em>target</em>, <code>y</code>)</td>
+<td>to, co chcesz przewidzieć</td>
+<td>czy klient zrezygnował</td>
+</tr>
+<tr>
+<td><strong>klasyfikacja</strong></td>
+<td>cel to kategoria</td>
+<td>odejdzie / zostanie, spłaci / nie spłaci</td>
+</tr>
+<tr>
+<td><strong>regresja</strong></td>
+<td>cel to liczba</td>
+<td>ile klient wyda w przyszłym roku</td>
+</tr>
+</tbody>
+</table>
+<p>Dziś robimy klasyfikację — i to najprostszą: dwie kategorie, „tak" albo „nie".</p>
+<h3 id="dane-na-ktorych-pracujemy">Dane, na których pracujemy<a class="headerlink" href="#dane-na-ktorych-pracujemy" title="Permanent link">#</a></h3>
+<p><strong>MeritoFit</strong> to sieć klubów fitness. Klienci kupują karnet miesięczny albo
+roczny. Każdej jesieni część z nich rezygnuje — a dział obsługi klienta ma czas
+zadzwonić co miesiąc do ok. 100 osób z ofertą (darmowy trening z trenerem,
+rabat na kolejny miesiąc). Pytanie brzmi: <strong>do kogo dzwonić?</strong></p>
+<p>Mamy dane o 2000 członków ze stanu na koniec sierpnia 2026 r. i wiemy, kto
+z nich zrezygnował do końca listopada:</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/></svg></span> <a href="../dane/czlonkowie_fitness_2026.csv"><strong>czlonkowie_fitness_2026.csv</strong></a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Kolumna</th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>klient_id</code></td>
+<td>identyfikator członka klubu</td>
+</tr>
+<tr>
+<td><code>wiek</code></td>
+<td>wiek (lata)</td>
+</tr>
+<tr>
+<td><code>staz_mies</code></td>
+<td>od ilu miesięcy jest członkiem klubu</td>
+</tr>
+<tr>
+<td><code>karnet</code></td>
+<td><code>miesięczny</code> albo <code>roczny</code></td>
+</tr>
+<tr>
+<td><code>wizyty_mies</code></td>
+<td>ile razy był w klubie w sierpniu</td>
+</tr>
+<tr>
+<td><code>zajecia_grupowe</code></td>
+<td>czy chodzi na zajęcia grupowe: <code>tak</code> / <code>nie</code></td>
+</tr>
+<tr>
+<td><code>zrezygnowal</code></td>
+<td><strong>1</strong> — zrezygnował do końca listopada, <strong>0</strong> — nadal jest członkiem</td>
+</tr>
+</tbody>
+</table>
+<p>Ostatnia kolumna to <strong>zmienna celu</strong>. Pozostałe — poza identyfikatorem — to
+kandydaci na <strong>cechy</strong>.</p>
+<hr />
+<h2 id="pierwszy-model">Pierwszy model<a class="headerlink" href="#pierwszy-model" title="Permanent link">#</a></h2>
+<h3 id="rozpoznanie-terenu">Rozpoznanie terenu<a class="headerlink" href="#rozpoznanie-terenu" title="Permanent link">#</a></h3>
+<p>Lista kontrolna EDA z zajęć 3 obowiązuje zawsze — także przed modelem. Tu dane
+są czyste, więc ograniczymy się do najważniejszego: jak wygląda zmienna celu
+i czym różnią się obie grupy.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science/dane/czlonkowie_fitness_2026.csv"</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">URL</span><span class="p">)</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>  klient_id  wiek  staz_mies      karnet  wizyty_mies zajecia_grupowe  \
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>0     M0001    22         18  miesięczny            5             tak
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>1     M0002    18         11  miesięczny            1             tak
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>2     M0003    38          5      roczny            7             tak
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>3     M0004    20         10      roczny           10             nie
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>4     M0005    33         12  miesięczny           11             nie
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>   zrezygnowal
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>0            0
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>1            1
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>2            0
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>3            0
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>4            0
+</span></code></pre></div>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">df</span><span class="p">[</span><span class="s2">"zrezygnowal"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">(</span><span class="n">normalize</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>zrezygnowal
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>0    0.7835
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>1    0.2165
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>Name: proportion, dtype: float64
+</span></code></pre></div>
+<p><code>normalize=True</code> zamienia liczby na udziały. <strong>78% klientów zostaje, 22%
+odchodzi.</strong> Zapamiętaj te 78% — wrócą po przerwie i zepsują nam humor.</p>
+<p>Czym różnią się ci, którzy odeszli? Średnie w obu grupach — <code>groupby</code> z zajęć 1:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"zrezygnowal"</span><span class="p">)[[</span><span class="s2">"wiek"</span><span class="p">,</span> <span class="s2">"staz_mies"</span><span class="p">,</span> <span class="s2">"wizyty_mies"</span><span class="p">]]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>             wiek  staz_mies  wizyty_mies
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>zrezygnowal
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>0            33.0       14.5         10.5
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>1            33.1       13.8          3.8
+</span></code></pre></div>
+<p>Wiek i staż prawie takie same. Za to liczba wizyt — <strong>10,5 kontra 3,8</strong>. Ci,
+którzy odchodzą, przestali przychodzić już w sierpniu. A kolumny tekstowe?
+Średnia z zer i jedynek to odsetek (trik z zajęć 3):</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"karnet"</span><span class="p">)[</span><span class="s2">"zrezygnowal"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"zajecia_grupowe"</span><span class="p">)[</span><span class="s2">"zrezygnowal"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>karnet
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>miesięczny    0.29
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>roczny        0.08
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>Name: zrezygnowal, dtype: float64
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>zajecia_grupowe
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>nie    0.26
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>tak    0.14
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>Name: zrezygnowal, dtype: float64
+</span></code></pre></div>
+<p>Z karnetem miesięcznym rezygnuje 29%, z rocznym — 8% (roczny trudniej po prostu
+porzucić). Na zajęciach grupowych — 14% wobec 26%. Pytanie, które chcemy zadać
+modelowi: <strong>jak to wszystko połączyć w jedną decyzję o konkretnym kliencie?</strong></p>
+<h3 id="przygotowanie-model-rozumie-tylko-liczby">Przygotowanie: model rozumie tylko liczby<a class="headerlink" href="#przygotowanie-model-rozumie-tylko-liczby" title="Permanent link">#</a></h3>
+<p>Drzewo w scikit-learn nie wie, co znaczy „roczny" albo „tak". Zamieniamy tekst na
+zera i jedynki — maską, którą znasz od zajęć 1:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">df</span><span class="p">[</span><span class="s2">"karnet_roczny"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"karnet"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"roczny"</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="n">df</span><span class="p">[</span><span class="s2">"grupowe"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"zajecia_grupowe"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"tak"</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="n">cechy</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"wiek"</span><span class="p">,</span> <span class="s2">"staz_mies"</span><span class="p">,</span> <span class="s2">"wizyty_mies"</span><span class="p">,</span> <span class="s2">"karnet_roczny"</span><span class="p">,</span> <span class="s2">"grupowe"</span><span class="p">]</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="n">X</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">cechy</span><span class="p">]</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="n">y</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"zrezygnowal"</span><span class="p">]</span>
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="n">X</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>   wiek  staz_mies  wizyty_mies  karnet_roczny  grupowe
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>0    22         18            5              0        1
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>1    18         11            1              0        1
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>2    38          5            7              1        1
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>3    20         10           10              1        0
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>4    33         12           11              0        0
+</span></code></pre></div>
+<ul>
+<li><code>(df["karnet"] == "roczny")</code> daje <code>True</code>/<code>False</code>, a <code>.astype(int)</code> zamienia to
+  na <code>1</code>/<code>0</code>.</li>
+<li><code>X</code> (wielka litera) to tabela z cechami, <code>y</code> (mała) — kolumna z odpowiedziami.
+  Tak się to nazywa w każdym poradniku na świecie, więc trzymamy się konwencji.</li>
+<li><code>klient_id</code> nie jest cechą — numer klienta nic nie mówi o tym, czy odejdzie.</li>
+</ul>
+<h3 id="podzia-na-dane-uczace-i-testowe">Podział na dane uczące i testowe<a class="headerlink" href="#podzia-na-dane-uczace-i-testowe" title="Permanent link">#</a></h3>
+<p>Wyobraź sobie egzamin, na którym prowadzący daje <strong>dokładnie te same pytania</strong>, co
+w zestawie do ćwiczeń. Student, który wykuł odpowiedzi na pamięć, dostanie 100%,
+choć nic nie rozumie. Żeby sprawdzić, czy ktoś naprawdę umie, trzeba dać mu
+pytania, <strong>których wcześniej nie widział</strong>.</p>
+<p>Z modelem jest tak samo. Dlatego chowamy przed nim część klientów — model uczy się
+na 75% danych (<strong>dane uczące</strong>), a oceniamy go na pozostałych 25% (<strong>dane
+testowe</strong>), których nie widział:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">train_test_split</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="n">X_train</span><span class="p">,</span> <span class="n">X_test</span><span class="p">,</span> <span class="n">y_train</span><span class="p">,</span> <span class="n">y_test</span> <span class="o">=</span> <span class="n">train_test_split</span><span class="p">(</span>
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>    <span class="n">X</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">test_size</span><span class="o">=</span><span class="mf">0.25</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span> <span class="n">stratify</span><span class="o">=</span><span class="n">y</span>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="p">)</span>
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="nb">print</span><span class="p">(</span><span class="n">X_train</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">X_test</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="nb">print</span><span class="p">(</span><span class="n">y_train</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="n">y_test</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>(1500, 5) (500, 5)
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>0.217 0.216
+</span></code></pre></div>
+<ul>
+<li><code>sklearn</code> to biblioteka <strong>scikit-learn</strong> — standard uczenia maszynowego
+  w Pythonie, tak jak pandas jest standardem tabel. W Colabie jest już
+  zainstalowana.</li>
+<li>Funkcja zwraca <strong>cztery</strong> rzeczy naraz: cechy uczące, cechy testowe, odpowiedzi
+  uczące, odpowiedzi testowe. Kolejność jest zawsze ta sama.</li>
+<li><code>test_size=0.25</code> — 25% na test: 1500 klientów do nauki, 500 do sprawdzenia.</li>
+<li><code>random_state=42</code> — podział jest losowy, ale ta liczba sprawia, że za każdym
+  razem (i u każdego z Was) wylosuje się <strong>ten sam</strong> podział. Dzięki temu Twoje
+  wyniki będą takie same jak moje.</li>
+<li><code>stratify=y</code> — pilnuje, żeby w obu częściach był ten sam odsetek odchodzących
+  (widać: 21,7% i 21,6%).</li>
+</ul>
+<h3 id="drzewo-decyzyjne">Drzewo decyzyjne<a class="headerlink" href="#drzewo-decyzyjne" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.tree</span><span class="w"> </span><span class="kn">import</span> <span class="n">DecisionTreeClassifier</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="n">model</span> <span class="o">=</span> <span class="n">DecisionTreeClassifier</span><span class="p">(</span><span class="n">max_depth</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="n">model</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">)</span>
+</span></code></pre></div>
+<p>Dwie linijki, dwa kroki:</p>
+<ul>
+<li><strong>tworzymy</strong> pusty model: drzewo, które może zadać najwyżej <strong>3 pytania</strong> pod
+  rząd (<code>max_depth=3</code>),</li>
+<li><strong>uczymy</strong> go: <code>fit</code> to moment, w którym drzewo ogląda 1500 klientów
+  i szuka pytań, które najlepiej oddzielają odchodzących od zostających.</li>
+</ul>
+<p>Teraz prognoza dla klientów testowych — których model nie widział:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="n">prognozy</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X_test</span><span class="p">)</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"prawda"</span><span class="p">:</span> <span class="n">y_test</span><span class="o">.</span><span class="n">values</span><span class="p">[:</span><span class="mi">10</span><span class="p">],</span> <span class="s2">"prognoza"</span><span class="p">:</span> <span class="n">prognozy</span><span class="p">[:</span><span class="mi">10</span><span class="p">]})</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>   prawda  prognoza
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>0       0         0
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>1       0         0
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>2       0         0
+</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>3       1         1
+</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>4       0         0
+</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a>5       1         1
+</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a>6       0         1
+</span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a>7       0         0
+</span><span id="__span-14-10"><a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a>8       0         0
+</span><span id="__span-14-11"><a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a>9       1         1
+</span></code></pre></div>
+<p>Dziesięciu pierwszych klientów testowych: w kolumnie <code>prawda</code> to, co się
+naprawdę stało, w <code>prognoza</code> — co przewidział model. Prawie wszędzie się
+zgadza. Ile to jest w procentach na wszystkich 500?</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="n">skutecznosc</span> <span class="o">=</span> <span class="p">(</span><span class="n">prognozy</span> <span class="o">==</span> <span class="n">y_test</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">skutecznosc</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>0.894
+</span></code></pre></div>
+<p>Porównanie daje <code>True</code> tam, gdzie model trafił, a średnia z <code>True</code>/<code>False</code> to
+odsetek trafień — ten sam trik co przy odsetku braków na zajęciach 3. <strong>Model
+trafia w 89% przypadków.</strong> Brzmi świetnie. Czy na pewno? Wrócimy do tego po
+przerwie.</p>
+<div class="admonition note">
+<p class="admonition-title">Skuteczność — jedno słowo, kilka nazw</p>
+<p>Odsetek trafnych prognoz to po angielsku <em>accuracy</em>. Po polsku spotkasz
+„skuteczność", „dokładność" i „trafność" — to ta sama miara. Scikit-learn
+liczy ją też sam: <code>model.score(X_test, y_test)</code> daje dokładnie to samo.</p>
+</div>
+<h3 id="prognoza-dla-nowych-klientow">Prognoza dla nowych klientów<a class="headerlink" href="#prognoza-dla-nowych-klientow" title="Permanent link">#</a></h3>
+<p>Po to w ogóle budujemy model. Dwóch nowych klientów z września:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="n">nowi</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>    <span class="s2">"wiek"</span><span class="p">:</span> <span class="p">[</span><span class="mi">24</span><span class="p">,</span> <span class="mi">45</span><span class="p">],</span>
+</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>    <span class="s2">"staz_mies"</span><span class="p">:</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">30</span><span class="p">],</span>
+</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>    <span class="s2">"wizyty_mies"</span><span class="p">:</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">12</span><span class="p">],</span>
+</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a>    <span class="s2">"karnet_roczny"</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+</span><span id="__span-17-6"><a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a>    <span class="s2">"grupowe"</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+</span><span id="__span-17-7"><a id="__codelineno-17-7" name="__codelineno-17-7" href="#__codelineno-17-7"></a><span class="p">})</span>
+</span><span id="__span-17-8"><a id="__codelineno-17-8" name="__codelineno-17-8" href="#__codelineno-17-8"></a>
+</span><span id="__span-17-9"><a id="__codelineno-17-9" name="__codelineno-17-9" href="#__codelineno-17-9"></a><span class="nb">print</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">nowi</span><span class="p">))</span>
+</span><span id="__span-17-10"><a id="__codelineno-17-10" name="__codelineno-17-10" href="#__codelineno-17-10"></a><span class="nb">print</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">predict_proba</span><span class="p">(</span><span class="n">nowi</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>[1 0]
+</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>[[0.41 0.59]
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a> [0.97 0.03]]
+</span></code></pre></div>
+<ul>
+<li><code>predict</code> daje gotową odpowiedź: pierwszy klient <strong>odejdzie</strong> (1), drugi
+  <strong>zostanie</strong> (0).</li>
+<li><code>predict_proba</code> daje <strong>pewność</strong> modelu: dwie kolumny — szansa na „zostanie"
+  i szansa na „odejdzie". Pierwszy klient: 59% na odejście, drugi: 3%.</li>
+</ul>
+<p>Dla działu obsługi <code>predict_proba</code> jest cenniejsze niż samo „tak/nie": wystarczy
+posortować wszystkich klientów po szansie odejścia i dzwonić od góry, aż
+skończy się czas.</p>
+<hr />
+<h2 id="przerwa-10-minut">Przerwa — 10 minut<a class="headerlink" href="#przerwa-10-minut" title="Permanent link">#</a></h2>
+<hr />
+<h2 id="jak-czyta-sie-drzewo">Jak czyta się drzewo<a class="headerlink" href="#jak-czyta-sie-drzewo" title="Permanent link">#</a></h2>
+<p>Drzewo decyzyjne ma ogromną zaletę: można je <strong>narysować i przeczytać</strong>.</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.tree</span><span class="w"> </span><span class="kn">import</span> <span class="n">plot_tree</span>
+</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>
+</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">8</span><span class="p">))</span>
+</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a><span class="n">plot_tree</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">feature_names</span><span class="o">=</span><span class="n">cechy</span><span class="p">,</span> <span class="n">class_names</span><span class="o">=</span><span class="p">[</span><span class="s2">"zostaje"</span><span class="p">,</span> <span class="s2">"odchodzi"</span><span class="p">],</span>
+</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>          <span class="n">filled</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">impurity</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">proportion</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">rounded</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</span></code></pre></div>
+<p><img alt="Drzewo decyzyjne o głębokości 3 dla klientów MeritoFit" src="../obrazki/zajecia_4_drzewo.png" /></p>
+<p>Każdy prostokąt to jedno pytanie (albo — na samym dole — odpowiedź):</p>
+<ul>
+<li><strong>pierwsza linijka</strong> — pytanie, np. <code>wizyty_mies &lt;= 5.5</code>. Jeśli odpowiedź
+  brzmi <strong>tak</strong>, idziesz w <strong>lewo</strong>, jeśli <strong>nie</strong> — w <strong>prawo</strong>,</li>
+<li><code>samples</code> — jaki procent klientów uczących trafia do tego prostokąta,</li>
+<li><code>value</code> — jaki odsetek z nich został, a jaki odszedł,</li>
+<li><code>class</code> — co model przewiduje dla tej grupy (to, czego jest więcej),</li>
+<li>kolor — pomarańczowy to „zostaje", niebieski to „odchodzi"; im mocniejszy,
+  tym model pewniejszy.</li>
+</ul>
+<p>Czytamy od góry. W korzeniu (najwyższy prostokąt) jest 100% klientów, z czego
+22% odeszło — to nasz znany odsetek. Pierwsze pytanie, które drzewo wybrało
+<strong>samo</strong>, spośród wszystkich cech i wszystkich możliwych progów, to: <strong>czy klient
+był w sierpniu najwyżej 5 razy?</strong> Potem: <strong>czy ma karnet miesięczny?</strong>
+(<code>karnet_roczny &lt;= 0.5</code> to po prostu „karnet_roczny to 0"). I to w zasadzie
+wszystko — model przewiduje „odchodzi" tylko w dwóch niebieskich liściach na
+dole po lewej, a oba znaczą to samo:</p>
+<div class="admonition success">
+<p class="admonition-title">Reguła, którą znalazł model</p>
+<p><strong>Najwyżej 5 wizyt w miesiącu i karnet miesięczny → odejdzie.</strong>
+Wszyscy pozostali → zostaną.</p>
+</div>
+<p>Skoro dwa liście z lewej mówią to samo („odchodzi"), po co drzewo w ogóle je
+rozdzieliło? Bo różnią się <strong>pewnością</strong>: wśród tych, którzy byli najwyżej 2 razy,
+odchodzi ponad 80%, a wśród tych z 3–5 wizytami — niecałe 60%. Prognoza ta sama,
+ale <code>predict_proba</code> już nie.</p>
+<p>To samo da się zapisać w Excelu zagnieżdżonym <code>JEŻELI</code> (kolumna <code>E</code> to wizyty,
+<code>D</code> to karnet):</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>=JEŻELI(ORAZ(E2&lt;=5; D2="miesięczny"); "odejdzie"; "zostanie")
+</span></code></pre></div>
+<p>Różnica jest taka, że tę regułę — łącznie z progiem 5 wizyt — <strong>znalazł model</strong>,
+oglądając 1500 przykładów. Nikt mu jej nie podpowiedział.</p>
+<h3 id="ktore-cechy-byy-wazne">Które cechy były ważne<a class="headerlink" href="#ktore-cechy-byy-wazne" title="Permanent link">#</a></h3>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">feature_importances_</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">cechy</span><span class="p">)</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>wizyty_mies      0.74
+</span><span id="__span-22-2"><a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>karnet_roczny    0.25
+</span><span id="__span-22-3"><a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a>staz_mies        0.01
+</span><span id="__span-22-4"><a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>wiek             0.00
+</span><span id="__span-22-5"><a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a>grupowe          0.00
+</span><span id="__span-22-6"><a id="__codelineno-22-6" name="__codelineno-22-6" href="#__codelineno-22-6"></a>dtype: float64
+</span></code></pre></div>
+<p><strong>Ważność cech</strong> mówi, jaki udział w rozdzielaniu klientów miała każda cecha
+(razem 100%). Wizyty — trzy czwarte, karnet — jedna czwarta, reszta prawie nic.</p>
+<p>Ciekawe jest to, co dostało <strong>zero</strong>: zajęcia grupowe. Przed przerwą widzieliśmy,
+że na zajęciach grupowych rezygnuje 14%, a bez nich 26%. Czemu drzewo je
+zignorowało? Bo ci, którzy chodzą na zajęcia grupowe, <strong>częściej przychodzą do
+klubu</strong> — a to drzewo już wie z liczby wizyt. Zajęcia grupowe nie wnoszą nowej
+informacji.</p>
+<div class="admonition danger">
+<p class="admonition-title">Model to nie przyczynowość</p>
+<p>Drzewo mówi: rzadko przychodzący klienci z karnetem miesięcznym odchodzą.
+Nie mówi, że rzadkie wizyty <strong>powodują</strong> odejście — raczej oba są objawem
+tego, że komuś „przeszło". Wniosek „zmuśmy ludzi do częstszych wizyt, to nie
+odejdą" byłby tym samym błędem co „lody powodują utonięcia" z zajęć 2. Model
+mówi, <strong>do kogo</strong> dzwonić, a nie <strong>dlaczego</strong> ludzie odchodzą.</p>
+</div>
+<hr />
+<h2 id="skutecznosc-ktora-kamie">Skuteczność, która kłamie<a class="headerlink" href="#skutecznosc-ktora-kamie" title="Permanent link">#</a></h2>
+<h3 id="model-bazowy">Model bazowy<a class="headerlink" href="#model-bazowy" title="Permanent link">#</a></h3>
+<p>Nasz model ma 89% skuteczności. A teraz „model", który w ogóle nie patrzy na dane
+i zawsze mówi „zostanie":</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="nb">print</span><span class="p">((</span><span class="n">y_test</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>0.784
+</span></code></pre></div>
+<p><strong>78%.</strong> Bez drzewa, bez uczenia, bez jednej linijki sklearn. Po prostu dlatego,
+że 78% klientów i tak zostaje — ten odsetek widzieliśmy przed przerwą.</p>
+<p>To się nazywa <strong>model bazowy</strong> (<em>baseline</em>): najgłupsza możliwa prognoza, z którą
+porównujemy każdy model. Nasze drzewo nie ma „89% skuteczności". Ma <strong>11 punktów
+procentowych więcej niż zgadywanie</strong> — i dopiero ta liczba coś mówi.</p>
+<div class="admonition warning">
+<p class="admonition-title">Im rzadsze zdarzenie, tym bardziej skuteczność kłamie</p>
+<p>Jeśli 95% klientów banku spłaca kredyt, model „wszyscy spłacą" ma 95%
+skuteczności. Jeśli oszustem jest 1 transakcja na 1000, model „nikt nie
+oszukuje" ma 99,9%. Oba są <strong>bezużyteczne</strong> — pierwszy nie wskaże ani
+jednego niespłacającego, drugi ani jednego oszusta, a właśnie po to je
+budowaliśmy.
+Zanim ktoś pochwali się skutecznością modelu, zapytaj: <strong>a ile ma model
+bazowy?</strong></p>
+</div>
+<h3 id="macierz-pomyek">Macierz pomyłek<a class="headerlink" href="#macierz-pomyek" title="Permanent link">#</a></h3>
+<p>Skuteczność wrzuca wszystkie pomyłki do jednego worka. A pomyłki bywają
+różne — i różnie kosztują. Rozpiszmy je tabelą krzyżową z zajęć 3:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">prognozy</span><span class="p">,</span> <span class="n">rownames</span><span class="o">=</span><span class="p">[</span><span class="s2">"prawda"</span><span class="p">],</span> <span class="n">colnames</span><span class="o">=</span><span class="p">[</span><span class="s2">"prognoza"</span><span class="p">])</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>prognoza    0   1
+</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a>prawda
+</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a>0         364  28
+</span><span id="__span-26-4"><a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a>1          25  83
+</span></code></pre></div>
+<p>To jest <strong>macierz pomyłek</strong>. Cztery pola, cztery historie:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>model: <strong>zostaje</strong> (0)</th>
+<th>model: <strong>odchodzi</strong> (1)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>naprawdę <strong>został</strong> (0)</td>
+<td>✔ 364 — trafnie, nie dzwonimy</td>
+<td>✘ 28 — <strong>fałszywy alarm</strong>: dzwonimy niepotrzebnie</td>
+</tr>
+<tr>
+<td>naprawdę <strong>odszedł</strong> (1)</td>
+<td>✘ 25 — <strong>przeoczony</strong>: straciliśmy klienta</td>
+<td>✔ 83 — <strong>wykryty</strong>: dzwonimy i może go zatrzymamy</td>
+</tr>
+</tbody>
+</table>
+<p>Z macierzy liczymy dwie miary, które mówią więcej niż skuteczność:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="n">wykryci</span> <span class="o">=</span> <span class="p">((</span><span class="n">prognozy</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">y_test</span> <span class="o">==</span> <span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>
+</span><span id="__span-27-3"><a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"czułość: "</span><span class="p">,</span> <span class="p">(</span><span class="n">wykryci</span> <span class="o">/</span> <span class="p">(</span><span class="n">y_test</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</span><span id="__span-27-4"><a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"precyzja:"</span><span class="p">,</span> <span class="p">(</span><span class="n">wykryci</span> <span class="o">/</span> <span class="p">(</span><span class="n">prognozy</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>czułość:  0.769
+</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a>precyzja: 0.748
+</span></code></pre></div>
+<ul>
+<li><strong>Czułość</strong> (<em>recall</em>) — jaką część odchodzących model <strong>wykrył</strong>: 83 ze 108,
+  czyli 77%.</li>
+<li><strong>Precyzja</strong> (<em>precision</em>) — jaka część alarmów była <strong>trafna</strong>: 83 ze 111
+  telefonów, czyli 75%. Co czwarty telefon jest do kogoś, kto i tak by został.</li>
+</ul>
+<p>A model bazowy „zawsze zostaje"? Ma <strong>czułość 0%</strong>. Nie wskazuje nikogo. Przy
+78% skuteczności jest dokładnie tak użyteczny jak brak modelu.</p>
+<h3 id="ile-to-jest-warte-w-zotowkach">Ile to jest warte w złotówkach<a class="headerlink" href="#ile-to-jest-warte-w-zotowkach" title="Permanent link">#</a></h3>
+<p>Ostatecznie liczy się nie procent, tylko pieniądze. Dział obsługi szacuje, że:</p>
+<ul>
+<li>telefon z ofertą kosztuje <strong>50 zł</strong> (czas konsultanta + darmowy trening),</li>
+<li>oferta zatrzymuje <strong>co drugiego</strong> odchodzącego klienta, do którego zadzwonimy,</li>
+<li>zatrzymany klient to <strong>600 zł</strong> przychodu (cztery kolejne miesiące karnetu).</li>
+</ul>
+<p>Porównajmy trzy strategie na 500 klientach testowych:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="n">telefon</span> <span class="o">=</span> <span class="mi">50</span>
+</span><span id="__span-29-2"><a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="n">zatrzymanie</span> <span class="o">=</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="mi">600</span>
+</span><span id="__span-29-3"><a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a>
+</span><span id="__span-29-4"><a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"nie dzwonimy do nikogo:"</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</span><span id="__span-29-5"><a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"dzwonimy do wszystkich:"</span><span class="p">,</span> <span class="p">(</span><span class="n">y_test</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">zatrzymanie</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">y_test</span><span class="p">)</span> <span class="o">*</span> <span class="n">telefon</span><span class="p">)</span>
+</span><span id="__span-29-6"><a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"dzwonimy według modelu:"</span><span class="p">,</span> <span class="n">wykryci</span> <span class="o">*</span> <span class="n">zatrzymanie</span> <span class="o">-</span> <span class="p">(</span><span class="n">prognozy</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">telefon</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>nie dzwonimy do nikogo: 0
+</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>dzwonimy do wszystkich: 7400.0
+</span><span id="__span-30-3"><a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a>dzwonimy według modelu: 19350.0
+</span></code></pre></div>
+<p>Dzwonienie do wszystkich też się opłaca (7 400 zł), ale model robi to <strong>ponad
+dwa i pół raza lepiej</strong> (19 350 zł) — bo zamiast 500 telefonów wykonujemy 111,
+i to do właściwych ludzi. To jest zdanie, które trafia do zarządu. „Skuteczność
+89%" nie trafia nigdzie.</p>
+<div class="admonition tip">
+<p class="admonition-title">Różne pomyłki, różne koszty</p>
+<p>Tu przeoczony klient kosztuje nas 300 zł (połowa z 600 zł), a fałszywy
+alarm — 50 zł. Przeoczenie jest <strong>sześć razy</strong> droższe. W banku, w medycynie,
+w wykrywaniu oszustw ta proporcja bywa jeszcze bardziej skrajna. Dlatego model
+wybiera się, licząc koszt pomyłek, a nie patrząc na samą skuteczność.</p>
+</div>
+<h3 id="przeuczenie-drzewo-ktore-wykuo-odpowiedzi-na-pamiec">Przeuczenie — drzewo, które wykuło odpowiedzi na pamięć<a class="headerlink" href="#przeuczenie-drzewo-ktore-wykuo-odpowiedzi-na-pamiec" title="Permanent link">#</a></h3>
+<p>Skoro drzewo z 3 pytaniami jest dobre, to drzewo bez żadnego limitu będzie
+chyba jeszcze lepsze?</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="n">duze</span> <span class="o">=</span> <span class="n">DecisionTreeClassifier</span><span class="p">(</span><span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+</span><span id="__span-31-2"><a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a><span class="n">duze</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">)</span>
+</span><span id="__span-31-3"><a id="__codelineno-31-3" name="__codelineno-31-3" href="#__codelineno-31-3"></a>
+</span><span id="__span-31-4"><a id="__codelineno-31-4" name="__codelineno-31-4" href="#__codelineno-31-4"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"uczące: "</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">duze</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">X_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
+</span><span id="__span-31-5"><a id="__codelineno-31-5" name="__codelineno-31-5" href="#__codelineno-31-5"></a><span class="nb">print</span><span class="p">(</span><span class="s2">"testowe:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">duze</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">X_test</span><span class="p">,</span> <span class="n">y_test</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>uczące:  0.998
+</span><span id="__span-32-2"><a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a>testowe: 0.794
+</span></code></pre></div>
+<p>Na danych uczących — <strong>99,8%</strong>. Prawie idealnie. Na testowych — <strong>79,4%</strong>, czyli
+praktycznie tyle, co model bazowy „wszyscy zostają" (78,4%).</p>
+<p>To jest <strong>przeuczenie</strong> (<em>overfitting</em>) — student, który wykuł na pamięć odpowiedzi
+z zestawu do ćwiczeń. Drzewo bez limitu zadaje tyle pytań, że w końcu każdy
+klient uczący ląduje w osobnym liściu (jest ich 284). Zapamiętało nie tylko
+regułę, ale i <strong>przypadki</strong> — np. że ktoś z 14 miesiącami stażu i 7 wizytami
+akurat odszedł. Na nowych klientach takie „reguły" nie działają.</p>
+<p>Jak zachowują się drzewa różnej głębokości? Tu przyda się jedna nowa
+konstrukcja — pętla <code>for</code>, która powtarza wcięty kod dla każdej wartości z listy:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="n">wyniki</span> <span class="o">=</span> <span class="p">[]</span>
+</span><span id="__span-33-2"><a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a><span class="k">for</span> <span class="n">glebokosc</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="kc">None</span><span class="p">]:</span>
+</span><span id="__span-33-3"><a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a>    <span class="n">m</span> <span class="o">=</span> <span class="n">DecisionTreeClassifier</span><span class="p">(</span><span class="n">max_depth</span><span class="o">=</span><span class="n">glebokosc</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+</span><span id="__span-33-4"><a id="__codelineno-33-4" name="__codelineno-33-4" href="#__codelineno-33-4"></a>    <span class="n">m</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">)</span>
+</span><span id="__span-33-5"><a id="__codelineno-33-5" name="__codelineno-33-5" href="#__codelineno-33-5"></a>    <span class="n">wyniki</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"max_depth"</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">glebokosc</span><span class="p">),</span>
+</span><span id="__span-33-6"><a id="__codelineno-33-6" name="__codelineno-33-6" href="#__codelineno-33-6"></a>                   <span class="s2">"uczące"</span><span class="p">:</span> <span class="n">m</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">X_train</span><span class="p">,</span> <span class="n">y_train</span><span class="p">),</span>
+</span><span id="__span-33-7"><a id="__codelineno-33-7" name="__codelineno-33-7" href="#__codelineno-33-7"></a>                   <span class="s2">"testowe"</span><span class="p">:</span> <span class="n">m</span><span class="o">.</span><span class="n">score</span><span class="p">(</span><span class="n">X_test</span><span class="p">,</span> <span class="n">y_test</span><span class="p">)})</span>
+</span><span id="__span-33-8"><a id="__codelineno-33-8" name="__codelineno-33-8" href="#__codelineno-33-8"></a>
+</span><span id="__span-33-9"><a id="__codelineno-33-9" name="__codelineno-33-9" href="#__codelineno-33-9"></a><span class="n">wyniki</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">wyniki</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"max_depth"</span><span class="p">)</span>
+</span><span id="__span-33-10"><a id="__codelineno-33-10" name="__codelineno-33-10" href="#__codelineno-33-10"></a><span class="n">wyniki</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+</span></code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>           uczące  testowe
+</span><span id="__span-34-2"><a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a>max_depth
+</span><span id="__span-34-3"><a id="__codelineno-34-3" name="__codelineno-34-3" href="#__codelineno-34-3"></a>1           0.803    0.844
+</span><span id="__span-34-4"><a id="__codelineno-34-4" name="__codelineno-34-4" href="#__codelineno-34-4"></a>2           0.867    0.894
+</span><span id="__span-34-5"><a id="__codelineno-34-5" name="__codelineno-34-5" href="#__codelineno-34-5"></a>3           0.867    0.894
+</span><span id="__span-34-6"><a id="__codelineno-34-6" name="__codelineno-34-6" href="#__codelineno-34-6"></a>4           0.876    0.880
+</span><span id="__span-34-7"><a id="__codelineno-34-7" name="__codelineno-34-7" href="#__codelineno-34-7"></a>5           0.882    0.880
+</span><span id="__span-34-8"><a id="__codelineno-34-8" name="__codelineno-34-8" href="#__codelineno-34-8"></a>6           0.885    0.880
+</span><span id="__span-34-9"><a id="__codelineno-34-9" name="__codelineno-34-9" href="#__codelineno-34-9"></a>8           0.911    0.856
+</span><span id="__span-34-10"><a id="__codelineno-34-10" name="__codelineno-34-10" href="#__codelineno-34-10"></a>10          0.945    0.844
+</span><span id="__span-34-11"><a id="__codelineno-34-11" name="__codelineno-34-11" href="#__codelineno-34-11"></a>15          0.997    0.806
+</span><span id="__span-34-12"><a id="__codelineno-34-12" name="__codelineno-34-12" href="#__codelineno-34-12"></a>None        0.998    0.794
+</span></code></pre></div>
+<p>Nie musisz umieć pisać pętli — w zadaniu możesz ten kawałek po prostu skopiować.
+<code>None</code> znaczy „bez limitu". Na wykresie widać to jeszcze lepiej:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-35-1"><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a><span class="n">wyniki</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">marker</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span>
+</span><span id="__span-35-2"><a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>            <span class="n">title</span><span class="o">=</span><span class="s2">"Im głębsze drzewo, tym lepiej na uczących — i gorzej na testowych"</span><span class="p">)</span>
+</span><span id="__span-35-3"><a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a><span class="n">plt</span><span class="o">.</span><span class="n">axhline</span><span class="p">((</span><span class="n">y_test</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"model bazowy"</span><span class="p">)</span>
+</span><span id="__span-35-4"><a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a><span class="n">plt</span><span class="o">.</span><span class="n">xticks</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">wyniki</span><span class="p">)),</span> <span class="n">wyniki</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+</span><span id="__span-35-5"><a id="__codelineno-35-5" name="__codelineno-35-5" href="#__codelineno-35-5"></a><span class="n">plt</span><span class="o">.</span><span class="n">ylim</span><span class="p">(</span><span class="mf">0.75</span><span class="p">,</span> <span class="mf">1.02</span><span class="p">)</span>
+</span><span id="__span-35-6"><a id="__codelineno-35-6" name="__codelineno-35-6" href="#__codelineno-35-6"></a><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"maksymalna głębokość drzewa"</span><span class="p">)</span>
+</span><span id="__span-35-7"><a id="__codelineno-35-7" name="__codelineno-35-7" href="#__codelineno-35-7"></a><span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"skuteczność"</span><span class="p">)</span>
+</span><span id="__span-35-8"><a id="__codelineno-35-8" name="__codelineno-35-8" href="#__codelineno-35-8"></a><span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+</span><span id="__span-35-9"><a id="__codelineno-35-9" name="__codelineno-35-9" href="#__codelineno-35-9"></a><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</span></code></pre></div>
+<p><img alt="Skuteczność drzewa na danych uczących i testowych w zależności od głębokości" src="../obrazki/zajecia_4_przeuczenie.png" /></p>
+<ul>
+<li>Linia <strong>uczących</strong> rośnie aż do prawie 100% — drzewo coraz lepiej „pamięta".</li>
+<li>Linia <strong>testowych</strong> najpierw rośnie, osiąga szczyt przy 2–3 pytaniach, a potem
+  <strong>spada</strong> w stronę modelu bazowego.</li>
+<li>Najlepsze drzewo to to, które najlepiej radzi sobie na <strong>testowych</strong>. Tu:
+  głębokość 2–3. Przy remisie wybieramy prostsze — łatwiej je wytłumaczyć.</li>
+</ul>
+<p>Przy małych drzewach testowe wychodzą nawet trochę lepiej od uczących — to
+przypadek (akurat taki podział), nie reguła. Alarmujące jest tylko odwrotne:
+duża przewaga uczących nad testowymi.</p>
+<div class="admonition warning">
+<p class="admonition-title">Wyciek danych — 100% skuteczności i zero pożytku</p>
+<p>Cechy muszą być znane <strong>w chwili podejmowania decyzji</strong>. Gdyby w danych była
+kolumna <code>data_wypowiedzenia_umowy</code>, model nauczyłby się, że „kto ma datę
+wypowiedzenia, ten odchodzi" — i miałby prawie 100% skuteczności. Tylko że
+we wrześniu, kiedy dzwonimy, tej daty jeszcze nie ma. Jeśli model wychodzi
+podejrzanie dobry, najpierw sprawdź, czy któraś cecha nie „zdradza"
+odpowiedzi.</p>
+</div>
+<h3 id="kiedy-model-jest-dobry">Kiedy model jest dobry<a class="headerlink" href="#kiedy-model-jest-dobry" title="Permanent link">#</a></h3>
+<div class="admonition success">
+<p class="admonition-title">Lista kontrolna oceny modelu</p>
+<ol>
+<li>Porównaj z <strong>modelem bazowym</strong> — liczy się przewaga, nie sama skuteczność.</li>
+<li>Oceniaj na danych <strong>testowych</strong>. Wynik na uczących mówi tylko, jak dobrze
+   model zapamiętał.</li>
+<li>Obejrzyj <strong>macierz pomyłek</strong> — ile przypadków model wykrywa (czułość)
+   i ile razy podnosi fałszywy alarm (precyzja).</li>
+<li>Policz <strong>w złotówkach</strong> — różne pomyłki kosztują różnie.</li>
+<li>Sprawdź, czy cechy są znane <strong>w chwili decyzji</strong>.</li>
+<li>Przeczytaj model — czy reguła ma sens biznesowy?</li>
+</ol>
+</div>
+<p>Dla MeritoFit wniosek jest krótki: <strong>co miesiąc dzwonimy do klientów z karnetem
+miesięcznym, którzy byli w klubie najwyżej 5 razy</strong>. Do tego nie trzeba nawet
+Pythona — to filtr w Excelu. Ale żeby wiedzieć, że właśnie ten filtr, a nie
+inny, potrzebny był model.</p>
+<p>To był nasz ostatni temat. Przez cztery zajęcia przeszliśmy całą drogę:
+<strong>pytanie → dane → czyszczenie → analiza → wykres → model → wniosek w złotówkach</strong>.
+Większość prawdziwej pracy analityka to pierwsze pięć kroków — i te już umiesz.</p>
+<hr />
+<h2 id="sciagawka">Ściągawka<a class="headerlink" href="#sciagawka" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Chcę…</th>
+<th>Python</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>udziały kategorii</td>
+<td><code>df["k"].value_counts(normalize=True)</code></td>
+</tr>
+<tr>
+<td>tekst na 0/1</td>
+<td><code>(df["k"] == "wartość").astype(int)</code></td>
+</tr>
+<tr>
+<td>cechy i cel</td>
+<td><code>X = df[["a", "b", "c"]]</code>, <code>y = df["cel"]</code></td>
+</tr>
+<tr>
+<td>podział uczące/testowe</td>
+<td><code>train_test_split(X, y, test_size=0.25, random_state=42, stratify=y)</code></td>
+</tr>
+<tr>
+<td>drzewo decyzyjne</td>
+<td><code>model = DecisionTreeClassifier(max_depth=3, random_state=42)</code></td>
+</tr>
+<tr>
+<td>uczenie</td>
+<td><code>model.fit(X_train, y_train)</code></td>
+</tr>
+<tr>
+<td>prognoza 0/1</td>
+<td><code>prognozy = model.predict(X_test)</code></td>
+</tr>
+<tr>
+<td>pewność prognozy</td>
+<td><code>model.predict_proba(X_test)</code> — druga kolumna to szansa na 1</td>
+</tr>
+<tr>
+<td>skuteczność</td>
+<td><code>(prognozy == y_test).mean()</code> albo <code>model.score(X_test, y_test)</code></td>
+</tr>
+<tr>
+<td>model bazowy</td>
+<td><code>(y_test == 0).mean()</code> — odsetek częstszej klasy</td>
+</tr>
+<tr>
+<td>macierz pomyłek</td>
+<td><code>pd.crosstab(y_test, prognozy, rownames=["prawda"], colnames=["prognoza"])</code></td>
+</tr>
+<tr>
+<td>czułość</td>
+<td><code>((prognozy == 1) &amp; (y_test == 1)).sum() / (y_test == 1).sum()</code></td>
+</tr>
+<tr>
+<td>precyzja</td>
+<td><code>((prognozy == 1) &amp; (y_test == 1)).sum() / (prognozy == 1).sum()</code></td>
+</tr>
+<tr>
+<td>rysunek drzewa</td>
+<td><code>plot_tree(model, feature_names=cechy, class_names=[…], filled=True)</code></td>
+</tr>
+<tr>
+<td>ważność cech</td>
+<td><code>pd.Series(model.feature_importances_, index=cechy)</code></td>
+</tr>
+</tbody>
+</table>
+<p>Importy, które będą potrzebne:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>from sklearn.model_selection import train_test_split
+</span><span id="__span-36-2"><a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>from sklearn.tree import DecisionTreeClassifier, plot_tree
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Pojęcie</th>
+<th>W jednym zdaniu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cechy</td>
+<td>informacje, na podstawie których model przewiduje</td>
+</tr>
+<tr>
+<td>zmienna celu</td>
+<td>to, co model przewiduje</td>
+</tr>
+<tr>
+<td>dane uczące / testowe</td>
+<td>na pierwszych model się uczy, na drugich go sprawdzamy</td>
+</tr>
+<tr>
+<td>model bazowy</td>
+<td>prognoza „zawsze częstsza klasa" — punkt odniesienia</td>
+</tr>
+<tr>
+<td>fałszywy alarm</td>
+<td>model mówi „tak", a prawda to „nie"</td>
+</tr>
+<tr>
+<td>przeoczenie</td>
+<td>model mówi „nie", a prawda to „tak"</td>
+</tr>
+<tr>
+<td>przeuczenie</td>
+<td>świetny wynik na uczących, słaby na testowych</td>
+</tr>
+<tr>
+<td>wyciek danych</td>
+<td>cecha, która zdradza odpowiedź, a w chwili decyzji nie jest znana</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="zadanie-4-komu-bank-powinien-dac-kredyt-12-pkt">Zadanie 4 — Komu bank powinien dać kredyt? (12 pkt)<a class="headerlink" href="#zadanie-4-komu-bank-powinien-dac-kredyt-12-pkt" title="Permanent link">#</a></h2>
+<p><strong>Czas:</strong> ok. 60 minut (25 min dane i model bazowy + 35 min drzewo i ocena)
+<strong>Oddanie:</strong> notatnik <code>.ipynb</code> na Moodle</p>
+<p>Dział ryzyka <strong>MeritoBanku</strong> chce zastąpić ręczną ocenę części wniosków
+o kredyt gotówkowy prostym modelem. Poprzedni analityk przyniósł model ze
+skutecznością <strong>90%</strong> — i dopiero po wdrożeniu okazało się, że ten model każdemu
+klientowi przewiduje „spłaci". Zarząd jest nieufny. Twoim zadaniem jest
+zbudować model, który naprawdę pomaga — i pokazać to w złotówkach.</p>
+<p>Dane to <strong>3000 kredytów</strong> udzielonych w 2024 roku wraz z informacją, czy klient
+przestał spłacać (ponad 90 dni opóźnienia) w ciągu roku:</p>
+<ul>
+<li><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/></svg></span> <a href="../dane/kredyty_2026.csv"><strong>kredyty_2026.csv</strong></a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Kolumna</th>
+<th>Co oznacza</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>klient_id</code></td>
+<td>identyfikator klienta</td>
+</tr>
+<tr>
+<td><code>wiek</code></td>
+<td>wiek w chwili złożenia wniosku (lata)</td>
+</tr>
+<tr>
+<td><code>dochod</code></td>
+<td>miesięczny dochód netto (zł)</td>
+</tr>
+<tr>
+<td><code>rata</code></td>
+<td>miesięczna rata kredytu (zł)</td>
+</tr>
+<tr>
+<td><code>staz_pracy_lat</code></td>
+<td>staż u obecnego pracodawcy albo w działalności (lata)</td>
+</tr>
+<tr>
+<td><code>umowa</code></td>
+<td><code>umowa o pracę</code>, <code>umowa zlecenie</code>, <code>działalność</code></td>
+</tr>
+<tr>
+<td><code>opoznienia_12m</code></td>
+<td>ile razy w ciągu 12 miesięcy przed wnioskiem klient spóźnił się ze spłatą innego zobowiązania (dane z BIK)</td>
+</tr>
+<tr>
+<td><code>nie_splacil</code></td>
+<td><strong>1</strong> — przestał spłacać, <strong>0</strong> — spłaca</td>
+</tr>
+</tbody>
+</table>
+<p>Dział ryzyka podał dwa koszty pomyłek:</p>
+<ul>
+<li>udzielony kredyt, który <strong>nie zostanie spłacony</strong> → strata średnio
+  <strong>12 000 zł</strong>,</li>
+<li>odrzucony klient, który <strong>by spłacił</strong> → utracony zysk (odsetki i prowizja)
+  <strong>1 500 zł</strong>.</li>
+</ul>
+<p>Rób części po kolei i <strong>pokaż mi wynik każdej z nich, gdy będzie gotowa</strong>.</p>
+<h3 id="czesc-1-dane-i-model-bazowy-ok-25-min">Część 1 — dane i model bazowy (ok. 25 min)<a class="headerlink" href="#czesc-1-dane-i-model-bazowy-ok-25-min" title="Permanent link">#</a></h3>
+<p>Nowy notatnik w Colabie:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-37-1"><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span id="__span-37-2"><a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+</span><span id="__span-37-3"><a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">train_test_split</span>
+</span><span id="__span-37-4"><a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.tree</span><span class="w"> </span><span class="kn">import</span> <span class="n">DecisionTreeClassifier</span><span class="p">,</span> <span class="n">plot_tree</span>
+</span><span id="__span-37-5"><a id="__codelineno-37-5" name="__codelineno-37-5" href="#__codelineno-37-5"></a>
+</span><span id="__span-37-6"><a id="__codelineno-37-6" name="__codelineno-37-6" href="#__codelineno-37-6"></a><span class="n">URL</span> <span class="o">=</span> <span class="s2">"https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science/dane/kredyty_2026.csv"</span>
+</span><span id="__span-37-7"><a id="__codelineno-37-7" name="__codelineno-37-7" href="#__codelineno-37-7"></a><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">URL</span><span class="p">)</span>
+</span></code></pre></div>
+<ol>
+<li><strong>Rozpoznanie:</strong> <code>info()</code>, odsetek niespłaconych kredytów
+   (<code>value_counts(normalize=True)</code>), średnie cech liczbowych w grupach
+   <code>nie_splacil</code> (<code>groupby</code>) oraz odsetek niespłaconych w podziale na <code>umowa</code>.
+   Która cecha najbardziej różni obie grupy?</li>
+<li><strong>Przygotowanie:</strong> dodaj kolumnę <code>obciazenie</code> (rata ÷ dochód — jaką część
+   dochodu pochłania rata) i kolumnę <code>umowa_o_prace</code> (1 — umowa o pracę,
+   0 — pozostałe). Jako cechy weź <code>wiek</code>, <code>dochod</code>, <code>obciazenie</code>,
+   <code>staz_pracy_lat</code>, <code>umowa_o_prace</code>, <code>opoznienia_12m</code>. Podziel dane na uczące
+   i testowe (<code>test_size=0.25</code>, <code>random_state=42</code>, <code>stratify=y</code>) i wyświetl,
+   ile wierszy jest w każdej części i jaki jest w nich odsetek niespłaconych.</li>
+<li><strong>Model bazowy „wszyscy spłacą":</strong> policz jego skuteczność na danych testowych,
+   ilu niespłacających wykrywa i <strong>ile kosztowałby bank</strong> (liczba niespłacających
+   w testowych × 12 000 zł). W komórce tekstowej napisz 1–2 zdania: dlaczego
+   90% skuteczności nie znaczy, że model jest dobry?</li>
+</ol>
+<h3 id="czesc-2-drzewo-i-ocena-ok-35-min">Część 2 — drzewo i ocena (ok. 35 min)<a class="headerlink" href="#czesc-2-drzewo-i-ocena-ok-35-min" title="Permanent link">#</a></h3>
+<ol>
+<li>Wytrenuj drzewo z <code>max_depth=3</code> i <code>random_state=42</code>. Podaj skuteczność na
+   danych uczących i testowych i <strong>narysuj drzewo</strong>. W komórce tekstowej zapisz
+   słowami regułę, która prowadzi do prognozy „nie spłaci" („jeśli … i …,
+   to …").</li>
+<li>Zbuduj <strong>macierz pomyłek</strong> na danych testowych i policz <strong>czułość</strong>,
+   <strong>precyzję</strong> oraz <strong>koszt modelu</strong>: przeoczeni × 12 000 zł + fałszywe
+   alarmy × 1 500 zł. Ile bank oszczędza w porównaniu z modelem bazowym?</li>
+<li><strong>Głębokość:</strong> skopiuj z materiału pętlę i porównaj drzewa o głębokości 1, 2,
+   3, 5, 10 i bez limitu (<code>None</code>) — skuteczność na uczących i testowych, tabela
+   i wykres z linią modelu bazowego. Którą głębokość wybierasz? Czy drzewo bez
+   limitu jest lepsze od modelu bazowego?</li>
+<li>Na koniec dodaj <strong>komórkę tekstową</strong> z notatką dla zarządu banku (4–5 zdań):
+   czy Twój model jest lepszy od modelu poprzednika, ilu złych kredytów
+   pozwala uniknąć i ilu dobrych klientów odrzuca, ile bank na tym oszczędza
+   (w złotówkach, na 750 wnioskach testowych) — i czego ten model nie mówi.</li>
+</ol>
+<h3 id="wskazowki">Wskazówki<a class="headerlink" href="#wskazowki" title="Permanent link">#</a></h3>
+<ul>
+<li>Ściągawka jest kilka sekcji wyżej — cały dzisiejszy kod jest w materiale,
+  trzeba go tylko przenieść na nowe dane.</li>
+<li><code>obciazenie</code>: <code>df["rata"] / df["dochod"]</code>. Wartość 0,35 znaczy, że rata
+  zjada 35% dochodu. <code>umowa_o_prace</code> robisz tak samo jak <code>karnet_roczny</code>
+  w materiale.</li>
+<li>Jeśli Twoje drzewo prawie nikogo nie wskazuje jako „nie spłaci" — sprawdź,
+  czy w liście <code>cechy</code> jest <code>obciazenie</code>, a nie <code>rata</code>.</li>
+<li>Model bazowy: skuteczność to <code>(y_test == 0).mean()</code>, a niespłacających
+  w testowych jest <code>(y_test == 1).sum()</code>. Bazowy nie wykrywa żadnego, więc
+  wszyscy są przeoczeni.</li>
+<li>Przeoczeni: <code>((prognozy == 0) &amp; (y_test == 1)).sum()</code>, fałszywe alarmy:
+  <code>((prognozy == 1) &amp; (y_test == 0)).sum()</code>. Albo po prostu odczytaj je
+  z macierzy pomyłek.</li>
+<li>W <code>plot_tree</code> ustaw <code>class_names=["spłaci", "nie spłaci"]</code> — kolejność jak
+  wartości 0 i 1.</li>
+<li>Czego model nie mówi? Pomyśl m.in. o tym, <strong>czyje</strong> kredyty są w danych —
+  wszyscy ci klienci kiedyś dostali kredyt.</li>
+</ul>
+<div class="admonition tip">
+<p class="admonition-title">Na co patrzę przy ocenie</p>
+<p>Czy porównujesz model z <strong>modelem bazowym</strong> i czy ocena opiera się na
+<strong>danych testowych</strong>. Odpowiedź „model ma 93% skuteczności, więc jest
+świetny" jest zła — to dokładnie ten błąd, który popełnił poprzedni
+analityk. Dobra notatka mówi, ile złych kredytów model wyłapuje, ile
+kosztuje to dobrych klientów i ile to jest w złotówkach.</p>
+</div>
+<h3 id="punktacja-12-pkt">Punktacja (12 pkt)<a class="headerlink" href="#punktacja-12-pkt" title="Permanent link">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Punkty</th>
+<th>Za co</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>12 pkt</strong></td>
+<td>obie części zrobione <strong>na zajęciach</strong> i pokazane prowadzącemu</td>
+</tr>
+<tr>
+<td><strong>8 pkt</strong></td>
+<td>jedna z dwóch części zrobiona <strong>na zajęciach</strong> i pokazana prowadzącemu</td>
+</tr>
+<tr>
+<td><strong>4 pkt</strong></td>
+<td>zadanie dokończone po zajęciach i wysłane na Moodle <strong>w terminie</strong></td>
+</tr>
+<tr>
+<td><strong>0 pkt</strong></td>
+<td>brak rozwiązania albo wysłane po terminie</td>
+</tr>
+</tbody>
+</table>
+<p>Termin przesłania na Moodle: <strong>2027-01-17</strong> (dwa tygodnie po zajęciach — to
+ostatnie zadanie w semestrze).</p>
+<div class="admonition danger">
+<p class="admonition-title">Serio, róbcie to na zajęciach</p>
+<p>Ta sama godzina pracy jest warta 12 pkt tu i teraz albo 4 pkt w domu. To
+ostatnie zadanie w semestrze — i ostatnia okazja, żeby zrobić je z moją
+pomocą. Pamiętajcie też o <strong>2 pkt za regularność</strong>: liczą się, jeśli na
+zajęciach zrobiliście co najmniej 3 z 4 zadań.</p>
+</div>
+<hr />
+<h2 id="test-koncowy">Test końcowy<a class="headerlink" href="#test-koncowy" title="Permanent link">#</a></h2>
+<p>Ostatnia godzina zajęć to test — po zadaniu, więc najpierw zrób i pokaż
+zadanie, a potem spokojnie siadaj do testu.</p>
+<ul>
+<li>Test na <strong>Moodle</strong>, <strong>50 pytań</strong> zamkniętych: jednokrotnego wyboru,
+  prawda/fałsz i kilka do policzenia na kalkulatorze.</li>
+<li>Czas: <strong>60 minut</strong>. Każde pytanie to <strong>1 punkt</strong>, razem <strong>50 pkt</strong>.</li>
+<li>Zakres: <strong>zajęcia 1–3</strong> — Excel i pandas, statystyka opisowa, wykresy,
+  jakość danych, braki, łączenie i grupowanie. Dzisiejszego modelu na teście
+  nie ma.</li>
+<li>Pytania są w stylu „co oznacza ten wynik", „która miara jest tu właściwa",
+  „co jest nie tak z tym wnioskiem". Składni nie trzeba pamiętać co do
+  przecinka — trzeba rozumieć, <strong>co robi</strong> dana linijka.</li>
+</ul>
+<div class="admonition example">
+<p class="admonition-title">Przykładowe pytanie</p>
+<p>Średni czas dostawy w firmie kurierskiej to 2,9 dnia, a mediana — 1,0 dnia.
+Co to najpewniej oznacza?</p>
+<ul>
+<li>a) dane są błędne, bo średnia nie może być prawie trzy razy większa od mediany</li>
+<li>b) <strong>większość paczek dociera następnego dnia, a kilka bardzo spóźnionych
+  zawyża średnią</strong></li>
+<li>c) połowa paczek dociera po 2,9 dnia</li>
+<li>d) mediana jest zawsze mniejsza od średniej, więc nic z tego nie wynika</li>
+</ul>
+</div>
+<p>Jak się przygotować: przejrzyj <strong>ramki</strong> (ostrzeżenia, wskazówki, „na co
+uważać") i <strong>ściągawki</strong> z zajęć <a href="../zajecia_1/">1</a>, <a href="../zajecia_2/">2</a>
+i <a href="../zajecia_3/">3</a>. Tam jest wszystko, o co zapytam.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "toc.integrate"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Skopiowano do schowka", "clipboard.copy": "Kopiuj do schowka", "search.result.more.one": "1 wi\u0119cej na tej stronie", "search.result.more.other": "# wi\u0119cej na tej stronie", "search.result.none": "Brak wynik\u00f3w wyszukiwania", "search.result.one": "Wyniki wyszukiwania: 1", "search.result.other": "Wyniki wyszukiwania: #", "search.result.placeholder": "Zacznij pisa\u0107, aby szuka\u0107", "search.result.term.missing": "Brak", "select.version": "Wybierz wersj\u0119"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
