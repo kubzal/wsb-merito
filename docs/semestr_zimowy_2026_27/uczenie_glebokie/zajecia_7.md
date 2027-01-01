@@ -685,28 +685,54 @@ Resztę — zdjęcia, przy których sieć się waha — ogląda człowiek.
 
 ---
 
-## Zadanie 7 — Sieć dla MeritoModa (6 pkt)
+## Zadanie 7 — Sieć, która zgaduje rysunki (6 pkt)
 
 **Czas:** maks. 45 minut
 **Środowisko:** Google Colab
 **Oddanie:** notatnik `.ipynb` na Moodle
 
-Zespół katalogu MeritoModa zobaczył model bazowy z DS w Pythonie i chce
-wiedzieć, czy sieć da się wdrożyć. Ty budujesz sieć konwolucyjną w swoim
-wariancie i odpowiadasz na pytanie: ile zdjęć **Twojej kategorii** sieć może
-kategoryzować sama, a ile musi obejrzeć człowiek?
+Wracamy do gry MeritoKids z DS w Pythonie: dziecko rysuje zwierzę, a aplikacja
+zgaduje, co to jest (rysunki z gry [„Quick, Draw!"
+Google](https://quickdraw.withgoogle.com/data), licencja CC BY 4.0).
+Najbliższy średni obraz trafia tylko w co drugi rysunek — za mało. Ty
+budujesz sieć konwolucyjną w swoim wariancie i odpowiadasz na pytanie: przy
+ilu rysunkach **Twojego zwierzęcia** aplikacja może od razu powiedzieć „To
+kot!", a kiedy powinna dopytać dziecko „Czy to kot?"?
 
 Na początku notatnika wpisz swój numer albumu — od niego zależy liczba filtrów
-Twojej sieci i kategoria (ta sama co na DS w Pythonie). Skopiuj też z notatek
-importy, przygotowanie danych (sekcja „Przygotowanie") oraz funkcje `trenuj`,
-`przewidz` i `liczba_parametrow`.
+Twojej sieci i zwierzę (to samo co na DS w Pythonie). Ta komórka zastępuje
+sekcję „Dane" z notatek — wczytuje rysunki zamiast zdjęć ubrań:
 
 ```python
 NR_ALBUMU = 123456   # ← wpisz swój numer albumu
+
+import copy
+import urllib.request
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import torch
+from torch import nn
+from torch.utils.data import TensorDataset, DataLoader
+from sklearn.model_selection import train_test_split
+
+URL = "https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science_w_pythonie/dane/rysunki_zwierzat.npz"
+urllib.request.urlretrieve(URL, "rysunki_zwierzat.npz")
+dane_npz = np.load("rysunki_zwierzat.npz")
+X_train, y_train = dane_npz["X_train"], dane_npz["y_train"]
+X_test, y_test = dane_npz["X_test"], dane_npz["y_test"]
+klasy = dane_npz["klasy"]
+
+X_tr, X_val, y_tr, y_val = train_test_split(
+    X_train, y_train, test_size=0.2, random_state=42, stratify=y_train)
+
 MOJE_FILTRY = [8, 16, 32][NR_ALBUMU % 3]
 MOJA_KLASA = NR_ALBUMU % 10
-print("Filtry w pierwszej warstwie:", MOJE_FILTRY, "| moja kategoria:", klasy[MOJA_KLASA])
+print("Filtry w pierwszej warstwie:", MOJE_FILTRY, "| moje zwierzę:", klasy[MOJA_KLASA])
 ```
+
+Potem skopiuj z notatek **bez zmian** kod z sekcji „Obrazy jako tensory"
+i „Funkcja `trenuj`" (razem z `przewidz` i `liczba_parametrow`).
 
 Rób części po kolei i **pokaż mi wynik każdej części, gdy będzie gotowa**.
 
@@ -714,28 +740,33 @@ Rób części po kolei i **pokaż mi wynik każdej części, gdy będzie gotowa*
 
 1. Zbuduj sieć konwolucyjną jak w notatkach, ale z `MOJE_FILTRY` filtrami
    w pierwszej warstwie konwolucyjnej i `2 * MOJE_FILTRY` w drugiej (popraw
-   też warstwę `nn.Linear`). Przepuść przez nią 5 zdjęć warstwa po warstwie
-   i wypisz kształty. Policz parametry funkcją i sprawdź je ręcznie ze wzoru.
+   też warstwę `nn.Linear`). Przepuść przez nią 5 rysunków warstwa po
+   warstwie i wypisz kształty. Policz parametry funkcją i sprawdź je ręcznie
+   ze wzoru.
 2. Wytrenuj ją (Adam, `lr=0.001`, `epoki=30`, `cierpliwosc=3`). Narysuj krzywe
    uczenia, podaj liczbę epok i trafność na teście.
 3. Wytrenuj też sieć gęstą z notatek (784 → 128 → 10). Zestaw w tabeli trzy
-   modele — najbliższy średni obraz (67%), sieć gęstą i swoją sieć
-   konwolucyjną — z liczbą parametrów i trafnością. W komórce tekstowej
-   odpowiedz w 1–2 zdaniach: czy więcej parametrów znaczy lepszy model?
+   modele — najbliższy średni obraz (52,9% — wynik z zadania na DS
+   w Pythonie), sieć gęstą i swoją sieć konwolucyjną — z liczbą parametrów
+   i trafnością. W komórce tekstowej odpowiedz w 1–2 zdaniach: czy więcej
+   parametrów znaczy lepszy model? Czy przewaga sieci konwolucyjnej jest
+   tu większa czy mniejsza niż na zdjęciach ubrań z notatek?
 
-### Część 2 — Twoja kategoria (ok. 25 min)
+### Część 2 — Twoje zwierzę (ok. 25 min)
 
-1. Policz trafność w Twojej kategorii dla sieci gęstej i swojej sieci
-   konwolucyjnej i porównaj z wynikiem klasyfikatora z DS w Pythonie. Z którą
-   kategorią sieć konwolucyjna najczęściej myli Twoją? Pokaż 8 pomylonych
-   zdjęć z Twojej kategorii z przewidzianą kategorią i pewnością w tytule.
-2. Policz pewność sieci konwolucyjnej dla każdego zdjęcia testowego. Dla
-   progów 0.5, 0.8, 0.9 i 0.95 zrób tabelę: jaki odsetek zdjęć sieć
-   kategoryzuje sama i z jaką trafnością — dla wszystkich zdjęć i **tylko dla
-   zdjęć Twojej kategorii**.
-3. W komórce tekstowej napisz 2–3 zdania do zespołu katalogu: jaki próg
-   proponujesz dla Twojej kategorii, ile jej zdjęć (na 100) będzie musiał
-   obejrzeć człowiek i ile błędów przepuści sieć.
+1. Policz trafność dla Twojego zwierzęcia dla sieci gęstej i swojej sieci
+   konwolucyjnej i porównaj z wynikiem klasyfikatora z DS w Pythonie. Z którym
+   zwierzęciem sieć konwolucyjna najczęściej myli Twoje? Pokaż 8 pomylonych
+   rysunków Twojego zwierzęcia z przewidzianym zwierzęciem i pewnością
+   w tytule.
+2. Policz pewność sieci konwolucyjnej dla każdego rysunku testowego. Dla
+   progów 0.5, 0.8, 0.9 i 0.95 zrób tabelę: jaki odsetek rysunków sieć
+   rozpoznaje sama i z jaką trafnością — dla wszystkich rysunków i **tylko
+   dla rysunków Twojego zwierzęcia**.
+3. W komórce tekstowej napisz 2–3 zdania do zespołu MeritoKids: jaki próg
+   proponujesz dla Twojego zwierzęcia, przy ilu jego rysunkach (na 100)
+   aplikacja będzie musiała dopytać dziecko i ile razy (na 100) powie pewnym
+   głosem coś nieprawdziwego.
 
 ### Wskazówki
 
@@ -746,14 +777,16 @@ Rób części po kolei i **pokaż mi wynik każdej części, gdy będzie gotowa*
   `MOJE_FILTRY` zamiast 16.
 - Przed budową każdej sieci `torch.manual_seed(42)` — funkcje z notatek robią
   to same, jeśli je skopiujesz i zmienisz tylko liczby filtrów.
-- Trafność w Twojej kategorii: `(p_cnn[y_test == MOJA_KLASA] ==
+- Trafność dla Twojego zwierzęcia: `(p_cnn[y_test == MOJA_KLASA] ==
   MOJA_KLASA).mean()`. Wynik z DS w Pythonie masz w swoim notatniku z zadania
   7 z DS — albo policz go jeszcze raz kodem z sekcji „Trafność w kategoriach".
-- Pomylone zdjęcia: `zle = np.flatnonzero((y_test == MOJA_KLASA) & (p_cnn !=
+- Pomylone rysunki: `zle = np.flatnonzero((y_test == MOJA_KLASA) & (p_cnn !=
   MOJA_KLASA))`, tytuł np. `f"{klasy[p_cnn[i]]} {pewnosc[i]:.2f}"`.
 - Tabela progów: w pętli po progach zbieraj słowniki do listy, potem
-  `pd.DataFrame(lista)`. Dla Twojej kategorii użyj maski `moja = y_test ==
+  `pd.DataFrame(lista)`. Dla Twojego zwierzęcia użyj maski `moja = y_test ==
   MOJA_KLASA` i licz na `pewnosc[moja]`, `p_cnn[moja]`, `y_test[moja]`.
+- Trafności będą niższe niż na ubraniach z notatek — rysunki są trudniejsze.
+  To nie błąd w kodzie.
 
 ### Punktacja (6 pkt)
 

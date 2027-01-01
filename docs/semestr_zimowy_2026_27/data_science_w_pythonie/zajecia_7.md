@@ -617,19 +617,24 @@ ciemno.
 
 ---
 
-## Zadanie 7 — Zdjęcia produktów MeritoModa (6 pkt)
+## Zadanie 7 — Rysunki zwierząt dla MeritoKids (6 pkt)
 
 **Czas:** maks. 45 minut
 **Środowisko:** Google Colab
 **Oddanie:** notatnik `.ipynb` na Moodle
 
-Zespół katalogu MeritoModa dzieli się kategoriami — każdy opiekuje się jedną.
-Ty przygotowujesz przegląd zdjęć **Twojej kategorii** i sprawdzasz, jak radzi
-sobie z nią najprostszy klasyfikator. Wynik będzie punktem odniesienia dla
-sieci, którą zbudujesz za godzinę na Uczeniu głębokim.
+MeritoKids robi grę dla dzieci: dziecko rysuje palcem zwierzę, a aplikacja
+zgaduje, co to jest. Na start zespół ma rysunki z gry [„Quick, Draw!"
+Google](https://quickdraw.withgoogle.com/data) (licencja CC BY 4.0) — po
+1400 rysunków dziesięciu zwierząt, w tym samym formacie co zdjęcia z notatek:
+28 × 28 pikseli, jasna kreska na ciemnym tle. Każdy w zespole opiekuje się
+jednym zwierzęciem. Ty przygotowujesz przegląd rysunków **Twojego zwierzęcia**
+i sprawdzasz, jak radzi sobie z nim najprostszy klasyfikator. Wynik będzie
+punktem odniesienia dla sieci, którą zbudujesz za godzinę na Uczeniu
+głębokim.
 
-Na początku notatnika wpisz swój numer albumu — od niego zależy Twoja
-kategoria (ta sama będzie na Uczeniu głębokim):
+Na początku notatnika wpisz swój numer albumu — od niego zależy Twoje
+zwierzę (to samo będzie na Uczeniu głębokim):
 
 ```python
 NR_ALBUMU = 123456   # ← wpisz swój numer albumu
@@ -639,71 +644,76 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-URL = "https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science_w_pythonie/dane/zdjecia_produktow.npz"
-urllib.request.urlretrieve(URL, "zdjecia_produktow.npz")
-dane = np.load("zdjecia_produktow.npz")
+URL = "https://kubzal.github.io/wsb-merito/semestr_zimowy_2026_27/data_science_w_pythonie/dane/rysunki_zwierzat.npz"
+urllib.request.urlretrieve(URL, "rysunki_zwierzat.npz")
+dane = np.load("rysunki_zwierzat.npz")
 X_train, y_train, X_test, y_test, klasy = (dane["X_train"], dane["y_train"],
                                            dane["X_test"], dane["y_test"], dane["klasy"])
 
 MOJA_KLASA = NR_ALBUMU % 10
-print("Moja kategoria:", MOJA_KLASA, klasy[MOJA_KLASA])
+print("Moje zwierzę:", MOJA_KLASA, klasy[MOJA_KLASA])
 ```
 
 Rób części po kolei i **pokaż mi wynik każdej części, gdy będzie gotowa**.
 
-### Część 1 — przegląd Twojej kategorii (ok. 20 min)
+### Część 1 — przegląd Twojego zwierzęcia (ok. 20 min)
 
-1. Wypisz kształt, typ i rozmiar w MB obu tablic ze zdjęciami oraz liczbę
-   zdjęć Twojej kategorii w zbiorze treningowym i testowym. Pokaż w jednym
-   rzędzie 10 pierwszych zdjęć Twojej kategorii ze zbioru treningowego.
-2. Policz dla każdego zdjęcia treningowego jasność i powierzchnię (jak
-   w notatkach) i zrób tabelę średnich dla wszystkich kategorii, posortowaną
-   po powierzchni. Na którym miejscu jest Twoja kategoria i które dwie
-   kategorie mają najbliższą jej powierzchnię?
-3. Policz średni obraz każdej kategorii i odległość średniego obrazu **Twojej
-   kategorii** od dziewięciu pozostałych. Która jest najbliżej? Pokaż obok
-   siebie: średni obraz Twojej kategorii, średni obraz najbliższej i ich
-   różnicę (`cmap="bwr"`). W komórce tekstowej napisz jednym–dwoma zdaniami,
-   czym te dwie kategorie się różnią.
+1. Wypisz kształt, typ i rozmiar w MB obu tablic z rysunkami oraz liczbę
+   rysunków Twojego zwierzęcia w zbiorze treningowym i testowym. Pokaż
+   w jednym rzędzie 10 pierwszych rysunków Twojego zwierzęcia ze zbioru
+   treningowego.
+2. Policz dla każdego rysunku treningowego jasność i powierzchnię (jak
+   w notatkach — tu powierzchnia to część obrazka pokryta kreską) i zrób
+   tabelę średnich dla wszystkich zwierząt, posortowaną po powierzchni. Na
+   którym miejscu jest Twoje zwierzę i które dwa zwierzęta mają najbliższą mu
+   powierzchnię?
+3. Policz średni obraz każdego zwierzęcia i odległość średniego obrazu
+   **Twojego zwierzęcia** od dziewięciu pozostałych. Które jest najbliżej?
+   Pokaż obok siebie: średni obraz Twojego zwierzęcia, średni obraz
+   najbliższego i ich różnicę (`cmap="bwr"`). W komórce tekstowej napisz
+   jednym–dwoma zdaniami, czym różnią się te dwa „średnie rysunki".
 
 ### Część 2 — klasyfikator i jego granice (ok. 25 min)
 
 1. Zbuduj klasyfikator „najbliższy średni obraz" na znormalizowanych danych
-   (jak w notatkach). Podaj trafność na zbiorze testowym, trafność w Twojej
-   kategorii i kategorię, za którą Twoje zdjęcia są brane najczęściej.
-2. Sprawdź dwa pomysły zespołu IT. **(a)** Zdjęcia można by trzymać
+   (jak w notatkach). Podaj trafność na zbiorze testowym, trafność dla
+   Twojego zwierzęcia i zwierzę, za które Twoje rysunki są brane najczęściej.
+2. Sprawdź dwa pomysły zespołu. **(a)** Rysunki można by zapisywać
    w mniejszej rozdzielczości — powtórz klasyfikator na co drugim pikselu
-   (14 × 14) i co czwartym (7 × 7). **(b)** Sprzedawcy fotografują produkty
-   w różne strony — sprawdź klasyfikator na **odbitych lustrzanie** zdjęciach
-   testowych (średnie obrazy zostają z nieodbitych zdjęć treningowych). Zbierz
-   w jednej tabeli trafność ogólną i trafność w Twojej kategorii dla czterech
-   wariantów: 28 × 28, 14 × 14, 7 × 7, odbite.
-3. Pokaż 8 zdjęć testowych z Twojej kategorii, które klasyfikator pomylił,
-   z przewidzianą kategorią w tytule. W komórce tekstowej napisz 2–3 zdania
-   do zespołu katalogu: czy ten klasyfikator wystarczy dla Twojej kategorii,
-   czy można zmniejszyć rozdzielczość zdjęć i czy odbicie zdjęcia jest
-   problemem.
+   (14 × 14) i co czwartym (7 × 7). **(b)** Dzieci rysują zwierzęta
+   zwrócone w lewo albo w prawo — sprawdź klasyfikator na **odbitych
+   lustrzanie** rysunkach testowych (średnie obrazy zostają z nieodbitych
+   rysunków treningowych). Zbierz w jednej tabeli trafność ogólną i trafność
+   dla Twojego zwierzęcia w czterech wariantach: 28 × 28, 14 × 14, 7 × 7,
+   odbite.
+3. Pokaż 8 rysunków testowych Twojego zwierzęcia, które klasyfikator
+   pomylił, z przewidzianym zwierzęciem w tytule. W komórce tekstowej napisz
+   2–3 zdania do zespołu: czy ten klasyfikator wystarczy dla Twojego
+   zwierzęcia, czy można zmniejszyć rozdzielczość rysunków i czy kierunek
+   rysunku ma znaczenie.
 
 ### Wskazówki
 
-- Zdjęcia Twojej kategorii: `X_train[y_train == MOJA_KLASA]`. Dziesięć
+- Rysunki Twojego zwierzęcia: `X_train[y_train == MOJA_KLASA]`. Dziesięć
   obrazów w rzędzie: `fig, osie = plt.subplots(1, 10, figsize=(12, 1.6))`
   i pętla po `osie`.
 - Pozycja w posortowanej tabeli: `tabela.index.get_loc(klasy[MOJA_KLASA])`
   (numeruje od 0). Możesz też po prostu odczytać ją z tabeli.
-- Odległości od średniej Twojej kategorii: `((srednie -
+- Odległości od średniej Twojego zwierzęcia: `((srednie -
   srednie[MOJA_KLASA]) ** 2).sum(axis=(1, 2))` — broadcasting zrobi
-  wszystkie dziesięć naraz. Odległość od samej siebie wynosi 0, więc szukając
-  najbliższej, pomiń ją, np. `np.argsort(odl)[1]`.
+  wszystkie dziesięć naraz. Odległość od samego siebie wynosi 0, więc szukając
+  najbliższego, pomiń ją, np. `np.argsort(odl)[1]`.
 - Trzy obrazy obok siebie: `fig, osie = plt.subplots(1, 3, figsize=(9, 3))`.
-- Klasyfikator najwygodniej zamknąć w funkcji, która dostaje zdjęcia
+- Klasyfikator najwygodniej zamknąć w funkcji, która dostaje rysunki
   treningowe i testowe i zwraca przewidziane numery klas. Wtedy warianty
   z części 2 to jedno wywołanie, np. `klasyfikuj(Xn_train[:, ::2, ::2],
   Xn_test[:, ::2, ::2])`.
 - Najczęstsza pomyłka: `pd.Series(klasy[przewidziane[y_test ==
-  MOJA_KLASA]]).value_counts()` — pierwsza pozycja poza Twoją kategorią.
-- Trafność w Twojej kategorii: `(przewidziane[y_test == MOJA_KLASA] ==
+  MOJA_KLASA]]).value_counts()` — pierwsza pozycja poza Twoim zwierzęciem.
+- Trafność dla Twojego zwierzęcia: `(przewidziane[y_test == MOJA_KLASA] ==
   MOJA_KLASA).mean()`.
+- Nie przejmuj się, jeśli wynik jest niższy niż 67% z notatek — rysunki
+  dzieci (i dorosłych w pośpiechu) są dużo trudniejsze niż zdjęcia ze sklepu.
 
 ### Punktacja (6 pkt)
 
